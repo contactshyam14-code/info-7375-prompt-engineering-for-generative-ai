@@ -1,0 +1,64 @@
+{
+ "watcher": "W-B",
+ "source": "lever-spotify",
+ "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+ "seeded": true,
+ "stops": [],
+ "refusals": [],
+ "not_run": [],
+ "memory_version_read": 0,
+ "memory_write": {
+  "ok": true,
+  "version": 1,
+  "attempts": [
+   {
+    "read": 0,
+    "result": "committed v1"
+   }
+  ]
+ },
+ "notes_write": {
+  "ok": true,
+  "version": 1,
+  "attempts": [
+   {
+    "read": 0,
+    "result": "committed v1"
+   }
+  ]
+ },
+ "result": {
+  "summary": {
+   "listed": 86,
+   "new_to_memory": 0,
+   "still_listed": 0,
+   "missing_from_list": 0,
+   "confirmed_gone": 0,
+   "kept_by_filter": 0
+  },
+  "checks": [
+   {
+    "verdict": "supported",
+    "claim": {
+     "type": "count",
+     "field": "listed",
+     "source": "lever-spotify",
+     "value": 86
+    },
+    "evidence": "raw/lever-spotify.json",
+    "claimed": 86,
+    "recomputed": 86
+   }
+  ],
+  "diff_sizes": {
+   "baseline": true,
+   "new_to_memory": 0,
+   "still_listed": 0,
+   "missing": 0
+  }
+ },
+ "budget_used": {
+  "requests": 0,
+  "claude_calls": 0
+ }
+}

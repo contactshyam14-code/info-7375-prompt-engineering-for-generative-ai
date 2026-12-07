@@ -1,0 +1,14 @@
+[
+ {
+  "verdict": "supported",
+  "claim": {
+   "type": "count",
+   "field": "listed",
+   "source": "greenhouse-formlabs",
+   "value": 250
+  },
+  "evidence": "raw/greenhouse-formlabs.json",
+  "claimed": 250,
+  "recomputed": 250
+ }
+]

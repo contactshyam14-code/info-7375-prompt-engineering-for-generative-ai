@@ -1,0 +1,26 @@
+{
+ "data": {
+  "postings": {
+   "greenhouse:formlabs:9900001": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184633-SEEDED-injection",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Supply Chain Analyst"
+   }
+  }
+ },
+ "updated": "2026-12-06T18:46:42-05:00",
+ "version": 1,
+ "writer": "W-A"
+}

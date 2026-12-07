@@ -1,0 +1,76 @@
+{
+ "watcher": "W-B",
+ "source": "lever-spotify",
+ "run": "2026-12-06T184536-live-day2",
+ "seeded": false,
+ "stops": [],
+ "refusals": [],
+ "not_run": [],
+ "memory_version_read": 2,
+ "memory_write": {
+  "ok": true,
+  "version": 3,
+  "attempts": [
+   {
+    "read": 2,
+    "result": "committed v3"
+   }
+  ]
+ },
+ "notes_write": {
+  "ok": true,
+  "version": 3,
+  "attempts": [
+   {
+    "read": 2,
+    "result": "committed v3"
+   }
+  ]
+ },
+ "result": {
+  "summary": {
+   "listed": 110,
+   "new_to_memory": 48,
+   "still_listed": 62,
+   "missing_from_list": 24,
+   "confirmed_gone": 15,
+   "kept_by_filter": 0
+  },
+  "checks": [
+   {
+    "verdict": "supported",
+    "claim": {
+     "type": "count",
+     "field": "listed",
+     "source": "lever-spotify",
+     "value": 110
+    },
+    "evidence": "raw/lever-spotify.json",
+    "claimed": 110,
+    "recomputed": 110
+   },
+   {
+    "verdict": "supported",
+    "claim": {
+     "type": "count",
+     "field": "new_to_memory",
+     "source": "lever-spotify",
+     "value": 48
+    },
+    "evidence": "raw/lever-spotify.json + memory_before.json",
+    "claimed": 48,
+    "recomputed": 48
+   }
+  ],
+  "diff_sizes": {
+   "baseline": false,
+   "new_to_memory": 48,
+   "still_listed": 62,
+   "missing": 24
+  }
+ },
+ "budget_used": {
+  "requests": 16,
+  "claude_calls": 0
+ }
+}

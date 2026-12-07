@@ -1,0 +1,9 @@
+{
+  "_note": "PLAN.md section 2.1; owner confirmed formlabs + spotify on 2026-12-06.",
+  "watchers": [
+    {"name": "W-A", "ats": "greenhouse", "board": "formlabs", "seeded_day1": "seeded/day1-2026-11-10/greenhouse-formlabs.json"},
+    {"name": "W-B", "ats": "lever", "board": "spotify", "seeded_day1": "seeded/day1-2026-11-10/lever-spotify.json"}
+  ],
+  "seeded_day1_fetched_at": "2026-11-10T21:39:06-05:00",
+  "seeded_day1_origin": "../js2-loop-tools-diff/jobs/runs/2026-11-10T213906-after-patch/raw (JS2 real run; fetched_at = that run's start time from its folder name)"
+}

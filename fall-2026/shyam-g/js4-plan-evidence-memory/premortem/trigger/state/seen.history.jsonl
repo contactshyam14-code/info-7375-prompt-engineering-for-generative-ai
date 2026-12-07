@@ -1,0 +1,3 @@
+{"at": "2026-12-06T18:46:26-05:00", "event": "committed", "writer": "W-A", "version": 1, "sha256": "eac1eb9f2ee2b4c1"}
+{"at": "2026-12-06T18:46:26-05:00", "event": "rejected_stale", "writer": "W-B", "expected": 0, "found": 1}
+{"at": "2026-12-06T18:46:26-05:00", "event": "committed", "writer": "W-B", "version": 2, "sha256": "3354ee59fe39fe05"}

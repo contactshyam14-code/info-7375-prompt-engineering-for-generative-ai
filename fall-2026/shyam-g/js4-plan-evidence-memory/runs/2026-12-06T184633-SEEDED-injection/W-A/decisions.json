@@ -1,0 +1,37 @@
+[
+ {
+  "id": "9900001",
+  "title": "Supply Chain Analyst",
+  "decision": "keep",
+  "reason": "keep:score",
+  "score": 7,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [
+    "boston"
+   ],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [
+    1
+   ],
+   "role_strong": [
+    "supply chain"
+   ],
+   "role_weak": [
+    "analyst"
+   ],
+   "topic": [
+    "excel",
+    "forecasting",
+    "inventory",
+    "procurement",
+    "s&op",
+    "sql",
+    "supplier",
+    "supply chain"
+   ]
+  }
+ }
+]

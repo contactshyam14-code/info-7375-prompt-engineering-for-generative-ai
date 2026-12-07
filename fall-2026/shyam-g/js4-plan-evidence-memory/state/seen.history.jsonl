@@ -1,0 +1,6 @@
+{"at": "2026-12-06T18:45:03-05:00", "event": "committed", "writer": "W-B", "version": 1, "sha256": "43f3f6d0659e09d9"}
+{"at": "2026-12-06T18:45:29-05:00", "event": "rejected_stale", "writer": "W-A", "expected": 0, "found": 1}
+{"at": "2026-12-06T18:45:29-05:00", "event": "committed", "writer": "W-A", "version": 2, "sha256": "02bec93b85613da0"}
+{"at": "2026-12-06T18:45:52-05:00", "event": "committed", "writer": "W-B", "version": 3, "sha256": "bcdf6e3ff896990b"}
+{"at": "2026-12-06T18:46:04-05:00", "event": "rejected_stale", "writer": "W-A", "expected": 2, "found": 3}
+{"at": "2026-12-06T18:46:04-05:00", "event": "committed", "writer": "W-A", "version": 4, "sha256": "ef459516877e638c"}

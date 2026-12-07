@@ -1,0 +1,1976 @@
+[
+ {
+  "id": "8400561",
+  "title": "2027 (Summer) Marketing Events Logistics Intern",
+  "decision": "reject",
+  "reason": "reject:seniority_title",
+  "score": 6,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [
+    "somerville"
+   ],
+   "location_empty": false,
+   "title_exclude": [
+    "intern"
+   ],
+   "years": [],
+   "role_strong": [
+    "logistics"
+   ],
+   "role_weak": [],
+   "topic": [
+    "excel",
+    "inventory",
+    "logistics"
+   ]
+  }
+ },
+ {
+  "id": "8400491",
+  "title": "2027 (Summer) Marketing - Social Media Intern",
+  "decision": "reject",
+  "reason": "reject:seniority_title",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [
+    "somerville"
+   ],
+   "location_empty": false,
+   "title_exclude": [
+    "intern"
+   ],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "8395864",
+  "title": "3D Digital Manufacturing Technician",
+  "decision": "reject",
+  "reason": "reject:no_role_word",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [
+    "billerica"
+   ],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "8428188",
+  "title": "3D Print Production Associate",
+  "decision": "reject",
+  "reason": "reject:no_role_word",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [
+    "billerica"
+   ],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "8383786",
+  "title": "Business Strategy & Analytics Lead",
+  "decision": "reject",
+  "reason": "reject:no_role_word",
+  "score": 4,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [
+    "somerville"
+   ],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [
+    1
+   ],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": [
+    "excel",
+    "power bi",
+    "sql",
+    "tableau"
+   ]
+  }
+ },
+ {
+  "id": "8434896",
+  "title": "Business Systems Engineer Intern (Summer 2027)",
+  "decision": "reject",
+  "reason": "reject:seniority_title",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [
+    "somerville"
+   ],
+   "location_empty": false,
+   "title_exclude": [
+    "intern"
+   ],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "8413030",
+  "title": "Campus Recruiting Intern (Winter/Spring 2027)",
+  "decision": "reject",
+  "reason": "reject:seniority_title",
+  "score": 1,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [
+    "somerville"
+   ],
+   "location_empty": false,
+   "title_exclude": [
+    "intern"
+   ],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": [
+    "logistics"
+   ]
+  }
+ },
+ {
+  "id": "8413881",
+  "title": "Channel Sales Manager - DACH region",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [
+    3
+   ],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "8394950",
+  "title": "Continuity of Supply Chain",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 6,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [
+    2
+   ],
+   "role_strong": [
+    "supply chain"
+   ],
+   "role_weak": [],
+   "topic": [
+    "excel",
+    "supplier",
+    "supply chain"
+   ]
+  }
+ },
+ {
+  "id": "8420448",
+  "title": "Digital Community & Growth Specialist",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [
+    3
+   ],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "8403579",
+  "title": "Electrical Engineer",
+  "decision": "reject",
+  "reason": "reject:no_role_word",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [
+    "somerville"
+   ],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "8402093",
+  "title": "Embedded Software Engineer - Entry Level",
+  "decision": "reject",
+  "reason": "reject:no_role_word",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [
+    "boston"
+   ],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "8416862",
+  "title": "Employee Engagement and Experience Program Manager",
+  "decision": "reject",
+  "reason": "reject:score",
+  "score": 3,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [
+    "somerville"
+   ],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [],
+   "role_strong": [
+    "program manager"
+   ],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "6814218",
+  "title": "Engineering Technician",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "8416844",
+  "title": "Events Logistics Intern (EMEA)",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 6,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [
+    "intern"
+   ],
+   "years": [],
+   "role_strong": [
+    "logistics"
+   ],
+   "role_weak": [],
+   "topic": [
+    "inventory",
+    "logistics",
+    "supply chain"
+   ]
+  }
+ },
+ {
+  "id": "8406030",
+  "title": "Field Service Engineer - Raleigh, NC ",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 1,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": [
+    "logistics"
+   ]
+  }
+ },
+ {
+  "id": "8407140",
+  "title": "Field Service Engineer - Remote",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 1,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": [
+    "logistics"
+   ]
+  }
+ },
+ {
+  "id": "8407175",
+  "title": "Field Service Engineer - UK Remote",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 1,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": [
+    "logistics"
+   ]
+  }
+ },
+ {
+  "id": "8399051",
+  "title": "Finance & Operations Specialist",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 5,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [
+    2
+   ],
+   "role_strong": [],
+   "role_weak": [
+    "operations"
+   ],
+   "topic": [
+    "erp",
+    "excel",
+    "inventory",
+    "procurement",
+    "sap",
+    "supply chain"
+   ]
+  }
+ },
+ {
+  "id": "8399048",
+  "title": "Finance & Operations Staff",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 5,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [
+    "staff"
+   ],
+   "years": [
+    2
+   ],
+   "role_strong": [],
+   "role_weak": [
+    "operations"
+   ],
+   "topic": [
+    "erp",
+    "excel",
+    "inventory",
+    "procurement",
+    "sap",
+    "supply chain"
+   ]
+  }
+ },
+ {
+  "id": "8439451",
+  "title": "Global Commodity Manager",
+  "decision": "reject",
+  "reason": "reject:no_role_word",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [
+    "somerville"
+   ],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [
+    2
+   ],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "8385550",
+  "title": "Global Operations MBA Intern (Summer 2027)",
+  "decision": "reject",
+  "reason": "reject:seniority_title",
+  "score": 4,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [
+    "somerville"
+   ],
+   "location_empty": false,
+   "title_exclude": [
+    "intern"
+   ],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [
+    "operations"
+   ],
+   "topic": [
+    "logistics",
+    "supplier",
+    "supply chain"
+   ]
+  }
+ },
+ {
+  "id": "8385574",
+  "title": "Go-to-Market MBA Intern (Summer 2027)",
+  "decision": "reject",
+  "reason": "reject:seniority_title",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [
+    "somerville"
+   ],
+   "location_empty": false,
+   "title_exclude": [
+    "intern"
+   ],
+   "years": [
+    2
+   ],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "8383783",
+  "title": "Go-to-Market Strategy & Analytics Lead",
+  "decision": "reject",
+  "reason": "reject:no_role_word",
+  "score": 4,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [
+    "somerville"
+   ],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [
+    1
+   ],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": [
+    "excel",
+    "power bi",
+    "sql",
+    "tableau"
+   ]
+  }
+ },
+ {
+  "id": "8401234",
+  "title": "GTM AI Lead (Revenue & Go-To-Market)",
+  "decision": "reject",
+  "reason": "reject:no_role_word",
+  "score": 2,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [
+    "somerville"
+   ],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [
+    5
+   ],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": [
+    "forecasting",
+    "sql"
+   ]
+  }
+ },
+ {
+  "id": "8401220",
+  "title": "Head of AI Transformation, Revenue & Go-To-Market (GTM)",
+  "decision": "reject",
+  "reason": "reject:seniority_title",
+  "score": 2,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [
+    "somerville"
+   ],
+   "location_empty": false,
+   "title_exclude": [
+    "head of"
+   ],
+   "years": [
+    5
+   ],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": [
+    "forecasting",
+    "sql"
+   ]
+  }
+ },
+ {
+  "id": "8415354",
+  "title": "Head of Hardware Product - SLS",
+  "decision": "reject",
+  "reason": "reject:seniority_title",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [
+    "somerville"
+   ],
+   "location_empty": false,
+   "title_exclude": [
+    "head of"
+   ],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "8444711",
+  "title": "Head of Manufacturing Engineering",
+  "decision": "reject",
+  "reason": "reject:seniority_title",
+  "score": 1,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [
+    "somerville"
+   ],
+   "location_empty": false,
+   "title_exclude": [
+    "head of"
+   ],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": [
+    "supply chain"
+   ]
+  }
+ },
+ {
+  "id": "8432917",
+  "title": "Head of Services, EMEA & APAC",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 2,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [
+    "head of"
+   ],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": [
+    "sql",
+    "supply chain"
+   ]
+  }
+ },
+ {
+  "id": "8415340",
+  "title": "Head of Software Product Management ",
+  "decision": "reject",
+  "reason": "reject:seniority_title",
+  "score": 1,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [
+    "somerville"
+   ],
+   "location_empty": false,
+   "title_exclude": [
+    "head of"
+   ],
+   "years": [
+    5
+   ],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": [
+    "excel"
+   ]
+  }
+ },
+ {
+  "id": "8434980",
+  "title": "Industrial Designer - New and Exploratory Projects",
+  "decision": "reject",
+  "reason": "reject:no_role_word",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [
+    "somerville"
+   ],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "8371375",
+  "title": "Manufacturing Engineer - Software",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 2,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [
+    1,
+    3
+   ],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": [
+    "erp",
+    "sql"
+   ]
+  }
+ },
+ {
+  "id": "8401884",
+  "title": "Material Handler 2nd Shift",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 1,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [
+    1,
+    1
+   ],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": [
+    "inventory"
+   ]
+  }
+ },
+ {
+  "id": "8382902",
+  "title": "Materials Sourcing Lead",
+  "decision": "keep",
+  "reason": "keep:score",
+  "score": 7,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [
+    "boston"
+   ],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [
+    5
+   ],
+   "role_strong": [
+    "sourcing"
+   ],
+   "role_weak": [],
+   "topic": [
+    "erp",
+    "excel",
+    "inventory",
+    "procurement",
+    "sap",
+    "sql",
+    "supplier",
+    "supply chain",
+    "tableau"
+   ]
+  }
+ },
+ {
+  "id": "8382840",
+  "title": "Materials Sourcing Lead",
+  "decision": "keep",
+  "reason": "keep:score",
+  "score": 7,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [
+    "somerville"
+   ],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [
+    5
+   ],
+   "role_strong": [
+    "sourcing"
+   ],
+   "role_weak": [],
+   "topic": [
+    "erp",
+    "excel",
+    "inventory",
+    "procurement",
+    "sap",
+    "sql",
+    "supplier",
+    "supply chain",
+    "tableau"
+   ]
+  }
+ },
+ {
+  "id": "8405970",
+  "title": "Mechanical Project Manager",
+  "decision": "keep",
+  "reason": "keep:score",
+  "score": 4,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [
+    "somerville"
+   ],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [],
+   "role_strong": [
+    "project manager"
+   ],
+   "role_weak": [],
+   "topic": [
+    "inventory"
+   ]
+  }
+ },
+ {
+  "id": "8359876",
+  "title": "Operations Systems Analyst",
+  "decision": "keep",
+  "reason": "keep:score",
+  "score": 5,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [
+    "somerville"
+   ],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [
+    2
+   ],
+   "role_strong": [],
+   "role_weak": [
+    "analyst",
+    "operations"
+   ],
+   "topic": [
+    "erp",
+    "excel",
+    "inventory",
+    "logistics",
+    "procurement",
+    "sql",
+    "supply chain"
+   ]
+  }
+ },
+ {
+  "id": "8402426",
+  "title": "Packaging Specialist - 1st or 2nd Shifts",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "8416814",
+  "title": "Partner Sales Manager - DACH region",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [
+    3
+   ],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "8384126",
+  "title": "People Analytics and Systems Analyst",
+  "decision": "reject",
+  "reason": "reject:score",
+  "score": 3,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [
+    "somerville"
+   ],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [
+    "analyst"
+   ],
+   "topic": [
+    "sql",
+    "tableau"
+   ]
+  }
+ },
+ {
+  "id": "8401233",
+  "title": "Principal, AI Transformation – Revenue & GTM",
+  "decision": "reject",
+  "reason": "reject:seniority_title",
+  "score": 2,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [
+    "somerville"
+   ],
+   "location_empty": false,
+   "title_exclude": [
+    "principal"
+   ],
+   "years": [
+    5
+   ],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": [
+    "forecasting",
+    "sql"
+   ]
+  }
+ },
+ {
+  "id": "8399923",
+  "title": "Print Production Intern (Summer 2027)",
+  "decision": "reject",
+  "reason": "reject:seniority_title",
+  "score": 2,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [
+    "somerville"
+   ],
+   "location_empty": false,
+   "title_exclude": [
+    "intern"
+   ],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": [
+    "excel",
+    "logistics"
+   ]
+  }
+ },
+ {
+  "id": "8392883",
+  "title": "Production Equipment Maintenance Technician",
+  "decision": "reject",
+  "reason": "reject:no_role_word",
+  "score": 1,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [
+    "billerica"
+   ],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": [
+    "inventory"
+   ]
+  }
+ },
+ {
+  "id": "8383697",
+  "title": "Revenue Strategy & Analytics Lead",
+  "decision": "reject",
+  "reason": "reject:no_role_word",
+  "score": 4,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [
+    "somerville"
+   ],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [
+    1
+   ],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": [
+    "excel",
+    "power bi",
+    "sql",
+    "tableau"
+   ]
+  }
+ },
+ {
+  "id": "8401219",
+  "title": "Revenue Strategy & Analytics Manager",
+  "decision": "reject",
+  "reason": "reject:no_role_word",
+  "score": 4,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [
+    "somerville"
+   ],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [
+    1
+   ],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": [
+    "excel",
+    "power bi",
+    "sql",
+    "tableau"
+   ]
+  }
+ },
+ {
+  "id": "8416815",
+  "title": "Sales Manager DACH region – Partner Business",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [
+    3
+   ],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "8414213",
+  "title": "Sales Recruiter",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "8440017",
+  "title": "Sales Representative",
+  "decision": "reject",
+  "reason": "reject:no_role_word",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [
+    "somerville"
+   ],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "8439991",
+  "title": "Sales Representative",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "8444803",
+  "title": "Senior Advanced Manufacturing Manager",
+  "decision": "reject",
+  "reason": "reject:seniority_title",
+  "score": 4,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [
+    "somerville"
+   ],
+   "location_empty": false,
+   "title_exclude": [
+    "senior"
+   ],
+   "years": [
+    3,
+    5
+   ],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": [
+    "power bi",
+    "sql",
+    "supply chain",
+    "tableau"
+   ]
+  }
+ },
+ {
+  "id": "8385124",
+  "title": "Senior C++ Software Engineer, 3D Desktop Application",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [
+    "senior"
+   ],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "8432845",
+  "title": "Senior C++ Software Engineer (Relocation to Budapest, HU)",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [
+    "senior"
+   ],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "8432841",
+  "title": "Senior C++ Software Engineer (Relocation to Budapest, HU)",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [
+    "senior"
+   ],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "8432844",
+  "title": "Senior C++ Software Engineer (Relocation to Budapest, HU)",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [
+    "senior"
+   ],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "8403662",
+  "title": "Senior Electrical Engineer",
+  "decision": "reject",
+  "reason": "reject:seniority_title",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [
+    "somerville"
+   ],
+   "location_empty": false,
+   "title_exclude": [
+    "senior"
+   ],
+   "years": [
+    2
+   ],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "8434921",
+  "title": "Senior Industrial Designer",
+  "decision": "reject",
+  "reason": "reject:seniority_title",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [
+    "somerville"
+   ],
+   "location_empty": false,
+   "title_exclude": [
+    "senior"
+   ],
+   "years": [
+    2
+   ],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "8415364",
+  "title": "Senior Product Manager, Hardware",
+  "decision": "reject",
+  "reason": "reject:seniority_title",
+  "score": 3,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [
+    "somerville"
+   ],
+   "location_empty": false,
+   "title_exclude": [
+    "senior"
+   ],
+   "years": [],
+   "role_strong": [
+    "product manager"
+   ],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "8414304",
+  "title": "Senior Recruiter ",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [
+    "senior"
+   ],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "8403654",
+  "title": "Senior Technical Program Manager",
+  "decision": "reject",
+  "reason": "reject:seniority_title",
+  "score": 4,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [
+    "somerville"
+   ],
+   "location_empty": false,
+   "title_exclude": [
+    "senior"
+   ],
+   "years": [
+    2
+   ],
+   "role_strong": [
+    "program manager"
+   ],
+   "role_weak": [],
+   "topic": [
+    "supply chain"
+   ]
+  }
+ },
+ {
+  "id": "8400630",
+  "title": "Senior Technical Recruiter",
+  "decision": "reject",
+  "reason": "reject:seniority_title",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [
+    "somerville"
+   ],
+   "location_empty": false,
+   "title_exclude": [
+    "senior"
+   ],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "8407161",
+  "title": "Serviceingenieur im Außendienst - Remote (m/w/d)",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "8395239",
+  "title": "Social Media and Community Operations Specialist",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 1,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [
+    3
+   ],
+   "role_strong": [],
+   "role_weak": [
+    "operations"
+   ],
+   "topic": []
+  }
+ },
+ {
+  "id": "8416639",
+  "title": "Software Engineer Intern (Full stack)",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [
+    "intern"
+   ],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "8395158",
+  "title": "System Integration Engineer",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "8420453",
+  "title": "Technical Community Manager",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [
+    3
+   ],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "8403504",
+  "title": "Technical Program Manager",
+  "decision": "keep",
+  "reason": "keep:score",
+  "score": 4,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [
+    "somerville"
+   ],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [],
+   "role_strong": [
+    "program manager"
+   ],
+   "role_weak": [],
+   "topic": [
+    "supply chain"
+   ]
+  }
+ },
+ {
+  "id": "8440001",
+  "title": "Technical Sales Representative",
+  "decision": "reject",
+  "reason": "reject:no_role_word",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [
+    "somerville"
+   ],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "8439990",
+  "title": "Technical Sales Representative",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "8440026",
+  "title": "Technical Sales Representative (0-5 years experience)",
+  "decision": "reject",
+  "reason": "reject:no_role_word",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [
+    "somerville"
+   ],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "8439994",
+  "title": "Technical Sales Representative (0-5 years experience)",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "8439995",
+  "title": "Technical Sales Representative (December 2026 Grad)",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "8440027",
+  "title": "Technical Sales Representative (December 2026 Grad)",
+  "decision": "reject",
+  "reason": "reject:no_role_word",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [
+    "somerville"
+   ],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "8367801",
+  "title": "Technical Sales Representative (June 2027 Start)",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "8440030",
+  "title": "Technical Sales Solutions Specialist",
+  "decision": "reject",
+  "reason": "reject:no_role_word",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [
+    "somerville"
+   ],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "8439996",
+  "title": "Technical Sales Solutions Specialist",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "8392306",
+  "title": "Technical Sales Solutions Specialist - French Speaking ",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "8392309",
+  "title": "Technical Sales Solutions Specialist - German Speaking",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "8392310",
+  "title": "Technical Sales Solutions Specialist - Italian Speaking",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "8385242",
+  "title": "Technical Support Specialist - French speaking (fresh STEM grads)",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "8385243",
+  "title": "Technical Support Specialist - German speaking (fresh STEM grads)",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "8419363",
+  "title": "Technical Support Specialist Intern - French speaking",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [
+    "intern"
+   ],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "8419362",
+  "title": "Technical Support Specialist Intern - German speaking",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [
+    "intern"
+   ],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "8419345",
+  "title": "Technical Support Specialist Intern - Italian speaking",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [
+    "intern"
+   ],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "8434614",
+  "title": "Technology Operations Intern (Summer 2027)",
+  "decision": "reject",
+  "reason": "reject:seniority_title",
+  "score": 2,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [
+    "somerville"
+   ],
+   "location_empty": false,
+   "title_exclude": [
+    "intern"
+   ],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [
+    "operations"
+   ],
+   "topic": [
+    "inventory"
+   ]
+  }
+ },
+ {
+  "id": "8441912",
+  "title": "Vice President of Operations",
+  "decision": "reject",
+  "reason": "reject:seniority_title",
+  "score": 4,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [
+    "somerville"
+   ],
+   "location_empty": false,
+   "title_exclude": [
+    "vice president"
+   ],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [
+    "operations"
+   ],
+   "topic": [
+    "forecasting",
+    "logistics",
+    "supply chain"
+   ]
+  }
+ },
+ {
+  "id": "8395549",
+  "title": "Video Content Creator Intern (Summer 2027)",
+  "decision": "reject",
+  "reason": "reject:seniority_title",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [
+    "somerville"
+   ],
+   "location_empty": false,
+   "title_exclude": [
+    "intern"
+   ],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "8416861",
+  "title": "Workplace and Employee Experience Lead",
+  "decision": "reject",
+  "reason": "reject:no_role_word",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [
+    "somerville"
+   ],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "8414498",
+  "title": "Workplace Experience Program Manager",
+  "decision": "reject",
+  "reason": "reject:score",
+  "score": 3,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [
+    "somerville"
+   ],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [],
+   "role_strong": [
+    "program manager"
+   ],
+   "role_weak": [],
+   "topic": []
+  }
+ }
+]

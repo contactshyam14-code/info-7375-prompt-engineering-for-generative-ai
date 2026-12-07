@@ -1,0 +1,9 @@
+{
+ "listed": 110,
+ "new_to_memory": 99,
+ "still_listed": 62,
+ "missing_from_list": 24,
+ "confirmed_gone": 15,
+ "kept_by_filter": 0,
+ "_SEEDED": "new_to_memory planted as 99 by plant_error.py"
+}

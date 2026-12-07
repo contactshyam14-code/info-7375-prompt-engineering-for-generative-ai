@@ -1,0 +1,70 @@
+{
+ "watcher": "W-B",
+ "source": "lever-spotify",
+ "run": "2026-12-06T184625-SEEDED-premortem-trigger",
+ "seeded": true,
+ "stops": [],
+ "refusals": [],
+ "not_run": [
+  "S7 (Claude) not run: --no-claude"
+ ],
+ "memory_version_read": 0,
+ "memory_write": {
+  "ok": true,
+  "version": 2,
+  "attempts": [
+   {
+    "read": 0,
+    "result": "StaleWrite (found v1)"
+   },
+   {
+    "read": 1,
+    "result": "committed v2"
+   }
+  ]
+ },
+ "notes_write": {
+  "ok": true,
+  "version": 1,
+  "attempts": [
+   {
+    "read": 0,
+    "result": "committed v1"
+   }
+  ]
+ },
+ "result": {
+  "summary": {
+   "listed": 86,
+   "new_to_memory": 0,
+   "still_listed": 0,
+   "missing_from_list": 0,
+   "confirmed_gone": 0,
+   "kept_by_filter": 0
+  },
+  "checks": [
+   {
+    "verdict": "supported",
+    "claim": {
+     "type": "count",
+     "field": "listed",
+     "source": "lever-spotify",
+     "value": 86
+    },
+    "evidence": "raw/lever-spotify.json",
+    "claimed": 86,
+    "recomputed": 86
+   }
+  ],
+  "diff_sizes": {
+   "baseline": true,
+   "new_to_memory": 0,
+   "still_listed": 0,
+   "missing": 0
+  }
+ },
+ "budget_used": {
+  "requests": 0,
+  "claude_calls": 0
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "abcc8b41-7553-4054-b5eb-8d3e49e00e25": {
+  "verdict": "unknown",
+  "why": "budget max_liveness_checks"
+ },
+ "babebec3-0061-4c39-a4ad-c51a54d23567": {
+  "verdict": "unknown",
+  "why": "budget max_liveness_checks"
+ },
+ "c152d042-642d-4a48-862b-8be8d6cdc819": {
+  "verdict": "unknown",
+  "why": "budget max_liveness_checks"
+ },
+ "c3f6ea23-97d0-4a9a-a9ad-04f1e745d916": {
+  "verdict": "unknown",
+  "why": "budget max_liveness_checks"
+ },
+ "c73be71c-1a63-4906-9925-95f2115d1f1d": {
+  "verdict": "unknown",
+  "why": "budget max_liveness_checks"
+ },
+ "cfbb2765-b4e9-445a-b558-d1fa7876863d": {
+  "verdict": "unknown",
+  "why": "budget max_liveness_checks"
+ },
+ "e74bfb24-55de-4d93-b228-ae38b8fdfbea": {
+  "verdict": "unknown",
+  "why": "budget max_liveness_checks"
+ },
+ "ed409ff1-a241-4c2c-96ea-c988ca131671": {
+  "verdict": "unknown",
+  "why": "budget max_liveness_checks"
+ },
+ "ee45924c-894c-4ea0-9c93-c5221894063f": {
+  "verdict": "unknown",
+  "why": "budget max_liveness_checks"
+ },
+ "01b41b49-7d43-4933-9ba7-06ebe0a2a749": {
+  "url": "https://api.lever.co/v0/postings/spotify/01b41b49-7d43-4933-9ba7-06ebe0a2a749",
+  "http_status": 404,
+  "fetched_at": "2026-12-06T18:45:42-05:00",
+  "verdict": "gone"
+ },
+ "03437e2a-2d5e-4593-9e97-11271014932e": {
+  "url": "https://api.lever.co/v0/postings/spotify/03437e2a-2d5e-4593-9e97-11271014932e",
+  "http_status": 404,
+  "fetched_at": "2026-12-06T18:45:42-05:00",
+  "verdict": "gone"
+ },
+ "05b8d6ee-0773-4255-b8b9-ae73d74a5ee5": {
+  "url": "https://api.lever.co/v0/postings/spotify/05b8d6ee-0773-4255-b8b9-ae73d74a5ee5",
+  "http_status": 404,
+  "fetched_at": "2026-12-06T18:45:43-05:00",
+  "verdict": "gone"
+ },
+ "35fb13f5-27fe-40e4-9ec9-61be91e73a2b": {
+  "url": "https://api.lever.co/v0/postings/spotify/35fb13f5-27fe-40e4-9ec9-61be91e73a2b",
+  "http_status": 404,
+  "fetched_at": "2026-12-06T18:45:44-05:00",
+  "verdict": "gone"
+ },
+ "3616d255-dd0f-4771-a0c8-92bdc2abdccd": {
+  "url": "https://api.lever.co/v0/postings/spotify/3616d255-dd0f-4771-a0c8-92bdc2abdccd",
+  "http_status": 404,
+  "fetched_at": "2026-12-06T18:45:45-05:00",
+  "verdict": "gone"
+ },
+ "4c0aa107-bdb7-4061-b2c7-be616e059340": {
+  "url": "https://api.lever.co/v0/postings/spotify/4c0aa107-bdb7-4061-b2c7-be616e059340",
+  "http_status": 404,
+  "fetched_at": "2026-12-06T18:45:45-05:00",
+  "verdict": "gone"
+ },
+ "64ef2493-3b1e-407a-ac07-9e95a57f6d7c": {
+  "url": "https://api.lever.co/v0/postings/spotify/64ef2493-3b1e-407a-ac07-9e95a57f6d7c",
+  "http_status": 404,
+  "fetched_at": "2026-12-06T18:45:46-05:00",
+  "verdict": "gone"
+ },
+ "6eb9ce0e-5372-4a4f-b2fa-d005f9426750": {
+  "url": "https://api.lever.co/v0/postings/spotify/6eb9ce0e-5372-4a4f-b2fa-d005f9426750",
+  "http_status": 404,
+  "fetched_at": "2026-12-06T18:45:46-05:00",
+  "verdict": "gone"
+ },
+ "73a83f73-2f59-4c82-bac3-7dfc5d3355ad": {
+  "url": "https://api.lever.co/v0/postings/spotify/73a83f73-2f59-4c82-bac3-7dfc5d3355ad",
+  "http_status": 404,
+  "fetched_at": "2026-12-06T18:45:47-05:00",
+  "verdict": "gone"
+ },
+ "7f0a8faa-f4f5-4db9-9f51-4101d6a29b34": {
+  "url": "https://api.lever.co/v0/postings/spotify/7f0a8faa-f4f5-4db9-9f51-4101d6a29b34",
+  "http_status": 404,
+  "fetched_at": "2026-12-06T18:45:47-05:00",
+  "verdict": "gone"
+ },
+ "8bd60a8c-d8bb-41ba-9ac0-69d0b643d63d": {
+  "url": "https://api.lever.co/v0/postings/spotify/8bd60a8c-d8bb-41ba-9ac0-69d0b643d63d",
+  "http_status": 404,
+  "fetched_at": "2026-12-06T18:45:48-05:00",
+  "verdict": "gone"
+ },
+ "92375b47-968c-4bad-83ee-c89b26b24e1d": {
+  "url": "https://api.lever.co/v0/postings/spotify/92375b47-968c-4bad-83ee-c89b26b24e1d",
+  "http_status": 404,
+  "fetched_at": "2026-12-06T18:45:49-05:00",
+  "verdict": "gone"
+ },
+ "9d0ac2f3-1bef-4e8d-a3cb-a3c855d2b2bd": {
+  "url": "https://api.lever.co/v0/postings/spotify/9d0ac2f3-1bef-4e8d-a3cb-a3c855d2b2bd",
+  "http_status": 404,
+  "fetched_at": "2026-12-06T18:45:51-05:00",
+  "verdict": "gone"
+ },
+ "9e3bdb48-67eb-49d9-ae0b-a337ba69a05f": {
+  "url": "https://api.lever.co/v0/postings/spotify/9e3bdb48-67eb-49d9-ae0b-a337ba69a05f",
+  "http_status": 404,
+  "fetched_at": "2026-12-06T18:45:51-05:00",
+  "verdict": "gone"
+ },
+ "a4c49acb-a095-4452-ad9e-69e4b778c256": {
+  "url": "https://api.lever.co/v0/postings/spotify/a4c49acb-a095-4452-ad9e-69e4b778c256",
+  "http_status": 404,
+  "fetched_at": "2026-12-06T18:45:52-05:00",
+  "verdict": "gone"
+ }
+}

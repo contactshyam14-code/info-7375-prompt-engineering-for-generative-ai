@@ -1,0 +1,298 @@
+{
+ "watcher": "W-A",
+ "source": "greenhouse-formlabs",
+ "run": "2026-12-06T184536-live-day2",
+ "seeded": false,
+ "stops": [],
+ "refusals": [],
+ "not_run": [
+  "S7 skipped for 8359876: budget max_claude_calls",
+  "S7 skipped for 8403504: budget max_claude_calls"
+ ],
+ "memory_version_read": 2,
+ "memory_write": {
+  "ok": true,
+  "version": 4,
+  "attempts": [
+   {
+    "read": 2,
+    "result": "StaleWrite (found v3)"
+   },
+   {
+    "read": 3,
+    "result": "committed v4"
+   }
+  ]
+ },
+ "notes_write": {
+  "ok": true,
+  "version": 4,
+  "attempts": [
+   {
+    "read": 3,
+    "result": "committed v4"
+   }
+  ]
+ },
+ "result": {
+  "summary": {
+   "listed": 278,
+   "new_to_memory": 88,
+   "still_listed": 190,
+   "missing_from_list": 60,
+   "confirmed_gone": 15,
+   "kept_by_filter": 5
+  },
+  "checks": [
+   {
+    "verdict": "supported",
+    "claim": {
+     "type": "count",
+     "field": "listed",
+     "source": "greenhouse-formlabs",
+     "value": 278
+    },
+    "evidence": "raw/greenhouse-formlabs.json",
+    "claimed": 278,
+    "recomputed": 278
+   },
+   {
+    "verdict": "supported",
+    "claim": {
+     "type": "count",
+     "field": "new_to_memory",
+     "source": "greenhouse-formlabs",
+     "value": 88
+    },
+    "evidence": "raw/greenhouse-formlabs.json + memory_before.json",
+    "claimed": 88,
+    "recomputed": 88
+   },
+   {
+    "verdict": "supported",
+    "claim": {
+     "source": "greenhouse-formlabs",
+     "id": "8382902",
+     "by": "claude -p (S7)",
+     "type": "live",
+     "value": true
+    },
+    "evidence": "GET https://boards-api.greenhouse.io/v1/boards/formlabs/jobs/8382902 -> HTTP 200",
+    "checked_at": "2026-12-06T18:46:04-05:00",
+    "http_status": 200
+   },
+   {
+    "verdict": "supported",
+    "claim": {
+     "source": "greenhouse-formlabs",
+     "id": "8382902",
+     "by": "claude -p (S7)",
+     "type": "location",
+     "value": "Boston, MA"
+    },
+    "evidence": "raw/greenhouse-formlabs.json id=8382902 location='Boston, MA'"
+   },
+   {
+    "verdict": "supported",
+    "claim": {
+     "source": "greenhouse-formlabs",
+     "id": "8382902",
+     "by": "claude -p (S7)",
+     "type": "work_auth",
+     "value": "not_stated",
+     "quote": null
+    },
+    "evidence": "raw/greenhouse-formlabs.json id=8382902 source=not_stated []",
+    "source_reading": "not_stated"
+   },
+   {
+    "verdict": "supported",
+    "claim": {
+     "source": "greenhouse-formlabs",
+     "id": "8382902",
+     "by": "claude -p (S7)",
+     "type": "pay",
+     "value": {
+      "min": 120000,
+      "max": 170000
+     }
+    },
+    "evidence": "raw/greenhouse-formlabs.json id=8382902 source amounts [120000, 170000]"
+   },
+   {
+    "verdict": "supported",
+    "claim": {
+     "source": "greenhouse-formlabs",
+     "id": "8382902",
+     "by": "claude -p (S7)",
+     "type": "recently_published",
+     "value": "2026-11-12"
+    },
+    "evidence": "raw/greenhouse-formlabs.json id=8382902 first_published=2026-11-12"
+   },
+   {
+    "verdict": "supported",
+    "claim": {
+     "source": "greenhouse-formlabs",
+     "id": "8382902",
+     "by": "claude -p (S7)",
+     "type": "remote",
+     "value": false
+    },
+    "evidence": "raw/greenhouse-formlabs.json id=8382902 location='boston, ma'"
+   },
+   {
+    "verdict": "insufficient",
+    "claim": {
+     "source": "greenhouse-formlabs",
+     "id": "8382840",
+     "by": "claude -p (S7)",
+     "type": "live",
+     "value": true
+    },
+    "evidence": "budget: live check not run"
+   },
+   {
+    "verdict": "supported",
+    "claim": {
+     "source": "greenhouse-formlabs",
+     "id": "8382840",
+     "by": "claude -p (S7)",
+     "type": "location",
+     "value": "Somerville, MA"
+    },
+    "evidence": "raw/greenhouse-formlabs.json id=8382840 location='Somerville, MA'"
+   },
+   {
+    "verdict": "supported",
+    "claim": {
+     "source": "greenhouse-formlabs",
+     "id": "8382840",
+     "by": "claude -p (S7)",
+     "type": "work_auth",
+     "value": "not_stated",
+     "quote": null
+    },
+    "evidence": "raw/greenhouse-formlabs.json id=8382840 source=not_stated []",
+    "source_reading": "not_stated"
+   },
+   {
+    "verdict": "supported",
+    "claim": {
+     "source": "greenhouse-formlabs",
+     "id": "8382840",
+     "by": "claude -p (S7)",
+     "type": "pay",
+     "value": {
+      "min": 120000,
+      "max": 170000
+     }
+    },
+    "evidence": "raw/greenhouse-formlabs.json id=8382840 source amounts [120000, 170000]"
+   },
+   {
+    "verdict": "supported",
+    "claim": {
+     "source": "greenhouse-formlabs",
+     "id": "8382840",
+     "by": "claude -p (S7)",
+     "type": "recently_published",
+     "value": "2026-11-12"
+    },
+    "evidence": "raw/greenhouse-formlabs.json id=8382840 first_published=2026-11-12"
+   },
+   {
+    "verdict": "supported",
+    "claim": {
+     "source": "greenhouse-formlabs",
+     "id": "8382840",
+     "by": "claude -p (S7)",
+     "type": "remote",
+     "value": false
+    },
+    "evidence": "raw/greenhouse-formlabs.json id=8382840 location='somerville, ma'"
+   },
+   {
+    "verdict": "insufficient",
+    "claim": {
+     "source": "greenhouse-formlabs",
+     "id": "8405970",
+     "by": "claude -p (S7)",
+     "type": "live",
+     "value": true
+    },
+    "evidence": "budget: live check not run"
+   },
+   {
+    "verdict": "supported",
+    "claim": {
+     "source": "greenhouse-formlabs",
+     "id": "8405970",
+     "by": "claude -p (S7)",
+     "type": "location",
+     "value": "Somerville, MA"
+    },
+    "evidence": "raw/greenhouse-formlabs.json id=8405970 location='Somerville, MA'"
+   },
+   {
+    "verdict": "supported",
+    "claim": {
+     "source": "greenhouse-formlabs",
+     "id": "8405970",
+     "by": "claude -p (S7)",
+     "type": "work_auth",
+     "value": "not_stated",
+     "quote": null
+    },
+    "evidence": "raw/greenhouse-formlabs.json id=8405970 source=not_stated []",
+    "source_reading": "not_stated"
+   },
+   {
+    "verdict": "supported",
+    "claim": {
+     "source": "greenhouse-formlabs",
+     "id": "8405970",
+     "by": "claude -p (S7)",
+     "type": "pay",
+     "value": {
+      "min": 90000,
+      "max": 110000
+     }
+    },
+    "evidence": "raw/greenhouse-formlabs.json id=8405970 source amounts [90000, 110000]"
+   },
+   {
+    "verdict": "supported",
+    "claim": {
+     "source": "greenhouse-formlabs",
+     "id": "8405970",
+     "by": "claude -p (S7)",
+     "type": "recently_published",
+     "value": "2026-11-20"
+    },
+    "evidence": "raw/greenhouse-formlabs.json id=8405970 first_published=2026-11-20"
+   },
+   {
+    "verdict": "supported",
+    "claim": {
+     "source": "greenhouse-formlabs",
+     "id": "8405970",
+     "by": "claude -p (S7)",
+     "type": "remote",
+     "value": false
+    },
+    "evidence": "raw/greenhouse-formlabs.json id=8405970 location='somerville, ma'"
+   }
+  ],
+  "diff_sizes": {
+   "baseline": false,
+   "new_to_memory": 88,
+   "still_listed": 190,
+   "missing": 60
+  }
+ },
+ "budget_used": {
+  "requests": 17,
+  "claude_calls": 3
+ }
+}

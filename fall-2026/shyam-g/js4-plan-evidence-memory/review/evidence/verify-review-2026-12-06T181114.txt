@@ -1,0 +1,37 @@
+verify_review.py — checks of Claude's review of PLAN.md v0.1 (written by Claude, run by the owner)
+run at: 2026-12-06T18:11:14-05:00
+python: 3.12.5 (C:\Python312\python.exe)
+saved responses: C:\Users\Shyam\JOB_Agent\js2-loop-tools-diff\jobs\runs\2026-11-10T213906-after-patch\raw
+
+=== R1: is PLAN v0.1's check-then-os.replace write atomic? ===
+Design copied from PLAN.md v0.1 section 6: read version, compare, write temp, os.replace.
+  trial 1: W-A wrote version 8; W-B wrote version 8; final {"version": 8, "writer": "W-A"}  -> both wrote v8 -> one write LOST, no error
+  trial 2: W-A CRASHED PermissionError: [WinError 5] Access is denied: 'C:\\Users\\Shyam\\AppData\\Local\\Temp\\js4-r1-r5nkujtp\\W-A.tmp' -> 'C:\\Users\\Shyam\\AppData\\Local\\Temp\\js4-r1-r5nkujtp\\state.json'; W-B wrote version 8; final {"version": 8, "writer": "W-B"}  -> a writer CRASHED with an OS error, not StaleWrite (design did not catch the conflict)
+  trial 3: W-A wrote version 8; W-B wrote version 8; final {"version": 8, "writer": "W-A"}  -> both wrote v8 -> one write LOST, no error
+  trial 4: W-A wrote version 8; W-B wrote version 8; final {"version": 8, "writer": "W-A"}  -> both wrote v8 -> one write LOST, no error
+  trial 5: W-A wrote version 8; W-B wrote version 8; final {"version": 8, "writer": "W-B"}  -> both wrote v8 -> one write LOST, no error
+  RESULT: of 5 trials: 4 lost a write silently, 1 crashed with an OS error, 0 raised StaleWrite.
+
+=== R2(b): what does a closed Greenhouse posting return? ===
+  GET https://boards-api.greenhouse.io/v1/boards/formlabs/jobs -> HTTP 200
+  saved 2026-11-10 (JS2 after-patch raw): 250 ids; listed now: 278; in saved but not listed now: 60
+  GET https://boards-api.greenhouse.io/v1/boards/formlabs/jobs/7909577 -> HTTP 404
+  GET https://boards-api.greenhouse.io/v1/boards/formlabs/jobs/7984685 -> HTTP 404
+  GET https://boards-api.greenhouse.io/v1/boards/formlabs/jobs/7984928 -> HTTP 404
+  control (still listed) GET https://boards-api.greenhouse.io/v1/boards/formlabs/jobs/5643284 -> HTTP 200
+  RESULT: missing ids returned [404, 404, 404]. All 404: PLAN's '404 means gone' rule matches.
+
+=== R2(a): does Lever page the postings list? ===
+  GET https://api.lever.co/v0/postings/spotify?mode=json -> HTTP 200, 110 postings
+  GET https://api.lever.co/v0/postings/spotify?mode=json&limit=5 -> HTTP 200, 5 postings
+  saved 2026-11-10 (JS2 after-patch raw): 86 postings
+  RESULT: limit is honoured, so the endpoint CAN page; whether the default response is complete is not proven by this check (owner: read Lever's docs on the default).
+
+=== R4: does the source carry its own 'published' date? ===
+  Greenhouse saved job keys: ['absolute_url', 'ai_disclaimer', 'ai_opt_out_request_url', 'application_deadline', 'company_name', 'content', 'data_compliance', 'departments', 'first_published', 'id', 'include_ai_disclaimer', 'internal_job_id', 'language', 'location', 'metadata', 'offices', 'requisition_id', 'title', 'updated_at']
+    updated_at = 2026-11-06T15:46:35-05:00
+    first_published = 2026-09-15T07:45:39-04:00
+  Lever saved posting keys: ['additional', 'additionalPlain', 'applyUrl', 'categories', 'country', 'createdAt', 'description', 'descriptionBody', 'descriptionBodyPlain', 'descriptionPlain', 'hostedUrl', 'id', 'lists', 'opening', 'openingPlain', 'text', 'workplaceType']
+    createdAt = 1792767640768 (2026-10-23T15:00:40.768000+00:00)
+  RESULT: owner decides what each field means; the field list above is what the source sends.
+

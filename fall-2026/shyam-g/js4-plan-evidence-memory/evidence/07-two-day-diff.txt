@@ -1,0 +1,36 @@
+before: state/seen.v2.json version 2 written by W-A at 2026-12-06T18:45:29-05:00
+after:  state/seen.v4.json version 4 written by W-A at 2026-12-06T18:46:04-05:00
+
+== greenhouse:formlabs
+  day 1 remembered: 250; day 2 remembered: 338; new on day 2: 88
+  day 2 status: live 323, gone 15
+  remembered live on day 1, CONFIRMED GONE on day 2 (fresh is not true): 15
+  remembered live, not listed on day 2, NOT checked (budget) - memory still says live: 45
+    greenhouse:formlabs:7909577 'Embedded Software Engineer - Entry Level'
+      - listed=True step=S2 url=https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true fetched_at=2026-11-10T21:39:06-05:00 http=- seeded=True run=2026-12-06T184502-SEEDED-day1-2026-11-10
+      - liveness=gone step=S5 url=https://boards-api.greenhouse.io/v1/boards/formlabs/jobs/7909577 fetched_at=2026-12-06T18:45:37-05:00 http=404 seeded=False run=2026-12-06T184536-live-day2
+    greenhouse:formlabs:7984685 'Production Equipment Maintenance Technician'
+      - listed=True step=S2 url=https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true fetched_at=2026-11-10T21:39:06-05:00 http=- seeded=True run=2026-12-06T184502-SEEDED-day1-2026-11-10
+      - liveness=gone step=S5 url=https://boards-api.greenhouse.io/v1/boards/formlabs/jobs/7984685 fetched_at=2026-12-06T18:45:37-05:00 http=404 seeded=False run=2026-12-06T184536-live-day2
+    greenhouse:formlabs:7984928 'Material Handler 1st Shift and 2nd Shift'
+      - listed=True step=S2 url=https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true fetched_at=2026-11-10T21:39:06-05:00 http=- seeded=True run=2026-12-06T184502-SEEDED-day1-2026-11-10
+      - liveness=gone step=S5 url=https://boards-api.greenhouse.io/v1/boards/formlabs/jobs/7984928 fetched_at=2026-12-06T18:45:37-05:00 http=404 seeded=False run=2026-12-06T184536-live-day2
+    NEW greenhouse:formlabs:6814218 'Engineering Technician' first_seen=2026-12-06T18:45:37-05:00
+    NEW greenhouse:formlabs:8359876 'Operations Systems Analyst' first_seen=2026-12-06T18:45:37-05:00
+
+== lever:spotify
+  day 1 remembered: 86; day 2 remembered: 134; new on day 2: 48
+  day 2 status: live 119, gone 15
+  remembered live on day 1, CONFIRMED GONE on day 2 (fresh is not true): 15
+  remembered live, not listed on day 2, NOT checked (budget) - memory still says live: 9
+    lever:spotify:01b41b49-7d43-4933-9ba7-06ebe0a2a749 'Head of Measurement & Advertising Effectiveness'
+      - listed=True step=S2 url=https://api.lever.co/v0/postings/spotify?mode=json fetched_at=2026-11-10T21:39:06-05:00 http=- seeded=True run=2026-12-06T184502-SEEDED-day1-2026-11-10
+      - liveness=gone step=S5 url=https://api.lever.co/v0/postings/spotify/01b41b49-7d43-4933-9ba7-06ebe0a2a749 fetched_at=2026-12-06T18:45:42-05:00 http=404 seeded=False run=2026-12-06T184536-live-day2
+    lever:spotify:03437e2a-2d5e-4593-9e97-11271014932e 'Product Manager - Data Platform'
+      - listed=True step=S2 url=https://api.lever.co/v0/postings/spotify?mode=json fetched_at=2026-11-10T21:39:06-05:00 http=- seeded=True run=2026-12-06T184502-SEEDED-day1-2026-11-10
+      - liveness=gone step=S5 url=https://api.lever.co/v0/postings/spotify/03437e2a-2d5e-4593-9e97-11271014932e fetched_at=2026-12-06T18:45:42-05:00 http=404 seeded=False run=2026-12-06T184536-live-day2
+    lever:spotify:05b8d6ee-0773-4255-b8b9-ae73d74a5ee5 'Senior Machine Learning Engineer, Personalization'
+      - listed=True step=S2 url=https://api.lever.co/v0/postings/spotify?mode=json fetched_at=2026-11-10T21:39:06-05:00 http=- seeded=True run=2026-12-06T184502-SEEDED-day1-2026-11-10
+      - liveness=gone step=S5 url=https://api.lever.co/v0/postings/spotify/05b8d6ee-0773-4255-b8b9-ae73d74a5ee5 fetched_at=2026-12-06T18:45:43-05:00 http=404 seeded=False run=2026-12-06T184536-live-day2
+    NEW lever:spotify:0bbac931-32eb-4ceb-9477-41f1e8d8b01d 'Growth Manager MENAT+' first_seen=2026-12-06T18:45:41-05:00
+    NEW lever:spotify:10a095c0-ddab-4bf0-a785-95f490a016d8 'Senior Security Engineer - Platform' first_seen=2026-12-06T18:45:41-05:00

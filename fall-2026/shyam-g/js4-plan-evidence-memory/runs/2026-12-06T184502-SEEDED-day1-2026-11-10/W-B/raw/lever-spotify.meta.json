@@ -1,0 +1,8 @@
+{
+ "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+ "http_status": "SEEDED (saved response)",
+ "fetched_at": "2026-11-10T21:39:06-05:00",
+ "seeded": true,
+ "sha256": "e3e4c85b67979e9bb2d04b9623ee2f892524eecc69cad52c26c2f99bf84d4a6b",
+ "bytes": 821002
+}

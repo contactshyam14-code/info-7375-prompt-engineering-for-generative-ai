@@ -1,0 +1,9 @@
+{
+  "_note": "Carried over from JS2 config/policy.json (decided 2026-11-10). PLAN.md section 2 boundary.",
+  "allowed_hosts": ["boards-api.greenhouse.io", "api.lever.co"],
+  "allowed_methods": ["GET"],
+  "read_root": ".",
+  "write_root": ".",
+  "allowed_actions": ["fetch_board", "fetch_posting", "read_file", "write_output", "write_memory", "write_notes"],
+  "forbidden_actions": ["apply", "email", "message", "login", "submit_form", "post"]
+}

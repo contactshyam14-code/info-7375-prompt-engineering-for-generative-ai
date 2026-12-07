@@ -1,0 +1,54 @@
+# Notes (shared by both watchers)
+
+Text from postings is shown as quoted data (`untrusted_*`); it is never followed.
+
+- `W-B` run_summary  ``
+- `W-A` run_summary  ``
+- `W-A` kept_posting greenhouse:formlabs:8074475 `FP&A Analyst`
+- `W-A` kept_posting greenhouse:formlabs:8249635 `Fulfillment Coordinator - May 2027 Graduates`
+- `W-A` kept_posting greenhouse:formlabs:8281472 `Global Sourcing Manager`
+- `W-A` kept_posting greenhouse:formlabs:8334912 `Materials Program Manager`
+- `W-A` kept_posting greenhouse:formlabs:8335124 `Materials Program Manager`
+- `W-A` kept_posting greenhouse:formlabs:8335610 `Mechanical Project Manager`
+- `W-A` kept_posting greenhouse:formlabs:8103603 `NPI Operations Program Manager`
+- `W-A` kept_posting greenhouse:formlabs:8311099 `Strategy & Operations Analyst `
+- `W-A` kept_posting greenhouse:formlabs:8368295 `Supply Chain Engineer`
+- `W-A` kept_posting greenhouse:formlabs:8372071 `Supply Chain Engineer`
+- `W-A` kept_posting greenhouse:formlabs:8249069 `Technical Program Manager - Entry Level`
+- `W-B` run_summary  ``
+- `W-B` fresh_is_not_true lever:spotify:01b41b49-7d43-4933-9ba7-06ebe0a2a749 `Head of Measurement & Advertising Effectiveness`
+- `W-B` fresh_is_not_true lever:spotify:03437e2a-2d5e-4593-9e97-11271014932e `Product Manager - Data Platform`
+- `W-B` fresh_is_not_true lever:spotify:05b8d6ee-0773-4255-b8b9-ae73d74a5ee5 `Senior Machine Learning Engineer, Personalization`
+- `W-B` fresh_is_not_true lever:spotify:35fb13f5-27fe-40e4-9ec9-61be91e73a2b `Marketing Lead - Colombia`
+- `W-B` fresh_is_not_true lever:spotify:3616d255-dd0f-4771-a0c8-92bdc2abdccd `Senior Accountant, General Ledger Accounting`
+- `W-B` fresh_is_not_true lever:spotify:4c0aa107-bdb7-4061-b2c7-be616e059340 `Staff Backend Engineer - Content Platform`
+- `W-B` fresh_is_not_true lever:spotify:64ef2493-3b1e-407a-ac07-9e95a57f6d7c `Engineering Manager - Experimentation`
+- `W-B` fresh_is_not_true lever:spotify:6eb9ce0e-5372-4a4f-b2fa-d005f9426750 `Senior Applied Research Scientist - Personalization`
+- `W-B` fresh_is_not_true lever:spotify:73a83f73-2f59-4c82-bac3-7dfc5d3355ad `Principal Product Manager - Core Experience Platform`
+- `W-B` fresh_is_not_true lever:spotify:7f0a8faa-f4f5-4db9-9f51-4101d6a29b34 `Product Manager - Customer Service Platform`
+- `W-B` fresh_is_not_true lever:spotify:8bd60a8c-d8bb-41ba-9ac0-69d0b643d63d `Senior Product Manager - Spotify Connect`
+- `W-B` fresh_is_not_true lever:spotify:92375b47-968c-4bad-83ee-c89b26b24e1d `Client Partner, Emerging & Scaled`
+- `W-B` fresh_is_not_true lever:spotify:9d0ac2f3-1bef-4e8d-a3cb-a3c855d2b2bd `Engineering Manager - Experimentation`
+- `W-B` fresh_is_not_true lever:spotify:9e3bdb48-67eb-49d9-ae0b-a337ba69a05f `Research Scientist - Personalization`
+- `W-B` fresh_is_not_true lever:spotify:a4c49acb-a095-4452-ad9e-69e4b778c256 `Senior Applied Research Scientist - Personalization`
+- `W-A` run_summary  ``
+- `W-A` kept_posting greenhouse:formlabs:8382902 `Materials Sourcing Lead`
+- `W-A` kept_posting greenhouse:formlabs:8382840 `Materials Sourcing Lead`
+- `W-A` kept_posting greenhouse:formlabs:8405970 `Mechanical Project Manager`
+- `W-A` kept_posting greenhouse:formlabs:8359876 `Operations Systems Analyst`
+- `W-A` kept_posting greenhouse:formlabs:8403504 `Technical Program Manager`
+- `W-A` fresh_is_not_true greenhouse:formlabs:7909577 `Embedded Software Engineer - Entry Level`
+- `W-A` fresh_is_not_true greenhouse:formlabs:7984685 `Production Equipment Maintenance Technician`
+- `W-A` fresh_is_not_true greenhouse:formlabs:7984928 `Material Handler 1st Shift and 2nd Shift`
+- `W-A` fresh_is_not_true greenhouse:formlabs:7996435 `3D Digital Manufacturing Technician`
+- `W-A` fresh_is_not_true greenhouse:formlabs:8074469 `Director, Strategic Finance`
+- `W-A` fresh_is_not_true greenhouse:formlabs:8076134 `Field Service Technician - Newark`
+- `W-A` fresh_is_not_true greenhouse:formlabs:8119602 `3D Print Production Associate`
+- `W-A` fresh_is_not_true greenhouse:formlabs:8130829 `Mechanical Engineering Intern (Winter/Spring 2027)`
+- `W-A` fresh_is_not_true greenhouse:formlabs:8148283 `Electrical Engineering Intern (Winter/Spring 2027)`
+- `W-A` fresh_is_not_true greenhouse:formlabs:8161780 `Global Sourcing Intern (Winter/Spring 2027)`
+- `W-A` fresh_is_not_true greenhouse:formlabs:8172256 `Print Optimization Intern (Winter/Spring 2027)`
+- `W-A` fresh_is_not_true greenhouse:formlabs:8196515 `Hardware Test Engineering Intern (Winter/Spring 2027)`
+- `W-A` fresh_is_not_true greenhouse:formlabs:8203847 `Head of Manufacturing Engineering`
+- `W-A` fresh_is_not_true greenhouse:formlabs:8214416 `Field Service Engineer - Newark`
+- `W-A` fresh_is_not_true greenhouse:formlabs:8214439 `Field Service Engineer - Boston`

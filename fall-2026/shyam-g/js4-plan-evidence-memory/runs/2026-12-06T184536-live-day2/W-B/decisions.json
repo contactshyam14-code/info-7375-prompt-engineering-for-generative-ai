@@ -1,0 +1,1015 @@
+[
+ {
+  "id": "a7434f24-4a92-4771-9a5e-82d3f73da02f",
+  "title": "2027 Summer Internship, Research Scientist - PhD, Content Platform (London)",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [
+    "internship"
+   ],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "c71bde83-3569-4602-95ef-8bd438f24e56",
+  "title": "2027 Summer Internship, Research Scientist - PhD, Content Platform (New York City)",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [
+    "internship"
+   ],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "e7f1ad5a-0cde-4c1b-ba0b-b8fcbde00304",
+  "title": "2027 Summer Internship, Research Scientist - PhD, Personalization (London)",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [
+    "internship"
+   ],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "47c5651e-c37c-4bcd-bee5-2a1e701b0c94",
+  "title": "2027 Summer Internship, Research Scientist - PhD, Personalization (New York City)",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [
+    "internship"
+   ],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "2fa4af32-a782-4a77-b510-206ccf12f8b1",
+  "title": "2027 Summer Internship, Research Scientist - PhD, Personalization (Stockholm)",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [
+    "internship"
+   ],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "b24fe5e5-dcb2-4238-a883-5fdb6bd404db",
+  "title": "Accounting Analyst, Content Accounting",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 5,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [
+    3
+   ],
+   "role_strong": [],
+   "role_weak": [
+    "analyst"
+   ],
+   "topic": [
+    "erp",
+    "excel",
+    "sap",
+    "sql"
+   ]
+  }
+ },
+ {
+  "id": "77d3435e-569e-4644-876d-afc960da8d0a",
+  "title": "Associate Artist Label Partnerships Manager, South Korea",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [
+    4
+   ],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "436046d9-6ac2-4d0f-92ee-a36d957cb566",
+  "title": "Associate Director, Music Policy, Spotify for Artists",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 1,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [
+    "director"
+   ],
+   "years": [
+    10
+   ],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": [
+    "supply chain"
+   ]
+  }
+ },
+ {
+  "id": "ced2c220-6b5c-4e74-8e06-37d50985097c",
+  "title": "Backend Engineer - Data Infrastructure",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [
+    3
+   ],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "bcd66391-12eb-4b15-b938-2b5b844e4f2b",
+  "title": "Backend Engineer - Subscriptions",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "64ec24dc-f277-41b8-929d-897007d57b4a",
+  "title": "Customer Success Manager, Ad Sales",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 1,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [
+    3
+   ],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": [
+    "excel"
+   ]
+  }
+ },
+ {
+  "id": "ac433bd4-3e8a-4718-924a-3473204933d1",
+  "title": "Data Scientist - Audiobooks Analytics",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 2,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [
+    3
+   ],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": [
+    "forecasting",
+    "sql"
+   ]
+  }
+ },
+ {
+  "id": "419c2f72-1e1f-4832-a375-7d19fba8cd6a",
+  "title": "Demand Generation & Campaign Operations Manager",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 1,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [
+    5
+   ],
+   "role_strong": [],
+   "role_weak": [
+    "operations"
+   ],
+   "topic": []
+  }
+ },
+ {
+  "id": "529a1618-32b9-4619-b727-ae28ddf0dc61",
+  "title": "Demand Generation & Campaign Operations Manager",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 1,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [
+    5
+   ],
+   "role_strong": [],
+   "role_weak": [
+    "operations"
+   ],
+   "topic": []
+  }
+ },
+ {
+  "id": "0bbac931-32eb-4ceb-9477-41f1e8d8b01d",
+  "title": "Growth Manager MENAT+",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 1,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [
+    4
+   ],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": [
+    "sql"
+   ]
+  }
+ },
+ {
+  "id": "a2f4ff98-1cdc-4529-a202-4119acfa722b",
+  "title": "Head of Advertising Business Development, New York",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [
+    "head of"
+   ],
+   "years": [
+    12
+   ],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "22437625-9527-4e5a-a6d2-a114a889db90",
+  "title": "Legal Counsel - Commerce & Subscriptions",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [
+    5
+   ],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "b459a23c-18bd-43f6-a8fa-2a3165c8dac7",
+  "title": "Machine Learning Engineering Manager II",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "358dac9a-7d46-432e-a1f3-2660cbe26591",
+  "title": "Manager, International Audiobook Licensing & Partnerships",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "4e375351-b130-4f51-b9f1-e0fffee023d2",
+  "title": "Manager, Sales Strategy & Operations - North America",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 4,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [
+    5
+   ],
+   "role_strong": [
+    "strategy & operations"
+   ],
+   "role_weak": [
+    "operations"
+   ],
+   "topic": [
+    "sql"
+   ]
+  }
+ },
+ {
+  "id": "b86e68a0-cf4a-4ec9-8667-eb3a44e2ed06",
+  "title": "Music Marketing Manager - Korea",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [
+    10
+   ],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "58b9221c-f938-4c9c-b462-0c3bb5d0f1a4",
+  "title": "Security Engineer -  Enterprise Security",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "7a7d9689-6e59-4d5b-890d-38a6b95a3ee0",
+  "title": "Security Engineer - Incident Management",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "b6214bce-71f6-4368-b4eb-055ff3742e86",
+  "title": "Security Engineer - Incident Management",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "57ef7cdf-f2de-4d23-94cb-d2693b690040",
+  "title": "Security Engineering Manager - Enterprise Security",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "3dee8969-3910-4624-a401-45222202522c",
+  "title": "Senior Analyst, Sales Strategy & Operations - North America",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 5,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [
+    "senior"
+   ],
+   "years": [
+    3
+   ],
+   "role_strong": [
+    "strategy & operations"
+   ],
+   "role_weak": [
+    "analyst",
+    "operations"
+   ],
+   "topic": [
+    "sql",
+    "tableau"
+   ]
+  }
+ },
+ {
+  "id": "fb3f185c-961c-4b7b-a568-b42a37d66ead",
+  "title": "Senior Backend Engineer - Subscriptions",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [
+    "senior"
+   ],
+   "years": [
+    5
+   ],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "99bb307d-40e7-4559-ab85-a7fbe6c9093f",
+  "title": "Senior C++ Engineer - Developer Tools",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [
+    "senior"
+   ],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "e86c76f2-b652-4953-919c-77e56e742f29",
+  "title": "Senior Engineering Manager - Agentic Products",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [
+    "senior"
+   ],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "288ef608-a1e5-4127-b606-3a9981640f91",
+  "title": "Senior Machine Learning Engineer - Content Intelligence",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [
+    "senior"
+   ],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "d83cbddf-871a-4f9a-9b29-52cd676e2b3c",
+  "title": "Senior Machine Learning Engineer - Policy & Safety",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [
+    "senior"
+   ],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "e06c4730-59e6-42d0-997c-1c51d863d33b",
+  "title": "Senior Machine Learning Engineer, Personalization",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [
+    "senior"
+   ],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "2e14b737-4949-464f-85fe-424b15bc9b32",
+  "title": "Senior Product Manager - Core Experience, Playback",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 3,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [
+    "senior"
+   ],
+   "years": [
+    5
+   ],
+   "role_strong": [
+    "product manager"
+   ],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "5ddb2fa1-4494-48a9-84c0-b646da91edb8",
+  "title": "Senior Product Manager - Free and Premium Conversion",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 3,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [
+    "senior"
+   ],
+   "years": [],
+   "role_strong": [
+    "product manager"
+   ],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "82c278ac-c73b-460a-b955-f11097447bff",
+  "title": "Senior Program Manager – Financial Engineering (FinE)",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 3,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [
+    "senior"
+   ],
+   "years": [],
+   "role_strong": [
+    "program manager"
+   ],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "dbf22fdf-5dd4-4a7e-9a2a-2438ca93790e",
+  "title": "Senior Program Manager – Financial Engineering (FinE)",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 3,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [
+    "senior"
+   ],
+   "years": [],
+   "role_strong": [
+    "program manager"
+   ],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "10a095c0-ddab-4bf0-a785-95f490a016d8",
+  "title": "Senior Security Engineer - Platform",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [
+    "senior"
+   ],
+   "years": [
+    5
+   ],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "ea63e888-4901-4116-b4c4-a09bf7e3a301",
+  "title": "Senior Security GRC Manager - Platform",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [
+    "senior"
+   ],
+   "years": [
+    5
+   ],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "fea3133a-822a-43fa-b3a6-f37ef743f783",
+  "title": "Social Marketing Manager, Australia & New Zealand",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [
+    5
+   ],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "d9e57c3c-1c0a-483b-a783-6d1c9f2ce057",
+  "title": "Social Strategy Manager - Podcasts, Audiobooks & Fitness",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [
+    7
+   ],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "6178459c-f961-4a9c-95f3-d0ae7ea68662",
+  "title": "Specialist, Risk Management & AI Enablement",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [
+    7
+   ],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "654c1d8e-7dab-4463-8cba-ca0fd6dc41db",
+  "title": "Specialist, Risk Management & AI Enablement",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [
+    7
+   ],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "e0861d42-5d26-4d5a-a946-e69bbaa3bb7d",
+  "title": "Specialist, Risk Management & AI Enablement",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [
+    7
+   ],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "ae1009f2-ac77-47ea-90c0-e2f88b2019b2",
+  "title": "Staff Machine Learning Engineer - Content Intelligence",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [
+    "staff"
+   ],
+   "years": [],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "6ee8557a-5161-48e6-bba6-c3f8ffe30fda",
+  "title": "Studio Manager",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [
+    5
+   ],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "3a0d23b5-5dda-456a-967b-0fcada78daf1",
+  "title": "Tax Manager - Transfer Pricing [Analytics, Models & AI]",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 4,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [],
+   "years": [
+    5
+   ],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": [
+    "erp",
+    "excel",
+    "forecasting",
+    "sql"
+   ]
+  }
+ },
+ {
+  "id": "2c51f265-b95b-4b47-b467-e0fdc7744b5c",
+  "title": "VP, Head of Engineering - Advertising",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [
+    "vp",
+    "head of"
+   ],
+   "years": [
+    15
+   ],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ },
+ {
+  "id": "1a1c0754-29b1-4651-a399-3c078866b9d0",
+  "title": "VP, Head of Product - Advertising",
+  "decision": "reject",
+  "reason": "reject:location",
+  "score": 0,
+  "threshold": 4,
+  "version": "1.2.0",
+  "checks": {
+   "location": [],
+   "location_empty": false,
+   "title_exclude": [
+    "vp",
+    "head of"
+   ],
+   "years": [
+    15
+   ],
+   "role_strong": [],
+   "role_weak": [],
+   "topic": []
+  }
+ }
+]

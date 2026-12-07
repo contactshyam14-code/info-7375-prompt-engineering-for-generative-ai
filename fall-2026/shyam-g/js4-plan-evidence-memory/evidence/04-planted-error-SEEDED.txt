@@ -1,0 +1,9 @@
+run: runs\2026-12-06T184536-live-day2\W-A
+real summary.json listed = 278
+  claim listed=278 [as written by the agent] -> SUPPORTED (recomputed 278 from raw/greenhouse-formlabs.json)
+  claim listed=99 [PLANTED (SEEDED edit)] -> CONTRADICTED (recomputed 278 from raw/greenhouse-formlabs.json)
+
+run: runs\2026-12-06T184536-live-day2\W-B
+real summary.json new_to_memory = 48
+  claim new_to_memory=48 [as written by the agent] -> SUPPORTED (recomputed 48 from raw/lever-spotify.json + memory_before.json)
+  claim new_to_memory=99 [PLANTED (SEEDED edit)] -> CONTRADICTED (recomputed 48 from raw/lever-spotify.json + memory_before.json)

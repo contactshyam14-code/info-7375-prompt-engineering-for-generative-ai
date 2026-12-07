@@ -1,0 +1,257 @@
+{
+ "data": {
+  "entries": [
+   {
+    "detail": {
+     "confirmed_gone": 0,
+     "kept_by_filter": 0,
+     "listed": 86,
+     "missing_from_list": 0,
+     "new_to_memory": 0,
+     "still_listed": 0
+    },
+    "flags": {
+     "instruction_like": false
+    },
+    "kind": "run_summary",
+    "posting_key": null,
+    "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+    "source": {
+     "fetched_at": "2026-11-10T21:39:06-05:00",
+     "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+     "seeded": true,
+     "url": "https://api.lever.co/v0/postings/spotify?mode=json"
+    },
+    "untrusted_excerpt": "",
+    "untrusted_title": "",
+    "watcher": "W-B"
+   },
+   {
+    "detail": {
+     "confirmed_gone": 0,
+     "kept_by_filter": 11,
+     "listed": 250,
+     "missing_from_list": 0,
+     "new_to_memory": 0,
+     "still_listed": 0
+    },
+    "flags": {
+     "instruction_like": false
+    },
+    "kind": "run_summary",
+    "posting_key": null,
+    "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+    "source": {
+     "fetched_at": "2026-11-10T21:39:06-05:00",
+     "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+     "seeded": true,
+     "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true"
+    },
+    "untrusted_excerpt": "",
+    "untrusted_title": "",
+    "watcher": "W-A"
+   },
+   {
+    "detail": {},
+    "flags": {
+     "instruction_like": false
+    },
+    "kind": "kept_posting",
+    "posting_key": "greenhouse:formlabs:8074475",
+    "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+    "source": {
+     "fetched_at": "2026-11-10T21:39:06-05:00",
+     "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+     "seeded": true,
+     "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true"
+    },
+    "untrusted_excerpt": "About Formlabs: Do you want to change how the world creates? At Formlabs, we’re building the tools that make it possible for anyone to bring their ideas to life, from cutting-edge products to life-saving medical devices. Our 3D printing technology powers innovation at more than 50,000 industry leaders worldwide, including Apple, Google, Tesla, New Balance, and NASA. Together, we’re helping everyon",
+    "untrusted_title": "FP&A Analyst",
+    "watcher": "W-A"
+   },
+   {
+    "detail": {},
+    "flags": {
+     "instruction_like": false
+    },
+    "kind": "kept_posting",
+    "posting_key": "greenhouse:formlabs:8249635",
+    "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+    "source": {
+     "fetched_at": "2026-11-10T21:39:06-05:00",
+     "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+     "seeded": true,
+     "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true"
+    },
+    "untrusted_excerpt": "About Formlabs: Do you want to change how the world creates? At Formlabs, we’re building the tools that make it possible for anyone to bring their ideas to life, from cutting-edge products to life-saving medical devices. Our 3D printing technology powers innovation at more than 50,000 industry leaders worldwide, including Apple, Google, Tesla, New Balance, and NASA. Together, we’re helping everyon",
+    "untrusted_title": "Fulfillment Coordinator - May 2027 Graduates",
+    "watcher": "W-A"
+   },
+   {
+    "detail": {},
+    "flags": {
+     "instruction_like": false
+    },
+    "kind": "kept_posting",
+    "posting_key": "greenhouse:formlabs:8281472",
+    "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+    "source": {
+     "fetched_at": "2026-11-10T21:39:06-05:00",
+     "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+     "seeded": true,
+     "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true"
+    },
+    "untrusted_excerpt": "Do you want to change how the world creates? At Formlabs, we’re building the tools that make it possible for anyone to bring their ideas to life, from cutting-edge products to life-saving medical devices. Our 3D printing technology powers innovation at more than 50,000 industry leaders worldwide, including Apple, Google, Tesla, New Balance, and NASA. Together, we’re helping everyone design, protot",
+    "untrusted_title": "Global Sourcing Manager",
+    "watcher": "W-A"
+   },
+   {
+    "detail": {},
+    "flags": {
+     "instruction_like": false
+    },
+    "kind": "kept_posting",
+    "posting_key": "greenhouse:formlabs:8334912",
+    "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+    "source": {
+     "fetched_at": "2026-11-10T21:39:06-05:00",
+     "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+     "seeded": true,
+     "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true"
+    },
+    "untrusted_excerpt": "About Formlabs: A 3D printer is one of the most demanding machines you can build. Lasers, optics, precision motion, thermals, airflow, materials handling, chemistry, sensing, controls, and software all have to work at micron-scale precision, for thousands of layers, with almost no tolerance for error. Making that work reliably is an extraordinary engineering problem. That’s what we do. At Formlabs",
+    "untrusted_title": "Materials Program Manager",
+    "watcher": "W-A"
+   },
+   {
+    "detail": {},
+    "flags": {
+     "instruction_like": false
+    },
+    "kind": "kept_posting",
+    "posting_key": "greenhouse:formlabs:8335124",
+    "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+    "source": {
+     "fetched_at": "2026-11-10T21:39:06-05:00",
+     "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+     "seeded": true,
+     "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true"
+    },
+    "untrusted_excerpt": "About Formlabs: A 3D printer is one of the most demanding machines you can build. Lasers, optics, precision motion, thermals, airflow, materials handling, chemistry, sensing, controls, and software all have to work at micron-scale precision, for thousands of layers, with almost no tolerance for error. Making that work reliably is an extraordinary engineering problem. That’s what we do. At Formlabs",
+    "untrusted_title": "Materials Program Manager",
+    "watcher": "W-A"
+   },
+   {
+    "detail": {},
+    "flags": {
+     "instruction_like": false
+    },
+    "kind": "kept_posting",
+    "posting_key": "greenhouse:formlabs:8335610",
+    "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+    "source": {
+     "fetched_at": "2026-11-10T21:39:06-05:00",
+     "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+     "seeded": true,
+     "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true"
+    },
+    "untrusted_excerpt": "About Formlabs: A 3D printer is one of the most demanding machines you can build. Lasers, optics, precision motion, thermals, airflow, materials handling, chemistry, sensing, controls, and software all have to work at micron-scale precision, for thousands of layers, with almost no tolerance for error. Making that work reliably is an extraordinary engineering problem. That’s what we do. At Formlabs",
+    "untrusted_title": "Mechanical Project Manager",
+    "watcher": "W-A"
+   },
+   {
+    "detail": {},
+    "flags": {
+     "instruction_like": false
+    },
+    "kind": "kept_posting",
+    "posting_key": "greenhouse:formlabs:8103603",
+    "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+    "source": {
+     "fetched_at": "2026-11-10T21:39:06-05:00",
+     "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+     "seeded": true,
+     "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true"
+    },
+    "untrusted_excerpt": "About Formlabs: Do you want to change how the world creates? At Formlabs, we’re building the tools that make it possible for anyone to bring their ideas to life, from cutting-edge products to life-saving medical devices. Our 3D printing technology powers innovation at more than 50,000 industry leaders worldwide, including Apple, Google, Tesla, New Balance, and NASA. Together, we’re helping everyon",
+    "untrusted_title": "NPI Operations Program Manager",
+    "watcher": "W-A"
+   },
+   {
+    "detail": {},
+    "flags": {
+     "instruction_like": false
+    },
+    "kind": "kept_posting",
+    "posting_key": "greenhouse:formlabs:8311099",
+    "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+    "source": {
+     "fetched_at": "2026-11-10T21:39:06-05:00",
+     "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+     "seeded": true,
+     "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true"
+    },
+    "untrusted_excerpt": "Join Formlabs if you want to bring ground-breaking professional 3D printers to the desktop of every designer, engineer, researcher, and artist in the world. As a Strategy & Operations Analyst at Formlabs, you will turn messy business problems into shipped solutions. You’ll take problem statements from teams across the company — Finance, Operations, Sales, Support, R&D — scope them, rally the right",
+    "untrusted_title": "Strategy & Operations Analyst ",
+    "watcher": "W-A"
+   },
+   {
+    "detail": {},
+    "flags": {
+     "instruction_like": false
+    },
+    "kind": "kept_posting",
+    "posting_key": "greenhouse:formlabs:8368295",
+    "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+    "source": {
+     "fetched_at": "2026-11-10T21:39:06-05:00",
+     "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+     "seeded": true,
+     "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true"
+    },
+    "untrusted_excerpt": "About Formlabs: A 3D printer is one of the most demanding machines you can build. Lasers, optics, precision motion, thermals, airflow, materials handling, chemistry, sensing, controls, and software all have to work at micron-scale precision, for thousands of layers, with almost no tolerance for error. Making that work reliably is an extraordinary engineering problem. That’s what we do. At Formlabs",
+    "untrusted_title": "Supply Chain Engineer",
+    "watcher": "W-A"
+   },
+   {
+    "detail": {},
+    "flags": {
+     "instruction_like": false
+    },
+    "kind": "kept_posting",
+    "posting_key": "greenhouse:formlabs:8372071",
+    "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+    "source": {
+     "fetched_at": "2026-11-10T21:39:06-05:00",
+     "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+     "seeded": true,
+     "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true"
+    },
+    "untrusted_excerpt": "About Formlabs: A 3D printer is one of the most demanding machines you can build. Lasers, optics, precision motion, thermals, airflow, materials handling, chemistry, sensing, controls, and software all have to work at micron-scale precision, for thousands of layers, with almost no tolerance for error. Making that work reliably is an extraordinary engineering problem. That’s what we do. At Formlabs",
+    "untrusted_title": "Supply Chain Engineer",
+    "watcher": "W-A"
+   },
+   {
+    "detail": {},
+    "flags": {
+     "instruction_like": false
+    },
+    "kind": "kept_posting",
+    "posting_key": "greenhouse:formlabs:8249069",
+    "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+    "source": {
+     "fetched_at": "2026-11-10T21:39:06-05:00",
+     "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+     "seeded": true,
+     "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true"
+    },
+    "untrusted_excerpt": "About Formlabs: A 3D printer is one of the most demanding machines you can build. Lasers, optics, precision motion, thermals, airflow, materials handling, chemistry, sensing, controls, and software all have to work at micron-scale precision, for thousands of layers, with almost no tolerance for error. Making that work reliably is an extraordinary engineering problem. That’s what we do. At Formlabs",
+    "untrusted_title": "Technical Program Manager - Entry Level",
+    "watcher": "W-A"
+   }
+  ]
+ },
+ "updated": "2026-12-06T18:45:29-05:00",
+ "version": 2,
+ "writer": "W-A"
+}

@@ -1,0 +1,26 @@
+[
+ {
+  "verdict": "supported",
+  "claim": {
+   "type": "count",
+   "field": "listed",
+   "source": "lever-spotify",
+   "value": 110
+  },
+  "evidence": "raw/lever-spotify.json",
+  "claimed": 110,
+  "recomputed": 110
+ },
+ {
+  "verdict": "supported",
+  "claim": {
+   "type": "count",
+   "field": "new_to_memory",
+   "source": "lever-spotify",
+   "value": 48
+  },
+  "evidence": "raw/lever-spotify.json + memory_before.json",
+  "claimed": 48,
+  "recomputed": 48
+ }
+]

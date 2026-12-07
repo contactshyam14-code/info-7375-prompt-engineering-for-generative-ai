@@ -1,0 +1,14 @@
+[
+ {
+  "verdict": "supported",
+  "claim": {
+   "type": "count",
+   "field": "listed",
+   "source": "lever-spotify",
+   "value": 86
+  },
+  "evidence": "raw/lever-spotify.json",
+  "claimed": 86,
+  "recomputed": 86
+ }
+]

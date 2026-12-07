@@ -1,0 +1,8 @@
+{
+ "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+ "http_status": 200,
+ "fetched_at": "2026-12-06T18:45:41-05:00",
+ "seeded": false,
+ "sha256": "1cde996ea2bb21b3845d13a8388d1f516668045449ddf11e6636a329775c412b",
+ "bytes": 1022439
+}

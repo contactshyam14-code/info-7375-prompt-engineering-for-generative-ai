@@ -1,0 +1,5721 @@
+{
+ "data": {
+  "postings": {
+   "greenhouse:formlabs:5643284": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Startup Founder - China"
+   },
+   "greenhouse:formlabs:5825194": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Mechanical Engineer - Shenzhen"
+   },
+   "greenhouse:formlabs:6200835": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Industrial Designer (Shenzhen)"
+   },
+   "greenhouse:formlabs:6234186": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Electrical Engineer (Shenzhen)"
+   },
+   "greenhouse:formlabs:6649014": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Global Supply Manager "
+   },
+   "greenhouse:formlabs:6683259": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Operations Program Manager"
+   },
+   "greenhouse:formlabs:6814095": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Process Engineer"
+   },
+   "greenhouse:formlabs:7159633": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Quality Engineer"
+   },
+   "greenhouse:formlabs:7272892": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Business Recruiter"
+   },
+   "greenhouse:formlabs:7272893": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Sales Recruiter"
+   },
+   "greenhouse:formlabs:7272904": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Go to Market Recruiter"
+   },
+   "greenhouse:formlabs:7391183": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Operational Excellence Lead"
+   },
+   "greenhouse:formlabs:7391184": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Operational Excellence Lead"
+   },
+   "greenhouse:formlabs:7506561": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Software Engineer, Business Systems"
+   },
+   "greenhouse:formlabs:7527177": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Embedded Software Engineer "
+   },
+   "greenhouse:formlabs:7536038": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Software Engineer - Print Pipeline"
+   },
+   "greenhouse:formlabs:7584700": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "MechE Lead"
+   },
+   "greenhouse:formlabs:7584706": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "EE Lead"
+   },
+   "greenhouse:formlabs:7584710": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Software Engineering Lead"
+   },
+   "greenhouse:formlabs:7684675": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Manufacturing Ops Leader"
+   },
+   "greenhouse:formlabs:7710896": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Principal Embedded Software Engineer "
+   },
+   "greenhouse:formlabs:7711953": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Technical Sales Representative"
+   },
+   "greenhouse:formlabs:7867593": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "FN - Assistente de Produção de Impressão 3D"
+   },
+   "greenhouse:formlabs:7909577": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Embedded Software Engineer - Entry Level"
+   },
+   "greenhouse:formlabs:7981591": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "China Sourcing Lead"
+   },
+   "greenhouse:formlabs:7984685": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Production Equipment Maintenance Technician"
+   },
+   "greenhouse:formlabs:7984928": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Material Handler 1st Shift and 2nd Shift"
+   },
+   "greenhouse:formlabs:7988991": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Technical Sales Representative - German Speaking"
+   },
+   "greenhouse:formlabs:7989288": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Technical Sales Representative - French Speaking "
+   },
+   "greenhouse:formlabs:7990864": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Technical Services Agent"
+   },
+   "greenhouse:formlabs:7996435": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "3D Digital Manufacturing Technician"
+   },
+   "greenhouse:formlabs:8000746": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Technical Sales Representative - Italian Speaking"
+   },
+   "greenhouse:formlabs:8002974": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Head of Cybernetics"
+   },
+   "greenhouse:formlabs:8013441": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Warehouse Associate"
+   },
+   "greenhouse:formlabs:8028577": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Industrial Design Fellowship"
+   },
+   "greenhouse:formlabs:8032332": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Full Stack Software Engineer"
+   },
+   "greenhouse:formlabs:8042078": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Software Engineer, Form Now"
+   },
+   "greenhouse:formlabs:8048289": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "FN - 3D Printing Floor Team Lead"
+   },
+   "greenhouse:formlabs:8059408": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Lead Full Stack Software Engineer"
+   },
+   "greenhouse:formlabs:8070239": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Growth Marketing Manager"
+   },
+   "greenhouse:formlabs:8070550": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Product Marketing Manager"
+   },
+   "greenhouse:formlabs:8074469": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Director, Strategic Finance"
+   },
+   "greenhouse:formlabs:8074475": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "FP&A Analyst"
+   },
+   "greenhouse:formlabs:8076134": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Field Service Technician - Newark"
+   },
+   "greenhouse:formlabs:8083368": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Growth Marketing Manager"
+   },
+   "greenhouse:formlabs:8084250": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Head of FP&A and Strategic Finance"
+   },
+   "greenhouse:formlabs:8089668": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Product Support Specialist (3D Printing)"
+   },
+   "greenhouse:formlabs:8089674": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Customer Support Representative"
+   },
+   "greenhouse:formlabs:8097508": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Finance & Operations Staff"
+   },
+   "greenhouse:formlabs:8103603": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "NPI Operations Program Manager"
+   },
+   "greenhouse:formlabs:8112161": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Director of Embedded Systems"
+   },
+   "greenhouse:formlabs:8113715": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Services Engineer"
+   },
+   "greenhouse:formlabs:8119195": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "NPI Program Manager"
+   },
+   "greenhouse:formlabs:8119602": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "3D Print Production Associate"
+   },
+   "greenhouse:formlabs:8129972": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Technical Sales Consultant - German Speaking"
+   },
+   "greenhouse:formlabs:8130001": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Technical Sales Representative - Spanish Speaking"
+   },
+   "greenhouse:formlabs:8130829": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Mechanical Engineering Intern (Winter/Spring 2027)"
+   },
+   "greenhouse:formlabs:8148251": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Electrical Engineering Intern (Summer 2027)"
+   },
+   "greenhouse:formlabs:8148283": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Electrical Engineering Intern (Winter/Spring 2027)"
+   },
+   "greenhouse:formlabs:8161780": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Global Sourcing Intern (Winter/Spring 2027)"
+   },
+   "greenhouse:formlabs:8161800": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Global Sourcing Intern (Summer 2027)"
+   },
+   "greenhouse:formlabs:8161817": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Manufacturing Engineering Intern (Winter/Spring 2027)"
+   },
+   "greenhouse:formlabs:8167038": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Technical Support Specialist "
+   },
+   "greenhouse:formlabs:8167039": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Technical Support Engineer  "
+   },
+   "greenhouse:formlabs:8172004": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Hardware Systems Integration Intern (Winter/Spring 2027)"
+   },
+   "greenhouse:formlabs:8172226": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Hardware R&D Engineering Intern (Winter/Spring 2027)"
+   },
+   "greenhouse:formlabs:8172232": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Industrial Design Intern (Winter/Spring 2027)"
+   },
+   "greenhouse:formlabs:8172256": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Print Optimization Intern (Winter/Spring 2027)"
+   },
+   "greenhouse:formlabs:8172394": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Hardware R&D Engineering Intern (Summer 2027)"
+   },
+   "greenhouse:formlabs:8176339": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "German speaking Technical Sales Representative"
+   },
+   "greenhouse:formlabs:8180697": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Technical Support Specialist - French speaking"
+   },
+   "greenhouse:formlabs:8186604": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Manufacturing Engineering Intern (Summer 2027)"
+   },
+   "greenhouse:formlabs:8186619": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Hardware Reliability Intern (Summer 2027)"
+   },
+   "greenhouse:formlabs:8188473": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Manager, Digital Strategy"
+   },
+   "greenhouse:formlabs:8188481": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Manager, Growth Strategy"
+   },
+   "greenhouse:formlabs:8196515": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Hardware Test Engineering Intern (Winter/Spring 2027)"
+   },
+   "greenhouse:formlabs:8199092": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Materials Intern (Winter/Spring 2027)"
+   },
+   "greenhouse:formlabs:8199269": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Print Process Intern (Winter/Spring 2027)"
+   },
+   "greenhouse:formlabs:8199928": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Mechanical Engineering Intern (Summer 2027)"
+   },
+   "greenhouse:formlabs:8201420": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Print Process Intern (Summer 2027)"
+   },
+   "greenhouse:formlabs:8201476": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Print Optimization Intern (Summer 2027)"
+   },
+   "greenhouse:formlabs:8203818": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "1st Shift Production Specialist"
+   },
+   "greenhouse:formlabs:8203819": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "2nd Shift Production Specialist"
+   },
+   "greenhouse:formlabs:8203847": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Head of Manufacturing Engineering"
+   },
+   "greenhouse:formlabs:8207651": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Software Engineer"
+   },
+   "greenhouse:formlabs:8212123": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Startup Founder"
+   },
+   "greenhouse:formlabs:8212683": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Hardware Systems Integration Intern (Summer 2027)"
+   },
+   "greenhouse:formlabs:8212692": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Materials Intern (Summer 2027)"
+   },
+   "greenhouse:formlabs:8212694": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "PhD Intern - Materials Science (Summer 2027)"
+   },
+   "greenhouse:formlabs:8212703": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Build Team Intern (Summer 2027)"
+   },
+   "greenhouse:formlabs:8214416": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Field Service Engineer - Newark"
+   },
+   "greenhouse:formlabs:8214439": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Field Service Engineer - Boston"
+   },
+   "greenhouse:formlabs:8214446": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Field Service Technician - Boston"
+   },
+   "greenhouse:formlabs:8214447": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Field Service Engineer - Denver"
+   },
+   "greenhouse:formlabs:8214450": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Field Service Technician - Denver"
+   },
+   "greenhouse:formlabs:8214451": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Field Service Technician - Orlando"
+   },
+   "greenhouse:formlabs:8214452": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Field Service Engineer - Orlando"
+   },
+   "greenhouse:formlabs:8220010": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Technical Support Specialist - German speaking"
+   },
+   "greenhouse:formlabs:8220243": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Addetto/a al Servizio Clienti - Trasferimento a Budapest"
+   },
+   "greenhouse:formlabs:8220259": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Technical Support Specialist - Relocation to Budapest"
+   },
+   "greenhouse:formlabs:8220261": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Addetto/a al Servizio Clienti - Trasferimento a Budapest"
+   },
+   "greenhouse:formlabs:8224316": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Operations & Manufacturing Recruiter"
+   },
+   "greenhouse:formlabs:8224344": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Technical Recruiter"
+   },
+   "greenhouse:formlabs:8224352": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Technical Recruiter"
+   },
+   "greenhouse:formlabs:8226247": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Recruiting Coordinator"
+   },
+   "greenhouse:formlabs:8237218": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Field Service Technician - Remote, Milan"
+   },
+   "greenhouse:formlabs:8237436": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Mechanical Engineering Manager"
+   },
+   "greenhouse:formlabs:8237575": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Electrical Engineering Manager"
+   },
+   "greenhouse:formlabs:8237585": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Robotic Systems Integration Engineering Manager"
+   },
+   "greenhouse:formlabs:8239164": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Key Account Manager - Japan"
+   },
+   "greenhouse:formlabs:8239170": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Sales Manager - Japan"
+   },
+   "greenhouse:formlabs:8239336": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Finance Systems Engineer"
+   },
+   "greenhouse:formlabs:8241436": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Robotic Systems Integration Engineer - Entry Level (SLA & SLS)   "
+   },
+   "greenhouse:formlabs:8241445": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Robotic Systems Integration Engineer (SLA & SLS)   "
+   },
+   "greenhouse:formlabs:8241461": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "R&D Reliability/Test Engineer - Entry Level"
+   },
+   "greenhouse:formlabs:8241493": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Mechanical Engineer - Entry Level"
+   },
+   "greenhouse:formlabs:8241507": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "3D Print Technician"
+   },
+   "greenhouse:formlabs:8241508": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "3D Print Technician"
+   },
+   "greenhouse:formlabs:8241526": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Materials Scientist"
+   },
+   "greenhouse:formlabs:8241527": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Materials Scientist"
+   },
+   "greenhouse:formlabs:8241528": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Materials Scientist - Photopolymer Development"
+   },
+   "greenhouse:formlabs:8241529": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Materials Scientist - Photopolymer Development"
+   },
+   "greenhouse:formlabs:8241531": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Materials Scientist"
+   },
+   "greenhouse:formlabs:8241532": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Materials Scientist"
+   },
+   "greenhouse:formlabs:8241533": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior SLS Materials Scientist"
+   },
+   "greenhouse:formlabs:8241534": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior SLS Materials Scientist"
+   },
+   "greenhouse:formlabs:8241535": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "SLS Materials Scientist"
+   },
+   "greenhouse:formlabs:8241538": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "SLS Materials Scientist"
+   },
+   "greenhouse:formlabs:8241539": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Materials Scientist - June 2027 Grads"
+   },
+   "greenhouse:formlabs:8241540": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Materials Scientist - June 2027 Grads"
+   },
+   "greenhouse:formlabs:8241541": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "SLS Materials Scientist - June 2027 Grads"
+   },
+   "greenhouse:formlabs:8241542": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "SLS Materials Scientist - June 2027 Grads"
+   },
+   "greenhouse:formlabs:8244217": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Technical Sales Consultant - Italian Speaking"
+   },
+   "greenhouse:formlabs:8246892": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "3D Print Production Associate - 2nd Shift"
+   },
+   "greenhouse:formlabs:8247036": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Manager, Google Ads"
+   },
+   "greenhouse:formlabs:8247039": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Manager, Performance Marketing"
+   },
+   "greenhouse:formlabs:8247045": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Manager, Paid Media"
+   },
+   "greenhouse:formlabs:8247129": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Manager, Marketing Strategy & Growth Initiatives"
+   },
+   "greenhouse:formlabs:8247546": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Technical Sales Representative - Italian Speaking (fresh grads)"
+   },
+   "greenhouse:formlabs:8248490": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Associate, Performance Marketing"
+   },
+   "greenhouse:formlabs:8248497": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Product Marketing Manager"
+   },
+   "greenhouse:formlabs:8248498": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Manager, Global Amazon Marketplace"
+   },
+   "greenhouse:formlabs:8249021": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Industrial Designer"
+   },
+   "greenhouse:formlabs:8249032": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Industrial Designer - Entry Level"
+   },
+   "greenhouse:formlabs:8249038": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "R&D Engineer - Entry Level"
+   },
+   "greenhouse:formlabs:8249055": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior 3D Printing R&D Engineer"
+   },
+   "greenhouse:formlabs:8249058": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Product Design Engineer"
+   },
+   "greenhouse:formlabs:8249067": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Technical Program Manager"
+   },
+   "greenhouse:formlabs:8249069": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Technical Program Manager - Entry Level"
+   },
+   "greenhouse:formlabs:8249177": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Legal Counsel, Intellectual Property"
+   },
+   "greenhouse:formlabs:8249635": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Fulfillment Coordinator - May 2027 Graduates"
+   },
+   "greenhouse:formlabs:8249899": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Manufacturing Engineer"
+   },
+   "greenhouse:formlabs:8250319": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Manufacturing Engineer - May 2027 Graduates"
+   },
+   "greenhouse:formlabs:8256004": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Manufacturing Test Software Intern (Winter/Spring 2027)"
+   },
+   "greenhouse:formlabs:8260955": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Software Engineer Intern (Full stack)"
+   },
+   "greenhouse:formlabs:8261337": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Startup Founder"
+   },
+   "greenhouse:formlabs:8261342": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Startup Founder"
+   },
+   "greenhouse:formlabs:8261373": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Startup Founder"
+   },
+   "greenhouse:formlabs:8262987": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Sourcing Program Management Intern (Winter/Spring 2027)"
+   },
+   "greenhouse:formlabs:8263054": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Global Operations Intern (Winter/Spring 2027)"
+   },
+   "greenhouse:formlabs:8265603": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Print Production Specialist"
+   },
+   "greenhouse:formlabs:8265659": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Packaging Specialist - 2nd Shift"
+   },
+   "greenhouse:formlabs:8267674": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Embedded Software Engineering Manager"
+   },
+   "greenhouse:formlabs:8267680": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Head of Cybernetics"
+   },
+   "greenhouse:formlabs:8267681": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Director, Embedded Systems"
+   },
+   "greenhouse:formlabs:8267689": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Robotic Systems Integration Manager"
+   },
+   "greenhouse:formlabs:8267740": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Lead Embedded Software Engineer"
+   },
+   "greenhouse:formlabs:8267824": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Head of Hardware Product - SLS"
+   },
+   "greenhouse:formlabs:8273112": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Head of Software Product Management "
+   },
+   "greenhouse:formlabs:8279105": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Lead, Internal Audit"
+   },
+   "greenhouse:formlabs:8281470": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Supplier Industrialization Engineer - Core Technologies"
+   },
+   "greenhouse:formlabs:8281471": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Global Supply Manager"
+   },
+   "greenhouse:formlabs:8281472": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Global Sourcing Manager"
+   },
+   "greenhouse:formlabs:8281689": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Product Manager, Software"
+   },
+   "greenhouse:formlabs:8282331": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Materials Manufacturing Innovation Engineer"
+   },
+   "greenhouse:formlabs:8282460": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Technical Sales Representative"
+   },
+   "greenhouse:formlabs:8288770": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Website Content Operations Specialist"
+   },
+   "greenhouse:formlabs:8289584": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Packaging Specialist"
+   },
+   "greenhouse:formlabs:8289955": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Head of Information Technology (IT)"
+   },
+   "greenhouse:formlabs:8294467": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Head of Customer Service"
+   },
+   "greenhouse:formlabs:8294496": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Trade Show Specialist (B2B)"
+   },
+   "greenhouse:formlabs:8294497": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Event Marketing Manager"
+   },
+   "greenhouse:formlabs:8299862": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Advanced Manufacturing Manager"
+   },
+   "greenhouse:formlabs:8300782": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Recruitment Intern"
+   },
+   "greenhouse:formlabs:8301106": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Public Relations Manager"
+   },
+   "greenhouse:formlabs:8301504": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Head of Technical Operations (TechOps) "
+   },
+   "greenhouse:formlabs:8302880": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior DevOps Engineer"
+   },
+   "greenhouse:formlabs:8303442": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Field Marketing Specialist (Events)"
+   },
+   "greenhouse:formlabs:8306083": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Technical Sales Representative (December 2026 Grad)"
+   },
+   "greenhouse:formlabs:8306387": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Embedded Software Engineering Manager"
+   },
+   "greenhouse:formlabs:8306766": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Electrical Engineer"
+   },
+   "greenhouse:formlabs:8311099": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Strategy & Operations Analyst "
+   },
+   "greenhouse:formlabs:8311383": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Head of Supply Planning"
+   },
+   "greenhouse:formlabs:8311528": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Vice President of Operations"
+   },
+   "greenhouse:formlabs:8311915": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior R&D Reliability/Test Engineer"
+   },
+   "greenhouse:formlabs:8312364": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Software Engineer, API & Automation"
+   },
+   "greenhouse:formlabs:8314995": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Accounting & Operations Staff"
+   },
+   "greenhouse:formlabs:8315981": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Makerspace Fellow (Winter/Spring 2027)"
+   },
+   "greenhouse:formlabs:8316018": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Software Engineer, API & Automation"
+   },
+   "greenhouse:formlabs:8318323": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Product Manager, Hardware"
+   },
+   "greenhouse:formlabs:8318822": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Manufacturing Test Engineer "
+   },
+   "greenhouse:formlabs:8319365": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Marketing Strategy MBA Intern (Summer 2027)"
+   },
+   "greenhouse:formlabs:8319490": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Legal Intern (Summer 2027)"
+   },
+   "greenhouse:formlabs:8319517": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Product Startup Founder"
+   },
+   "greenhouse:formlabs:8327414": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Engineering Technician"
+   },
+   "greenhouse:formlabs:8328598": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Makerspace Fellow (Winter/Spring 2027)"
+   },
+   "greenhouse:formlabs:8329544": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Advanced Manufacturing Engineer"
+   },
+   "greenhouse:formlabs:8330664": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Growth Marketing Lead, Form Now"
+   },
+   "greenhouse:formlabs:8330665": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Founding Marketer, Form Now "
+   },
+   "greenhouse:formlabs:8330666": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Growth Marketing Specialist, Form Now"
+   },
+   "greenhouse:formlabs:8330945": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Product Manager, Software"
+   },
+   "greenhouse:formlabs:8331423": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "3D Print Optimization Engineer"
+   },
+   "greenhouse:formlabs:8331435": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "3D Print Optimization Engineer"
+   },
+   "greenhouse:formlabs:8331438": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior 3D Print Optimization Engineer"
+   },
+   "greenhouse:formlabs:8331439": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior 3D Print Optimization Engineer"
+   },
+   "greenhouse:formlabs:8331440": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "3D Print Optimization Engineer - June 2027 New Grads"
+   },
+   "greenhouse:formlabs:8331442": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "3D Print Optimization Engineer - June 2027 New Grads"
+   },
+   "greenhouse:formlabs:8331686": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Electrical Engineer - Entry Level"
+   },
+   "greenhouse:formlabs:8333741": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Technical Support Specialist - Italian speaking (fresh STEM grads)"
+   },
+   "greenhouse:formlabs:8333766": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Product Manager, Hardware"
+   },
+   "greenhouse:formlabs:8334558": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Mechanical Engineer"
+   },
+   "greenhouse:formlabs:8334567": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Mechanical Engineer"
+   },
+   "greenhouse:formlabs:8334912": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Materials Program Manager"
+   },
+   "greenhouse:formlabs:8335124": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Materials Program Manager"
+   },
+   "greenhouse:formlabs:8335610": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Mechanical Project Manager"
+   },
+   "greenhouse:formlabs:8336915": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "French speaking Technical Sales Representative (March start date)"
+   },
+   "greenhouse:formlabs:8336917": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Technical Sales Consultant - French Speaking"
+   },
+   "greenhouse:formlabs:8336919": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Technical Sales Representative - French Speaking (fresh grads)"
+   },
+   "greenhouse:formlabs:8337242": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Print Production Intern (Winter/Spring 2027)"
+   },
+   "greenhouse:formlabs:8337358": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior DevOps Engineer"
+   },
+   "greenhouse:formlabs:8337943": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Chief Engineer"
+   },
+   "greenhouse:formlabs:8347347": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Talent Acquisition Intern"
+   },
+   "greenhouse:formlabs:8347388": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior C++ Software Engineer, 3D Desktop Application"
+   },
+   "greenhouse:formlabs:8347438": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Social Media and Community Operations Specialist"
+   },
+   "greenhouse:formlabs:8347776": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Packaging Specialist - 1st Shift"
+   },
+   "greenhouse:formlabs:8348929": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Sr.Recruiter"
+   },
+   "greenhouse:formlabs:8349743": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Head of Intellectual Property"
+   },
+   "greenhouse:formlabs:8349748": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Assistant General Counsel, Intellectual Property"
+   },
+   "greenhouse:formlabs:8353982": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Manufacturing Maintenance Technician"
+   },
+   "greenhouse:formlabs:8355846": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Field Service Technician/Engineer "
+   },
+   "greenhouse:formlabs:8360209": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Social Media Engineering Intern (Winter/Spring 2027)"
+   },
+   "greenhouse:formlabs:8365293": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Events Marketing Specialist"
+   },
+   "greenhouse:formlabs:8365301": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Technical Support Specialist - Italian speaking"
+   },
+   "greenhouse:formlabs:8367783": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Technical Sales Representative"
+   },
+   "greenhouse:formlabs:8367800": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Technical Sales Representative (May 2027 Grad)"
+   },
+   "greenhouse:formlabs:8367817": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Technical Sales Representative (December 2026 Grad)"
+   },
+   "greenhouse:formlabs:8368295": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Supply Chain Engineer"
+   },
+   "greenhouse:formlabs:8368577": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior User Researcher "
+   },
+   "greenhouse:formlabs:8370709": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Junior DevOps Engineer"
+   },
+   "greenhouse:formlabs:8372071": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Supply Chain Engineer"
+   },
+   "lever:spotify:01b41b49-7d43-4933-9ba7-06ebe0a2a749": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Head of Measurement & Advertising Effectiveness"
+   },
+   "lever:spotify:03437e2a-2d5e-4593-9e97-11271014932e": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Product Manager - Data Platform"
+   },
+   "lever:spotify:05b8d6ee-0773-4255-b8b9-ae73d74a5ee5": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Machine Learning Engineer, Personalization"
+   },
+   "lever:spotify:080868dd-fc8c-4648-b6ab-6780d8ca3d63": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Principal Product Manager - Audio and Media Playback"
+   },
+   "lever:spotify:0eebb462-b5a2-4e3a-b830-d8ef7505b014": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Research Scientist - Generative Audio"
+   },
+   "lever:spotify:1692fccc-29f4-4525-a683-b004c2ec62b9": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Fullstack Engineer"
+   },
+   "lever:spotify:186b763a-2a61-4563-8813-ff6b40c9c8a7": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Backend Engineer - Data Platform"
+   },
+   "lever:spotify:1961fa91-bdba-450a-bfb6-fc8d8d5c9e9c": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "State and Local Government Affairs Manager"
+   },
+   "lever:spotify:19c12e29-b6d4-4d97-9053-48238fb7c381": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Machine Learning Engineer - Subscriptions"
+   },
+   "lever:spotify:1bbaf909-5ff3-4ed6-87ca-f7ff007a169c": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Data Scientist - Music Mission"
+   },
+   "lever:spotify:1ee5dcb7-a5fe-465b-91da-d42ebab374c8": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Security Engineer - Product Security"
+   },
+   "lever:spotify:204f6cd7-98a3-4360-87e3-8876adf087da": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Data Engineer - Data Platform"
+   },
+   "lever:spotify:22a796f2-2bfd-4f44-aab3-a0a20a7783fc": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Principal Product Manager - TV & Desktop"
+   },
+   "lever:spotify:2517cbbf-5640-4467-a3ae-08577e76bead": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Client Partner - Emerging & Scaled (German Speaking)"
+   },
+   "lever:spotify:25fac63d-d4ba-48b9-80b1-b8e87b55e448": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Global Creative Lead, Reverb"
+   },
+   "lever:spotify:2a55d6c9-c564-443a-be3e-a3851db5a93b": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Account Executive - Commercial, Spotify Technology"
+   },
+   "lever:spotify:2d67c471-9015-41c0-a041-b982ec4a14fd": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Account Executive - Commercial, Spotify Technology"
+   },
+   "lever:spotify:35fb13f5-27fe-40e4-9ec9-61be91e73a2b": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Marketing Lead - Colombia"
+   },
+   "lever:spotify:3616d255-dd0f-4771-a0c8-92bdc2abdccd": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Accountant, General Ledger Accounting"
+   },
+   "lever:spotify:3f78e5c3-95c2-4d32-8ad5-54a215ccee0f": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Client Partner - Emerging & Scaled (French Speaking)"
+   },
+   "lever:spotify:47aeb6ee-f8c9-4f1e-9197-25c4c5676e5d": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Director of Sales - Emerging & Scaled (New Business)"
+   },
+   "lever:spotify:47d4eabf-8d5a-4dab-ac72-de7b5b56841c": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Staff Machine Learning Engineer - Content Platform"
+   },
+   "lever:spotify:499543e3-78e7-473a-8a1d-a82ce9ce9030": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Staff Machine Learning Engineer - Content Platform"
+   },
+   "lever:spotify:4c0aa107-bdb7-4061-b2c7-be616e059340": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Staff Backend Engineer - Content Platform"
+   },
+   "lever:spotify:4e4ab485-06f1-46b1-88e0-44f3fda4b62a": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Growth Lead - Japan"
+   },
+   "lever:spotify:56ea6f2e-f20b-4e46-ab94-d3eb0a89482d": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Data Scientist - Music Promotion"
+   },
+   "lever:spotify:5861816e-7ac4-4921-8e90-8e093707e27d": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Director of Engineering - Content Platform (Catalog)"
+   },
+   "lever:spotify:64ef2493-3b1e-407a-ac07-9e95a57f6d7c": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Engineering Manager - Experimentation"
+   },
+   "lever:spotify:66184cac-4d6c-46f6-868c-bac0c184fd22": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Revenue Operations Manager - Spotify Technology"
+   },
+   "lever:spotify:6af8894a-752f-4485-be70-a6685e5fd696": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Staff Machine Learning Engineer, Home Surfaces"
+   },
+   "lever:spotify:6eb9ce0e-5372-4a4f-b2fa-d005f9426750": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Applied Research Scientist - Personalization"
+   },
+   "lever:spotify:73a83f73-2f59-4c82-bac3-7dfc5d3355ad": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Principal Product Manager - Core Experience Platform"
+   },
+   "lever:spotify:785989a6-b219-43b1-92d9-750a67054f24": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "AV Engineer - Platform"
+   },
+   "lever:spotify:7cf725bb-99c8-4717-b7e5-4f4708fa4169": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Digital Learning Experience Designer, Learning & Inclusion"
+   },
+   "lever:spotify:7f0a8faa-f4f5-4db9-9f51-4101d6a29b34": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Product Manager - Customer Service Platform"
+   },
+   "lever:spotify:80774cf2-a4f5-47b0-a585-2c122500cfd0": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Sales Manager, Enterprise — Spotify Technology"
+   },
+   "lever:spotify:813b4b62-429c-42e9-a8f7-59e9412fb287": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior C++/iOS Engineer - User Platform"
+   },
+   "lever:spotify:819f584f-84a5-485d-8082-3412545f6c8a": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Research Scientist - Generative Audio"
+   },
+   "lever:spotify:8251142e-f213-45df-89a9-914e814bd7a7": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Associate Director, Proposition Strategy"
+   },
+   "lever:spotify:8bd60a8c-d8bb-41ba-9ac0-69d0b643d63d": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Product Manager - Spotify Connect"
+   },
+   "lever:spotify:8d54dd6d-d7e0-4298-b051-423bcec4089e": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Legal Counsel, Litigation and Copyright"
+   },
+   "lever:spotify:9057bb9b-3aa2-49ba-9fd0-a9395018d0ea": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Retention & Engagement Marketing Lead"
+   },
+   "lever:spotify:92375b47-968c-4bad-83ee-c89b26b24e1d": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Client Partner, Emerging & Scaled"
+   },
+   "lever:spotify:926149ab-6999-4058-b35d-41e302b70e05": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Backend Engineer - Data Platform"
+   },
+   "lever:spotify:93b9a474-0e4e-4214-9c9a-974496478068": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Artist & Label Partnerships Manager - GSA (15-month fixed-term)"
+   },
+   "lever:spotify:94a10740-8d2c-430a-8ef3-2d988142541a": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Product Manager — Subscriptions (Freemium)"
+   },
+   "lever:spotify:9838a290-bd6a-4233-acc3-bc5e4e6fa9c4": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Audiobook Licensing & Partnerships Manager - Japan"
+   },
+   "lever:spotify:9899871a-4307-4367-9f74-039569d7a650": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Full Stack Engineer - Music"
+   },
+   "lever:spotify:9d0ac2f3-1bef-4e8d-a3cb-a3c855d2b2bd": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Engineering Manager - Experimentation"
+   },
+   "lever:spotify:9d1c90b5-a8a4-4218-b2f3-7bbaefae7fd1": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Digital Learning Experience Designer - Learning & Inclusion"
+   },
+   "lever:spotify:9e3bdb48-67eb-49d9-ae0b-a337ba69a05f": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Research Scientist - Personalization"
+   },
+   "lever:spotify:9f66e598-8587-4a57-8552-2cdb8672014a": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Backend Engineer - Content Platform"
+   },
+   "lever:spotify:a3c9129a-2160-4f3b-a2b5-d07868074aa1": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Markets Strategy & Operations Manager, SEA"
+   },
+   "lever:spotify:a4651332-6400-40e8-8c22-5491e7a34161": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Analyst, Royalty Operations"
+   },
+   "lever:spotify:a4c49acb-a095-4452-ad9e-69e4b778c256": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Applied Research Scientist - Personalization"
+   },
+   "lever:spotify:a57db22d-dc0d-4f36-9a2e-34acdf1ec046": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Product Manager - Subscriptions (Premium Desirability)"
+   },
+   "lever:spotify:abcc8b41-7553-4054-b5eb-8d3e49e00e25": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Engineering Manager - Data Platform"
+   },
+   "lever:spotify:b4f6cd01-1d5d-41a9-b287-6d10416da03c": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Data Scientist  - Business Analytics"
+   },
+   "lever:spotify:b9533f31-7bff-43f6-aaf0-60003f017d88": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Director, Global Advertising Product Marketing"
+   },
+   "lever:spotify:babebec3-0061-4c39-a4ad-c51a54d23567": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Data Scientist, Artist-First AI Music lab"
+   },
+   "lever:spotify:bb2c10a2-2bf8-4b21-901e-48b0e2e09cc8": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Client Partner ANZ"
+   },
+   "lever:spotify:bc70c9af-212e-48d5-b00b-eab26e4c0658": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Machine Learning Engineering Manager - Content Platform"
+   },
+   "lever:spotify:be2d7d1e-939e-47f9-8db7-278caa101a60": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Staff Engineer - Content Platform"
+   },
+   "lever:spotify:c114627b-1306-4581-95a8-77d847ee9962": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Engineering Manager - Information Technology"
+   },
+   "lever:spotify:c152d042-642d-4a48-862b-8be8d6cdc819": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Communications Lead - MENAT+"
+   },
+   "lever:spotify:c322d068-5b59-4658-b618-bb2a032eeb9b": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Machine Learning Engineer - Messaging Platform"
+   },
+   "lever:spotify:c3f6ea23-97d0-4a9a-a9ad-04f1e745d916": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Product Quality Analyst - AI Voice"
+   },
+   "lever:spotify:c73be71c-1a63-4906-9925-95f2115d1f1d": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Software Engineer - Enterprise AI"
+   },
+   "lever:spotify:cb29d857-395b-401d-9749-367e666ff870": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Security Engineer - Detection and Response"
+   },
+   "lever:spotify:cf13d272-92ac-407d-89bf-7f20d20f7961": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Account Executive - Enterprise, Spotify Technology"
+   },
+   "lever:spotify:cfbb2765-b4e9-445a-b558-d1fa7876863d": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Staff Engineer - Platform & Partner Experience"
+   },
+   "lever:spotify:d06fe312-4b91-4c40-a3da-64985b569075": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Manager, Artists Label & Partnerships"
+   },
+   "lever:spotify:d174a24c-bf16-4661-9b9a-32396e883c25": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Marketing Manager Taiwan"
+   },
+   "lever:spotify:d2489df3-87cb-48bb-81af-83aab5f03bdc": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Tax Analyst"
+   },
+   "lever:spotify:ddcf0836-4443-4954-be31-7466be1eaff2": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Music Editor, Indonesia"
+   },
+   "lever:spotify:e04833c0-9cff-4b5e-b217-91a3bcb57051": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Software Engineer"
+   },
+   "lever:spotify:e74bfb24-55de-4d93-b228-ae38b8fdfbea": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Principal Product Manager - Personalization"
+   },
+   "lever:spotify:e7b01c1e-4246-4f31-83ea-9219c8b22c83": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Product Manager - Audiobooks Format Foundations"
+   },
+   "lever:spotify:ea20d13d-aedc-4d02-a4aa-b6d6b1400aed": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Machine Learning Engineering Manager II"
+   },
+   "lever:spotify:ed409ff1-a241-4c2c-96ea-c988ca131671": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Program Analyst - GTM Ops"
+   },
+   "lever:spotify:ee45924c-894c-4ea0-9c93-c5221894063f": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Senior Product Manager - User Platform"
+   },
+   "lever:spotify:ef3985d1-522e-4950-ba6e-af57dd93c788": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Principal Product Manager - Format Foundations"
+   },
+   "lever:spotify:f02fb195-ba10-40bd-a926-0318a34a7fae": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Staff Product Designer - Platform Design"
+   },
+   "lever:spotify:f1a0bdaa-a6c6-4020-bdd3-4cb195c40747": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Head of Markets Strategy & Operations, Japan"
+   },
+   "lever:spotify:f263a2af-0a4e-4540-a0f6-adb3655e027b": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Account Executive - Commercial, Spotify Technology"
+   },
+   "lever:spotify:ffe7380b-8c91-4201-bf60-25273493a1d8": {
+    "first_seen": "2026-11-10T21:39:06-05:00",
+    "last_listed": "2026-11-10T21:39:06-05:00",
+    "observations": [
+     {
+      "claim": "listed",
+      "fetched_at": "2026-11-10T21:39:06-05:00",
+      "run": "2026-12-06T184502-SEEDED-day1-2026-11-10",
+      "seeded": true,
+      "step": "S2",
+      "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+      "value": true
+     }
+    ],
+    "status": "live",
+    "title": "Content Marketing Manager Indonesia"
+   }
+  }
+ },
+ "updated": "2026-12-06T18:45:29-05:00",
+ "version": 2,
+ "writer": "W-A"
+}

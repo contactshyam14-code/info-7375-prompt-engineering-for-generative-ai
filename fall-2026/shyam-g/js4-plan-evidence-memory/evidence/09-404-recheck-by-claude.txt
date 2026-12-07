@@ -1,0 +1,7 @@
+Checked by Claude (not the owner), 2026-12-06 19:22:09 -0500
+GET https://boards-api.greenhouse.io/v1/boards/formlabs/jobs/7909577
+  HTTP 404
+  body: {"status":404,"error":"Job not found"}
+GET https://boards-api.greenhouse.io/v1/boards/formlabs/jobs/5643284
+  HTTP 200
+  body: {"absolute_url":"https://careers.formlabs.com/job/5643284/apply/?gh_jid=5643284","data_compliance":[{"type":"gdpr","requires_consent":false,"requires_processing

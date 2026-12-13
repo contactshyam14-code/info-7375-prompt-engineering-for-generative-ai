@@ -1,0 +1,21 @@
+{
+ "approval_format": "js5-approval/1",
+ "fingerprint": "52006546d05f3a1abd7e65d6510c2c01a9d82515254a79eefb849c28ab8ed0dc",
+ "proposal_label": "live-recovery-v1.0.2",
+ "decision": "approve",
+ "approver": "Shyam Sundar Jayaraman Gopalakrishnan",
+ "typed_fingerprint_prefix": "52006546d05f",
+ "approved_items": [
+  "greenhouse:formlabs:8074475",
+  "greenhouse:formlabs:8382840",
+  "greenhouse:formlabs:8382902"
+ ],
+ "items_shown": [
+  "greenhouse:formlabs:8382840",
+  "greenhouse:formlabs:8382902",
+  "greenhouse:formlabs:8074475"
+ ],
+ "decided_at": "2026-12-13T15:14:08-05:00",
+ "note": "Aligns with my preference",
+ "simulated": false
+}

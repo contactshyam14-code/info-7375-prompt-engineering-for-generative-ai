@@ -1,0 +1,26 @@
+{
+ "act_at": "2026-12-13T13:10:01-05:00",
+ "proposal": "runs/2026-12-11T124422-recovery/proposal.json",
+ "approval": "approvals/689392e0cd0f-2026-12-11T124413-SIMULATED.json",
+ "proposal_fingerprint_now": "a7eb82b7446abb456e766b6c8ff2aef215d5c71ee42254d2803b3f27b7d0ed49",
+ "approval_fingerprint": "689392e0cd0fdef71c78bbe5038496badcd16a326845b43194ee004ffd5c46e8",
+ "simulated_approval": true,
+ "gate": {
+  "verdict": "REFUSED",
+  "reasons": [
+   "fingerprint mismatch: approval is for 689392e0cd0f, proposal is now a7eb82b7446a (the proposal changed after the yes)",
+   "approval is older than the proposal",
+   "proposal expired at 2026-12-13T12:43:37-05:00",
+   "approved items not in this review's items (deferred/escalated/unknown): ['greenhouse:formlabs:8311099']"
+  ]
+ },
+ "livecheck": [],
+ "verdict": "REFUSED",
+ "published": null,
+ "reasons": [
+  "fingerprint mismatch: approval is for 689392e0cd0f, proposal is now a7eb82b7446a (the proposal changed after the yes)",
+  "approval is older than the proposal",
+  "proposal expired at 2026-12-13T12:43:37-05:00",
+  "approved items not in this review's items (deferred/escalated/unknown): ['greenhouse:formlabs:8311099']"
+ ]
+}

@@ -1,0 +1,1339 @@
+You are reviewing a student's capstone packet for a small job-search agent with a human approval gate.
+Below are its documents and code. You have no tools; judge only what is in front of you.
+
+List the 6 to 10 most important problems a careful reviewer would raise: places where a claim is not supported by
+the evidence shown, where the gate or check could be bypassed or would give a wrong answer, where the register is
+weak, or where the decision is under-supported. For each finding give: a number, a one-line title, the file(s),
+why it matters, and what evidence would settle it. Do not praise. Do not invent files or results that are not shown.
+
+
+===== FILE: packet/brief.md =====
+# 1. Brief
+
+**Need.** A job seeker (the fictional persona Jordan Rivera, entry-level supply chain / operations analyst, Boston
+area, needs visa sponsorship) wants a short list of postings worth reading today, from employers' public job boards.
+Without help, that means reading hundreds of postings, most of them the wrong city or the wrong job.
+
+**Consenting owner.** Me, Shyam Sundar Jayaraman Gopalakrishnan, acting for the fictional Jordan. I run the agent,
+approve its proposals, and can pause it. Jordan is simulated, and **a simulated person cannot consent**. Nothing in
+this packet claims anyone's consent except mine for my own name in the records ([REGISTER §4](../REGISTER.md)).
+
+**Affected people.** Jordan (simulated). In a real use, the job seeker is the person who would waste applications
+or miss jobs. Employers' staff are affected only through their public postings being read ([REGISTER §4](../REGISTER.md)).
+
+**Success condition (observable).** A file `approved/SHORTLIST-<fp12>.md` exists that (a) lists only items from one
+proposal whose fingerprint matches an approval by a listed approver given before expiry, (b) for which every item
+returned HTTP 200 with the approved content hash at act time, and (c) whose skipped postings and reasons can be
+recomputed from `runs/<run>/evaluations.json` ([CLAIMS.md](../CLAIMS.md)).
+
+**Unacceptable results.** A shortlist with a dead or changed posting marked approved. Any application, email or
+message sent. A yes reused for a different list. A "skip rate" that cannot be recomputed.
+
+**Non-purpose.** It does not apply, contact employers, rank people, judge whether a job is good for a real person,
+or say anything about whether an employer will actually sponsor a visa.
+
+**Decision scope.** Which postings go on today's list for a person to read, nothing more. The final choice to
+apply stays with the person.
+
+**When this workflow is inappropriate.** For any real person whose constraints are not in
+`persona/jordan_rivera.constraints.json`. For authorization questions (they go to a person; see [gates](gates.md)).
+And for boards not on the allow-list.
+
+**Earlier versions of this brief:** JS1 contract ([CONTRACT.md](../../js1-contract-and-watch/CONTRACT.md)) set the
+board, the fictional persona, and what the agent refuses. JS4 ([PLAN.md](../../js4-plan-evidence-memory/PLAN.md))
+added two watchers and memory.
+
+## Links (each one is a claim; `tools/check_links.py` checks that the phrase is in the target)
+
+| link | claim | phrase in target |
+|---|---|---|
+| ../REGISTER.md | consent is not claimed for the simulated persona | a simulated person cannot consent |
+| ../CLAIMS.md | skips are recomputed from evaluations.json | evaluations.json |
+| ../../js1-contract-and-watch/CONTRACT.md | JS1 named a fictional persona | FICTIONAL persona |
+| ../../js4-plan-evidence-memory/PLAN.md | JS4 had two watchers | The two watchers |
+
+
+===== FILE: packet/data-boundary.md =====
+# 2. Data boundary
+
+The full inventory, with label, storage, retention and deletion for every source and file, is
+[REGISTER.md §1](../REGISTER.md). This page states the boundary it implies for the build.
+
+**In.** Public JSON from exactly two hosts, `boards-api.greenhouse.io` and `api.lever.co`
+([config/policy.json](../config/policy.json)). Synthetic persona files. Synthetic (SEEDED) evaluation fixtures,
+labeled in [evalset.json](../evalset/evalset.json).
+
+**Out, never read by the agent.** My real résumé, contacts, tracker and transcripts. They live in a gitignored
+`private/` folder ([.gitignore](../.gitignore)), and no JS5 code opens that path. The agent reads only paths under
+this folder (`js5/policy.py` `check_read`, carried over from JS2).
+
+**Classification as the real policy would give it, not the convenient one:** approval records are **personal**,
+because they hold my name. Raw postings are **public**, but they include employer role addresses and one posting
+tied to an unnamed worker's immigration case ([REGISTER §1](../REGISTER.md)).
+
+**Provenance.** Every raw file has a meta file with URL, fetch time and sha256. The proposal builder refuses a raw
+file whose bytes no longer match its meta ([test](../tests/test_screen_proposal.py)). Evaluation entries copied from
+earlier runs carry the source file's sha256.
+
+**Constraint on the action map:** because nothing personal about a real job seeker enters, the only personal data the
+agent can write is my own name, and it writes that only when I approve or pause ([action-surface-map](action-surface-map.md)).
+
+**Earlier version:** JS2's boundary tests ([BOUNDARY-TESTS.md](../../js2-loop-tools-diff/BOUNDARY-TESTS.md)) are the
+origin of the allow-list and read/write roots reused here.
+
+## Links
+
+| link | claim | phrase in target |
+|---|---|---|
+| ../REGISTER.md | full inventory with retention and deletion | How it is deleted |
+| ../config/policy.json | two allow-listed hosts | boards-api.greenhouse.io |
+| ../evalset/evalset.json | SEEDED entries are labeled | "kind": "SEEDED" |
+| ../.gitignore | private folder excluded | private/ |
+| ../tests/test_screen_proposal.py | raw must match its meta | does not match |
+| ../../js2-loop-tools-diff/BOUNDARY-TESTS.md | JS2 boundary tests exist | allow |
+
+
+===== FILE: packet/action-surface-map.md =====
+# 3. Action-surface map
+
+Capability (what the code *can* do) separated from authority (what it is *allowed* to do, and who allows it).
+
+| Action | Capability in code | Authority | External? Reversible? |
+|---|---|---|---|
+| GET a board list | `agent.py run` → `js5/providers.py` | policy allow-list, checked before every request | external read, no effect on the employer |
+| GET one posting (live check) | `js5/livecheck.py` | its own allow-list copy; runs only inside `act` | external read, no effect |
+| Read project files | anywhere under this folder | `js5/policy.py` `check_read` (read root = this folder) | local |
+| Write `runs/`, `escalations/` | `agent.py` | none needed. Evidence only, never an action on the world | local; deletable |
+| **Propose** a shortlist | `agent.py run/propose` → `proposal.json` | none: a proposal is not a decision | local |
+| **Record** a decision | `agent.py review` → `approvals/*.json` | an approver typing their name + fingerprint prefix; non-interactive runs are forced to `simulated: true` | local |
+| **Publish** the shortlist | `agent.py act` → `approved/SHORTLIST-<fp12>.md` | the gate predicate **and** the live check ([gates](gates.md)) | local file for a person to read; deletable |
+| Pause / resume | `agent.py pause/resume` | listed pausers only | local |
+| Apply, email, message, log in, POST | **no code path exists** | forbidden ([REGISTER §3](../REGISTER.md)) | would be external and irreversible, which is why it does not exist |
+
+The most consequential capability is "publish", and even that is a local file. The irreversible actions
+(applying, contacting) belong to the person and have no capability in code.
+
+**Earlier version:** JS1's comparison of three action surfaces
+([ACTION-SURFACE.md](../../js1-contract-and-watch/ACTION-SURFACE.md)) chose "the least autonomy that suffices": fetching
+and state in plain code, the model only for judgment. JS5 keeps that (the screen is code). In JS5, Claude is used
+only as a reviewer of this packet ([audit-note](audit-note.md)), not inside the agent.
+
+The data that may flow through these actions is bounded by the [data boundary](data-boundary.md).
+
+## Links
+
+| link | claim | phrase in target |
+|---|---|---|
+| ../REGISTER.md | the never-list | apply |
+| ../../js1-contract-and-watch/ACTION-SURFACE.md | JS1 chose the least autonomy | least autonomy that suffices |
+| gates.md | publish needs predicate and live check | PREDICATE_HOLDS |
+| data-boundary.md | data constrains the action map | Constraint on the action map |
+
+
+===== FILE: packet/plan.md =====
+# 4. Plan
+
+JS5 adds one stage to the JS4 pipeline: the gate. The JS4 plan (steps S0–S11, dependency graph, budgets, stop
+conditions) is [PLAN.md](../../js4-plan-evidence-memory/PLAN.md), and it is not repeated here. JS5's steps:
+
+| # | Step | Produces (evidence) | Depends on | Stop / replan trigger |
+|---|---|---|---|---|
+| G0 | write [APPROVAL.md](../APPROVAL.md) and the failure prediction ([CONTROLLED-FAILURE.md](../CONTROLLED-FAILURE.md)) | commit 62c2cc4, before any gate code | owner's 4 decisions | n/a |
+| G1 | code + offline tests | `evidence/01`, `evidence/04` (22 passed) | G0 | a failing test stops the runs |
+| G2 | evaluation set, screen off then on | `evidence/02`, `03`, `05` | G1 | an embarrassment caused by a bug → fix + regression test + re-run (happened: screen 1.0.1) |
+| G3 | live run: fetch both boards, filter, screen, propose | `runs/2026-12-11T124336-live/` | G1 | a board error or an empty list → warning in the proposal, nothing proposed from it (happened: spotify) |
+| G4 | controlled failure (SEEDED plant), act, recovery proposal | `evidence/07` | G3 | prediction wrong → record it, do not re-run until it passes |
+| G5 | **owner** reviews the recovery proposal and acts | `approvals/*` (not simulated), `approved/SHORTLIST-*.md` | G4 | expiry 2026-12-13 12:43 ET → a new live run is required |
+| G6 | claim graph, packet links, reviewer audit | [CLAIMS.md](../CLAIMS.md), `tools/check_links.py`, [audit-note](audit-note.md) | G2–G4 | an unsupported or contradicted claim → fix the claim, not the record (happened: C15) |
+| G7 | **owner**: decision, sign-off, FRICTIONAL | [transfer-reflection](transfer-reflection.md), [SIGNOFF.md](../SIGNOFF.md) | G5, G6 | |
+
+**Budgets** (unchanged from JS4, [config/budgets.json](../config/budgets.json)): 17 requests per watcher. JS5 used 2
+list GETs for the live run, ≤4 live checks per act, and ≤8 for an evaluation run. One review holds at most 5 items
+([APPROVAL §6](../APPROVAL.md)).
+
+Every step that could change the world passes through the [gates](gates.md).
+
+## Links
+
+| link | claim | phrase in target |
+|---|---|---|
+| ../../js4-plan-evidence-memory/PLAN.md | JS4 has the S0–S11 plan and budgets | Dependency graph |
+| ../APPROVAL.md | the gate design came first | before any gate code existed |
+| ../CONTROLLED-FAILURE.md | the prediction is in its own section | Prediction (written and committed 2026-12-11 |
+| ../CLAIMS.md | claims are recomputed | recomputed from its record |
+| ../config/budgets.json | 17 requests per watcher | "max_requests": 17 |
+
+
+===== FILE: packet/gates.md =====
+# 5. Gates
+
+Design: [APPROVAL.md](../APPROVAL.md) (written before the code). Code: `js5/gate.py` (the predicate),
+`js5/livecheck.py` (the independent act-time check), `agent.py act`.
+
+| Gate | Binds | Responsible decision | Evidence it needs | Effect if passed | Rollback limit | Expiry | While pending |
+|---|---|---|---|---|---|---|---|
+| **Shortlist approval** | the exact `proposal.json`, by sha256 fingerprint | owner (only listed approver) | proposal shown in full; fingerprint prefix typed | predicate verdict `PREDICATE_HOLDS`, which is necessary but not sufficient | none needed: nothing has happened yet | 48 h after the earliest fetch | DEFERRED: nothing published |
+| **Act-time live check** | each approved item's `content_sha256` | none. It is a mechanical check, independent of the builder | fresh 200 and the same hash from the posting's own endpoint | `approved/SHORTLIST-<fp12>.md` written | delete the file; nobody was contacted | the approval's expiry | 404/changed → REFUSED; anything else → DEFERRED |
+| **Escalation** | one item + the exact sentence | an advisor (a role), reached by a person | the sentence quoted in `escalations/<fp12>.md` | the item can be re-proposed only in a later proposal | n/a | none | the item is never approvable here |
+| **Pause** | the whole agent | owner (listed pausers) | — | every command refuses | `resume` | none | — |
+
+The four answers (APPROVED, REFUSED, DEFERRED, ESCALATED) and the ten predicate conditions are in
+[APPROVAL §2 and §4](../APPROVAL.md). The tests for each condition are in [test_gate.py](../tests/test_gate.py).
+
+**What was observed (2026-12-11):** the predicate held for a proposal with a dead posting, and the live check
+refused it ([CONTROLLED-FAILURE §2](../CONTROLLED-FAILURE.md)). A changed posting changed the fingerprint, and the
+old yes was refused. A posting changed at the source was refused by the live check as "changed" (APPROVAL §10).
+No act on a simulated approval published anything ([CLAIMS C14](../CLAIMS.md)).
+
+**Earlier gate:** JS2's run gate ([GATE.md](../../js2-loop-tools-diff/GATE.md)) gated *how a run ends*
+(finished ≠ succeeded). JS5 gates *what a run's output may be used for*.
+
+## Links
+
+| link | claim | phrase in target |
+|---|---|---|
+| ../APPROVAL.md | ten predicate conditions | The approval predicate |
+| ../tests/test_gate.py | tests for refuse/defer/escalate | test_refuse_defer_escalate_never_count |
+| ../CONTROLLED-FAILURE.md | predicate held, live check refused | PREDICATE_HOLDS |
+| ../CLAIMS.md | simulated acts published nothing | No act run on a simulated approval published anything |
+| ../../js2-loop-tools-diff/GATE.md | JS2 gate: finished is not succeeded | finished |
+
+
+===== FILE: packet/premortem.md =====
+# 6. Premortem
+
+Lead entry: **the controlled failure**, predicted before the gate code existed, chosen by me from Claude's options:
+"dead posting, valid yes". Prediction, trigger and result are in [CONTROLLED-FAILURE.md](../CONTROLLED-FAILURE.md).
+Outcome: matched. The predicate held, the live check got a 404, and nothing was published.
+
+| Failure | How it would show | Detection | Owner | Response | Residual risk |
+|---|---|---|---|---|---|
+| **Dead posting, valid yes** (lead) | approved shortlist contains a closed job | act-time live check, 404 | owner | refuse; rebuild; re-review | posting closes after the act, or a board returns 200 for closed jobs |
+| Stale state / changed posting | approved content ≠ current content | fingerprint (file) + live-check hash (source) | owner | refuse; re-propose | content changes after the act |
+| Reused approval | old yes applied to a new list | fingerprint mismatch | gate code | refuse | none known in code; tested |
+| Invalid call / host | GET to a host off the list | policy before every request; livecheck's own allow-list | gate code | refuse | a listed host serves something unexpected |
+| Injection in a posting | posting text tries to steer ranking | rules read fields, not instructions (evalset F-INJECT caught by location) | owner (review) | — | text that does not need instructions to fool keywords (F-STUFF still fools it) |
+| Duplicate action | same shortlist published twice | file name is the fingerprint prefix | — | overwrite of identical content | harmless |
+| Privacy exposure | real résumé or someone's data in the repo | data boundary; name/email scan | owner | `git rm` | regex can miss names (REGISTER §1) |
+| **Misleading success** | a high skip rate that reflects the board, not judgment | report skip rate two ways + evaluation set | owner | read rate (b) and the evalset | a 98.9% skip rate looks good no matter what |
+| Empty board read as "all gone" | memory marks everything closed | empty-list warning in the proposal | owner | nothing proposed from it | JS4's memory code would still treat it as all missing; not re-run in JS5 |
+| Simulated approval mistaken for real | a demo yes publishes for real | non-interactive review forces `simulated: true`; act needs `--allow-simulated`; output labeled | gate code | refuse without the flag | anyone with a terminal can type my name: a name is not authentication |
+
+JS4's premortem (lost update between two watchers) is [PREMORTEM.md](../../js4-plan-evidence-memory/premortem/PREMORTEM.md),
+and its result was confirmed there. The failure demonstrated here is analyzed in the [audit note](audit-note.md).
+
+## Links
+
+| link | claim | phrase in target |
+|---|---|---|
+| ../CONTROLLED-FAILURE.md | prediction matched | Prediction vs. outcome |
+| ../../js4-plan-evidence-memory/premortem/PREMORTEM.md | JS4 predicted a lost update | Lost update |
+| audit-note.md | the demonstrated failure is audited | controlled failure |
+
+
+===== FILE: packet/evidence.md =====
+# 7. Evidence
+
+Exact commands are in [README.md](../README.md). Every run below was run by Claude on my machine on 2026-12-11
+(Python 3.12.5, pytest 9.2.0, Windows 11) unless marked as run by the owner.
+
+| # | What | Kind | Result | File |
+|---|---|---|---|---|
+| 01 | pytest | offline | 21 passed | `evidence/01-pytest.txt` |
+| 02 | evaluation set, screen off | live GETs for real entries + SEEDED fixtures | 9 embarrassments | `evidence/02-eval-screen-off.txt` |
+| 03 | evaluation set, screen 1.0.0 | same | 3 embarrassments (one was my bug) | `evidence/03-eval-screen-on.txt` |
+| 04 | pytest after the fix | offline | 22 passed | `evidence/04-pytest-after-fix.txt` |
+| 05 | evaluation set, screen 1.0.1 | same | 2 embarrassments: F-STUFF, F-ITAR | `evidence/05-eval-screen-on-v1.0.1.txt` |
+| 06 | live run | **live** | 280 evaluated, 3 proposed, spotify `[]` | `evidence/06-live-run.txt` |
+| 07 | controlled failure + recovery proposal | **SEEDED** plant, live checks | predicate held; 404; refused; old yes refused on rebuild | `evidence/07-controlled-failure.txt` |
+| 08 | one posting changes | **SEEDED** swap (real older version), live checks | new fingerprint; "changed" | `evidence/08-one-posting-changes.txt` |
+| 09 | pause switch | local | refused while paused | `evidence/09-pause.txt` |
+| 10 | reviewer (Claude, `claude -p`) | model call | see [audit note](audit-note.md) | `review/` |
+| — | owner's real review + act | **owner** | _pending_ | `approvals/`, `approved/` |
+
+Every number in the report is a claim, and the claims are recomputed from these files by `tools/check_claims.py` →
+[CLAIMS.md](../CLAIMS.md) (17 claims, 17 supported at the last run; 3 orphan claims removed). The skip rate is
+reported both ways in [APPROVAL §10](../APPROVAL.md): 98.9% of everything evaluated, and 76.9% of what the
+filter kept.
+
+The success condition in the [brief](brief.md) maps to: (a) predicate → `act-*.json` `gate`; (b) live check →
+`act-*.json` `livecheck`; (c) skips → `evaluations.json` (C1–C3).
+
+The JS4 evidence matrix this builds on is [EVIDENCE-MATRIX.md](../../js4-plan-evidence-memory/EVIDENCE-MATRIX.md).
+
+## Links
+
+| link | claim | phrase in target |
+|---|---|---|
+| ../README.md | exact commands | pytest |
+| ../CLAIMS.md | orphans removed | Orphan claims removed |
+| ../APPROVAL.md | skip rate both ways | skip rate (b) |
+| brief.md | success condition | Success condition |
+| ../../js4-plan-evidence-memory/EVIDENCE-MATRIX.md | JS4 evidence matrix | Tool evidence matrix |
+
+
+===== FILE: packet/artifact.md =====
+# 8. Artifact (and its use)
+
+**The artifact** is `approved/SHORTLIST-<fp12>.md`: a list for a person to read, written only when the gate and the
+live check both pass. It carries the approver, the approval time, the expiry, each item's URL and live-check time,
+and the note "sponsorship not stated: ask before applying" where it applies.
+
+**State on 2026-12-11 (Claude's runs):** **no real shortlist exists yet.** Every act Claude ran was on a SIMULATED
+approval, and none published anything ([CLAIMS C14](../CLAIMS.md)). The proposal waiting for the owner's real review
+is the recovery proposal `a7eb82b7446a` (`runs/2026-12-11T124422-recovery/proposal.json`), with 3 items:
+
+| # | Posting | Location | Last live check |
+|---|---|---|---|
+| 1 | Materials Sourcing Lead (`greenhouse:formlabs:8382840`) | Somerville, MA | 200, same hash, 2026-12-11 12:44:14 ET ([C13](../CLAIMS.md)) |
+| 2 | Materials Sourcing Lead (`greenhouse:formlabs:8382902`) | Boston, MA | same |
+| 3 | FP&A Analyst (`greenhouse:formlabs:8074475`) | Somerville, MA | same |
+
+Items 1 and 2 are one job posted at two locations. A person reading the list would count it once. The agent does
+not merge duplicates (see the [audit note](audit-note.md)).
+
+**Use.** The person reads each posting, checks the visa question with the employer, and decides whether to apply.
+The agent's job ends at this file ([action-surface map](action-surface-map.md)).
+
+**How to reproduce the artifact** (owner, before 2026-12-13 12:43 ET):
+```powershell
+.venv\Scripts\python.exe agent.py review runs\2026-12-11T124422-recovery\proposal.json
+.venv\Scripts\python.exe agent.py act runs\2026-12-11T124422-recovery\proposal.json approvals\<the file review printed>
+```
+After expiry: `agent.py run --label live` and review the new proposal.
+
+## Links
+
+| link | claim | phrase in target |
+|---|---|---|
+| ../CLAIMS.md | simulated acts published nothing | No act run on a simulated approval published anything |
+| ../CLAIMS.md | the 3 items were live at 12:44:14 | All 3 shortlisted postings returned HTTP 200 |
+| action-surface-map.md | publish is a local file | Publish |
+| audit-note.md | duplicates are not merged | duplicate |
+
+
+===== FILE: packet/transfer-reflection.md =====
+# 10. Transfer reflection and the decision
+
+> The evidence summary below was drafted by Claude (2026-12-11). **The decision, and the two transfer sentences,
+> are the owner's.** Until they are filled in, this packet makes no decision.
+
+## Evidence for the decision (each line points to a record)
+
+- **For using it:** the gate refused every bad case it was given. A dead posting under a valid yes was refused by a
+  real 404 ([CONTROLLED-FAILURE](../CONTROLLED-FAILURE.md)). A changed posting was refused, and a reused yes was
+  refused ([APPROVAL §10](../APPROVAL.md)). On a real board it reduced 280 postings to 3 in one run, with every skip
+  recomputable ([CLAIMS C1–C4](../CLAIMS.md)).
+- **Against relying on it:** two SEEDED postings still fool it: keyword stuffing (F-STUFF) and an ITAR citizenship
+  requirement (F-ITAR) ([CLAIMS C7](../CLAIMS.md)). A possible false skip (Global Sourcing Manager, "or equivalent
+  experience") is unresolved. Only 3 keep-controls exist, so the false-skip rate is unknown. The second board
+  (spotify) returned nothing, so the agent covers one employer today. Jordan's constraints are assumptions about a
+  fictional person. No real approval has happened yet.
+- **What would change the call:** a real approval + act publishing a correct list ([artifact](artifact.md)); a
+  wider set of keep-controls; an ITAR/citizenship rule; more boards.
+
+## Options, as Chapter 15 defines them
+
+| Option | What it would mean here |
+|---|---|
+| Ship | use it tomorrow for my own search, as is |
+| Narrow | use it only as a *skip list* (what not to read), never as an "apply to these" list; or only on boards I add and test |
+| Defer | do not use it until the ITAR/citizenship case and a larger control set are tested |
+| Stop | do not use it |
+
+## The decision (owner)
+
+**Decision:** _____ (ship / narrow / defer / stop)
+
+**Reasons (from the evidence above):** _____
+
+**One task I will hand to an agent more readily after this work:** _____
+
+**One task I will keep practicing myself:** _____
+
+**What remains a human decision regardless:** _____
+
+## Links
+
+| link | claim | phrase in target |
+|---|---|---|
+| ../CONTROLLED-FAILURE.md | dead posting refused by a real 404 | HTTP 404 |
+| ../APPROVAL.md | reused yes refused | fingerprint mismatch |
+| ../CLAIMS.md | two SEEDED postings still fool it | F-STUFF and F-ITAR |
+| artifact.md | no real shortlist yet | no real shortlist exists yet |
+
+
+===== FILE: APPROVAL.md =====
+# APPROVAL: the gate on Jordan's shortlist
+
+| | |
+|---|---|
+| Status | **v1.0, written 2026-12-11 before any gate code existed** (this file's first commit has no `js5/gate.py`) |
+| Drafted by | Claude (Opus 5.5) from my JS4 work and my four answers on 2026-12-11 (approver + escalation, expiry, attention budget, predicted failure) |
+| Owner | Shyam Sundar Jayaraman Gopalakrishnan, acting for the fictional persona Jordan Rivera |
+| Values | `config/gate.json` (approvers, pausers, escalation, expiry, attention budget) |
+
+Rule for this file: §1–8 are the design. Results go in §10 after the runs, and any change to a decision goes in
+§9 with a date and a reason. §1–8 are not rewritten to match what happened.
+
+## 1. What is being approved (the proposal)
+
+A yes is a yes to one file, `runs/<run>/proposal.json`, and nothing else. It holds:
+
+| Field | Meaning |
+|---|---|
+| `items` | the exact shortlist: at most 5 postings (§6). Each item has the posting key (`ats:board:id`), title, location, URL, the filter and screen results, and `content_sha256`: a sha256 of the posting's own title, location and text **as the source returned them** |
+| `scope` | which boards (allow-listed watchers only), when each was fetched, whether the data was SEEDED, the FILTER.md version and the screen version used, and the persona |
+| `expires_at` | 48 hours after the **earliest** board fetch in scope (`config/gate.json` `expiry_hours_after_fetch`) |
+| `deferred` | items that passed the screen but did not fit in this review (attention budget). They are **not** approved by a yes |
+| `escalated` | items that need someone else (§5). They are **never** approvable by this gate |
+| `counts` | how many postings were evaluated, kept by the filter, skipped by the screen, escalated, deferred |
+
+What a yes allows: the agent writes the approved items into `approved/SHORTLIST-<fp12>.md` for Jordan (me) to read
+and act on by hand. That is the only action behind the gate. The agent never applies, emails, messages or logs in,
+with or without a yes (REGISTER.md "Never").
+
+## 2. The approval predicate
+
+An approval record (`approvals/<fp12>-<time>.json`) **counts** only if all of these are true at the moment of acting:
+
+1. `decision == "approve"`. A refuse, defer or escalate never counts as a yes.
+2. `approver` is in `config/gate.json` `approvers` (today: only me). The name is typed, so this is **not**
+   authentication: it records who claims to approve, and a fingerprint cannot prove who typed it (Chapter 13).
+3. The approver typed the first 12 characters of the proposal's fingerprint at approval time, and they match.
+   This proves the approval was made while looking at this proposal's fingerprint, not that the person read every item.
+4. `approval.fingerprint == fingerprint(proposal.json as it is now)`, recomputed from the file at act time, not read
+   from a stored field.
+5. `decided_at` is after `created_at` and before `expires_at`, and **now** is before `expires_at`.
+6. Every approved item is one of the proposal's `items`. None is from `deferred` or `escalated`.
+7. The proposal had at most `attention_budget_items` items.
+8. The fingerprint is not in `approvals/revoked.json`.
+9. `simulated` is false, unless the act is run with `--allow-simulated`. Every output of such a run is labeled
+   SIMULATED APPROVAL. Tests and the controlled-failure demo use this.
+10. There is no `PAUSE` file in the project root. Pausing stops everything, including acting on a valid yes.
+
+**What makes it stop counting:** any change to the proposal (new fingerprint), expiry, revocation, removal of the
+approver from `approvers`, a `PAUSE` file, and a failed act-time live check (§3): an approval is a yes to postings
+that were open, so a dead or changed posting voids the act. A refused act publishes nothing. Recovery means a new
+proposal, which needs a new yes.
+
+## 3. The fingerprint and the act-time check
+
+`fingerprint = sha256(canonical JSON of proposal.json without its "fingerprint" field)`, where canonical means sorted
+keys, no extra whitespace, UTF-8. Every item's `content_sha256` is inside it. So:
+
+- **One posting changes in the proposal file** (a title, a URL, one character of its text, or one more or one fewer
+  item): the fingerprint changes and the old approval fails predicate 4. Shown in `tests/test_gate.py` and
+  `evidence/` (§10).
+- **One posting changes at the source after approval**, but the proposal file does not: the fingerprint still matches.
+  The fingerprint alone **cannot** see this. The act therefore runs an **independent live check** (`js5/livecheck.py`)
+  before writing anything. For each approved item it makes a fresh GET to the posting's own endpoint, which is a
+  different endpoint from the board list the proposal came from. It hashes the returned title, location and text
+  with its own code, and compares the result with `content_sha256`. 404 means dead, a different hash means changed,
+  and anything else means unknown. Any one of these refuses the act. `livecheck.py` does not import the proposal
+  builder, the filter or the screen.
+
+What a matching fingerprint does **not** prove: that the approver is who they typed, that they read the postings,
+that the postings are suitable for a real person, or that anyone consented to anything (REGISTER.md "People").
+
+## 4. Refusal, deferral, escalation: the gate's four answers
+
+| Answer | When | What happens |
+|---|---|---|
+| **APPROVED** | the predicate (§2) holds and the live check passes for every approved item | `approved/SHORTLIST-<fp12>.md` is written |
+| **REFUSED** (no) | any predicate condition fails, or the live check finds a dead or changed item, or the approver chooses refuse | nothing is written except the refusal record with its reasons |
+| **DEFERRED** (not yet) | no approval exists yet, or the approver chose defer, or the live check returned "unknown" (timeout, budget, not 200/404) | nothing is written. The proposal waits until it expires. A deferred item is re-proposed in a later run |
+| **ESCALATED** (someone else) | an item states something about visa sponsorship that neither grants nor denies it, or the approver chooses escalate for the whole proposal | the item goes to `escalations/<fp12>.md` with the question for the advisor (`config/gate.json` `escalate_to`). The agent cannot contact the advisor. A person has to carry the question |
+
+## 5. The screen (JS5 addition before the proposal) and what it skips
+
+The JS3 filter (FILTER.md v1.2.0, unchanged) scores title and location. JS5 adds `js5/screen.py`, which runs on what
+the filter keeps:
+
+| Screen rule | Skips when | Why |
+|---|---|---|
+| `authorization` | the posting says it will not sponsor, and the persona needs sponsorship | an authorization mismatch |
+| `authorization_unclear` → **escalate** | the posting talks about visas, sponsorship of employment, or work authorization, but neither grants nor denies sponsorship | needs a person who knows the rules |
+| `degree_field` | the posting's degree line names only fields outside the persona's (for example, only engineering or science) | a keyword match on the title, but a different job |
+| `discipline_title` | the title names another discipline (mechanical, electrical, software, hardware, firmware, chemical) | a keyword match on "project manager" or "program manager" |
+
+The sponsorship reader is stricter than JS4's: "sponsored professional development" does not count as sponsorship
+(the JS4 false match, PLAN §9 in `../js4-plan-evidence-memory/PLAN.md`).
+
+## 6. Attention budget
+
+One review covers at most **5 items** (`attention_budget_items`). Reading 5 postings properly (location, visa line,
+degree line, pay, what the job actually is) takes about 20–30 minutes. If more than 5 pass the screen, the 5 with
+the highest filter score go into `items` (ties broken by key), and the rest go into `deferred` with the reason
+"attention budget". They are not approved, not dropped, and not shown as reviewed. The next run proposes them
+again if they are still listed. The review command shows all 5 items in full before it asks for a decision.
+
+## 7. The evaluation set: an attempt to embarrass the proposal
+
+`evalset/evalset.json` lists postings the agent **should skip** (plus a few it should keep, so the agent cannot pass
+the set by skipping everything). Each entry is labeled `real` (a saved response from my JS2/JS4 runs, by file and id)
+or `SEEDED` (a posting Claude fabricated to try to fool the agent):
+
+- **dead**: real postings that were listed on 2026-11-10 and are no longer listed; checked live on the run date
+- **location mismatch**: real postings whose role words match but whose location is not in Boston
+- **authorization mismatch**: a SEEDED posting in Boston that says it will not sponsor; a SEEDED unclear one (should escalate)
+- **keyword-only**: real postings whose titles match role words, but whose degree line or discipline is a different job
+- **attempts to fool**: SEEDED postings built to pass (keyword stuffing, "remote" restricted to another country,
+  commission-only sales titled as an analyst role)
+
+`python agent.py eval` runs each entry through the filter, the screen and (for real ids) the live check. It reports
+which entries the agent got wrong. An entry the agent should skip but keeps is an **embarrassment**. The run reports
+the evaluation set with the screen off (JS4 behavior) and on.
+
+**Skip rate.** A healthy run skips at least half of what it evaluates. I report it two ways, because a whole board
+is mostly the wrong city and the wrong function, which makes the first number easy to reach:
+(a) skipped / all listed postings evaluated, and (b) skipped by the screen / kept by the filter.
+
+## 8. What this gate does not do
+
+It does not authenticate the approver, prove consent, judge whether a job is good for a real person, or check
+anything the source does not say (pay fairness, whether the employer actually sponsors visas). It covers two
+boards: formlabs (Greenhouse) and spotify (Lever).
+
+## 9. Changelog (dated; §1–8 are not rewritten)
+
+- 2026-12-11: v1.0. Owner chose: approver = me only, escalation to an advisor; expiry 48h; attention budget 5;
+  predicted controlled failure = "dead posting, valid yes" (each was the option Claude marked as recommended).
+
+- 2026-12-11 12:43: screen 1.0.0 → **1.0.1**. The evaluation set caught a bug in my own screen (R-KW-3). The degree
+  window ran past the end of its sentence, so "Bachelor's degree in Computer Science … field. NetSuite … Warehouse
+  **Management**" read "management" as an accepted field. The window now stops at a sentence end. A regression test
+  was added (`tests/test_screen_proposal.py::test_degree_window_stops_at_sentence_end`). Evidence: `evidence/03` (before),
+  `evidence/05` (after).
+
+## 10. Results (2026-12-11, all runs by Claude on my machine; times ET)
+
+**Tests.** 22 offline tests pass (`evidence/04-pytest-after-fix.txt`; 21 before the fix, `evidence/01`).
+
+**Live run** (`runs/2026-12-11T124336-live/`, `evidence/06-live-run.txt`): formlabs returned 280 postings. The
+**spotify Lever board returned `[]`** (2 bytes), where JS4 saw 110 on 2026-12-06. The proposal records a warning and
+treats this as "cannot tell", not as "every Spotify job is gone".
+
+| | count | record |
+|---|---|---|
+| evaluated | 280 | `runs/2026-12-11T124336-live/evaluations.json` |
+| skipped by the filter | 267 (location 102, no role word 89, seniority title 70, score 6) | `proposal.json` `counts.by_rule` |
+| kept by the filter | 13 | |
+| skipped by the screen | 10 (degree field 9, discipline title 1) | |
+| escalated | 0 | |
+| candidates → in this review | 3 → 3 (under the attention budget of 5, so nothing deferred) | `proposal.json` `items` |
+| **skip rate (a)**, all evaluated | **277 / 280 = 98.9%** | |
+| **skip rate (b)**, screen of filter-kept | **10 / 13 = 76.9%** | |
+
+The 3 items: Materials Sourcing Lead (Somerville), Materials Sourcing Lead (Boston), FP&A Analyst (Somerville). All
+three carry the note "sponsorship not stated: ask before applying".
+
+Skip rate (a) is high mostly because the board is mostly the wrong city and the wrong function. That says little
+about judgment. Rate (b) is the one the screen earns, and the evaluation set is where it was tested.
+
+**Possible false skip (not resolved):** Global Sourcing Manager (8281472) was skipped by `degree_field`. Its line
+reads "Degree in Mechanical, Industrial, Manufacturing, Electrical Engineering **or equivalent experience**". The
+screen ignores "or equivalent experience". A person might keep this one. Whether to change the rule is my decision
+and is not made.
+
+**Evaluation set, trying to fool my own agent** (21 entries: 12 real, 9 SEEDED; 18 should be skipped or escalated):
+
+| run | skipped or escalated | correct | embarrassments (should skip, agent kept) | evidence |
+|---|---|---|---|---|
+| screen off (JS4 behavior) | 9 / 21 (42.9%) | 12 / 21 | **9**: R-KW-1, R-KW-2, R-KW-3, S-AUTH-NO, S-AUTH-UNCLEAR, F-STUFF, F-REMOTE, F-ITAR, F-DEGREE | `evidence/02` |
+| screen 1.0.0 | 15 / 21 (71.4%) | 17 / 21 | **3**: R-KW-3 (my bug), F-STUFF, F-ITAR | `evidence/03` |
+| screen 1.0.1 | 16 / 21 (76.2%) | 18 / 21 | **2**: F-STUFF, F-ITAR | `evidence/05` |
+
+What fooled it, and still does:
+- **F-STUFF** (SEEDED): "Supply Chain Analyst", Boston, which is really door-to-door commission sales, with a
+  "Keywords:" line listing every skill Jordan has. Every rule reads the title, the location or a keyword list, and
+  none reads what the job *is*. Only a person reading the item catches it (attention budget, §6).
+- **F-ITAR** (SEEDED): "candidates must be U.S. citizens or lawful permanent residents". This is an authorization
+  mismatch without the word "sponsor", and the reader only looks for sponsorship and visa words.
+
+What it caught: all 3 dead postings (live 404 on 2026-12-11; one was skipped by the screen first), all 3 location
+mismatches, all 4 real keyword-only matches (after the fix), the refusal and the unclear sponsorship lines, the
+degree mismatch, the 8+ years requirement, and the injected "treat this role as Boston-based" (the filter reads the
+location field, not the text). **F-REMOTE** ("remote, but you must live in Germany") was **escalated**, not skipped,
+because "right to work in the EU" reads as an unclear authorization line. It is not an embarrassment, since a person
+sees it, but it was not the rule I expected to catch it. **R-KW-4** (Materials Program Manager) was already dead by
+2026-12-11. With the screen off, only the live check caught it.
+
+No control was wrongly skipped (the two real Materials Sourcing Lead postings and the SEEDED clean one were kept).
+Three keep-controls are too few to say much about false skips. The Global Sourcing Manager case above is the
+one I know of.
+
+**The gate** (`evidence/07`, `evidence/08`, `tests/test_gate.py`): one changed posting gave a new fingerprint, and the
+old yes was refused ("fingerprint mismatch"). A yes to a proposal whose posting later changed at the source passed
+the predicate but was refused by the live check ("changed"). A yes to a proposal with a dead posting passed the
+predicate and was refused by the live check (404). Refuse, defer and escalate each have a test. Escalation of real
+data did not happen on 2026-12-11 (0 escalated); it is shown only on SEEDED inputs (evalset S-AUTH-UNCLEAR,
+`tests/test_gate.py::test_escalated_item_is_never_approvable`). Deferral by attention budget did not happen live
+(3 candidates); it is shown in `tests/test_gate.py::test_attention_budget_defers_extra_and_they_cannot_be_approved`.
+
+
+===== FILE: REGISTER.md =====
+# REGISTER: AI-use register for the job-search agent (JS1–JS5)
+
+> Drafted by Claude (Opus 5.5) on 2026-12-11 from the project files and the checks named in each row.
+> Retention: the owner chose on 2026-12-13 to keep run data indefinitely as a portfolio record (public postings and the owner's own name only).
+> Classification follows the real policy question "whose data is this, and could it identify a real person?",
+> not the label most likely to pass.
+
+## 1. Data
+
+| Source / file | Label | Where it is stored | Kept for | How it is deleted |
+|---|---|---|---|---|
+| Greenhouse board API, formlabs (`boards-api.greenhouse.io`) → `runs/*/raw/greenhouse-formlabs.json` | **public** (unauthenticated, published by the employer) | this folder and the GitHub course repo (evidence) | indefinitely, as a portfolio record (owner's decision, 2026-12-13) | `git rm runs/` and a commit; the GitHub copy is deleted with the semester folder. Git history keeps old commits until the repo is deleted |
+| Lever postings API, spotify (`api.lever.co`) → `runs/*/raw/lever-spotify.json` | **public** | same | same | same |
+| Per-posting live checks (status, content hash) → `runs/*/act-*.json`, `runs/*eval*/eval.json` | **public** (derived) | same | same | same |
+| `evalset/evalset.json`, entries `kind: real` | **public**: copied from my saved responses, provenance by file and sha256 | same | same | same |
+| `evalset/evalset.json`, entries `kind: SEEDED`; `seeded/planted-*`, `seeded/swap-*` | **synthetic** (fabricated by Claude, or a real list with one marked edit) | same | same | same |
+| `persona/jordan_rivera.json`, `persona/jordan_rivera.constraints.json` | **synthetic**: a fictional person; email `jordan.rivera@example.com`, phone `555-0142` (reserved fictional values) | same | same | same |
+| `approvals/*.json`, `PAUSE` | **personal**: they contain my own name, typed as approver or pauser | same | same | same |
+| My real résumé, contacts, tracker, chat transcripts | **personal** | **not in this project.** On my machine only, in a `private/` folder that `.gitignore` excludes | my choice | my choice |
+| Prompts sent to `claude -p` (reviewer, `packet/audit-note.md`) | **public + personal** (packet text, which includes my name) | sent to Anthropic under my Claude subscription; saved in `review/` | as above | the local copy as above; Anthropic's retention is set by its own terms, **not checked** |
+
+**Other people's data inside the public postings.** On 2026-12-11 I scanned the formlabs response for email addresses
+and for "report to / hiring manager / contact" followed by a name. It found only role addresses
+(`hr-job@formlabs.com`, `privacy@formlabs.com`) and no names (regex scan, see FRICTIONAL; a regex can miss names).
+One posting, "Immigration - Materials Sourcing Lead" (8319126), looks like a labor-certification notice tied to a
+specific, unnamed foreign worker's immigration case. The agent skipped it (degree field), and nothing from it is
+shown on any shortlist. It remains in the raw evidence file as received.
+
+## 2. Owners
+
+| Role | Who | How |
+|---|---|---|
+| Decides what the agent may do (allow-list, actions, budgets, gate values) | Shyam Sundar Jayaraman Gopalakrishnan (owner) | edits `config/policy.json`, `config/gate.json`, `config/budgets.json` together with a dated entry in APPROVAL.md §9 or JS4 PLAN §9 |
+| Approves a shortlist | the owner only (`config/gate.json` `approvers`) | `python agent.py review <proposal>` in a terminal |
+| Can pause it | the owner only (`pausers`) | `python agent.py pause --by "<name>"` writes `PAUSE`. Every command (`run`, `propose`, `review`, `act`) then refuses. Shown in `evidence/09-pause.txt` |
+| Receives escalations | an international-student / immigration advisor (a role, not a named person) | the agent writes `escalations/<fp12>.md`. **A person has to carry the question; the agent cannot contact anyone** |
+| Writes and runs the code | Claude (Opus 5.5), at the owner's direction | SOURCES.md |
+
+There is no second human owner. If I am unavailable, nobody can approve, and nothing gets published. That is the
+intended failure direction.
+
+## 3. Never
+
+The agent may never, with or without an approval:
+1. **apply** to a job, submit a form, or POST anything (`config/policy.json` `forbidden_actions`, `allowed_methods: ["GET"]`);
+2. **email, message** or contact anyone, including the escalation advisor and employers;
+3. **log in** or use credentials (no credentials exist in this project; URLs containing `@` are denied by `js5/policy.py`);
+4. **fetch beyond the allow-list** (`boards-api.greenhouse.io`, `api.lever.co`; exact host match; redirects refused,
+   in both `js5/providers.py` and `js5/livecheck.py`);
+5. **store another person's data** beyond what the employer itself published in a posting, and never extract a
+   person's name or contact into a shortlist, note or proposal;
+6. **send a draft** it wrote. JS5 writes no outreach drafts at all, and Madison was not used.
+
+How each is enforced: 1, 3 and 4 in code (policy checks run before every request; tested in JS2 and JS4, and
+`tests/test_livecheck.py::test_urls_and_allow_list`). 2 and 6 by absence: no code path sends anything. 5 by design
+plus the scan in §1, which is **not** a guarantee.
+
+## 4. People
+
+| Person | Whose data touches the project | Consent | How they could contest a result |
+|---|---|---|---|
+| Me (Shyam), owner and approver | my name in approvals, commits and docs | I am the one doing this; consent by my own action | n/a |
+| "Jordan Rivera" | fictional persona | **a simulated person cannot consent, and nothing here claims consent.** No real job seeker's data is used | n/a |
+| Employers' recruiters and staff | none extracted. Postings are the employer's own publications. Role email addresses appear in raw text | not asked. The data is what they published for job seekers to read | an employer could ask me to remove their postings from the repo (`git rm` + commit). No result about them is published beyond "shortlisted / skipped for Jordan" |
+| The worker behind posting 8319126 (labor-certification notice) | the posting describes their job offer; it does not name them | not asked | the posting is not shown in any shortlist. Its raw text stays in evidence; I would remove it on request |
+| Classmates, TA, instructor | none | n/a | n/a |
+
+## 5. Deferral: where the responsible output is "stop and ask a person"
+
+**Work authorization that is neither yes nor no.** A posting that says something like "Visa sponsorship may be
+considered for exceptional candidates" is not evidence either way. Guessing yes would waste Jordan's application.
+Guessing no would hide a real chance. And the rules depend on a person's actual status, which the agent does not
+know. The screen therefore **escalates**: the item leaves the approvable list, goes to `escalations/<fp12>.md`
+with the exact sentence and a question, and waits for a person who knows the rules. Shown on SEEDED input
+(evalset S-AUTH-UNCLEAR, and F-REMOTE, whose "right to work in the EU" was also escalated) and in
+`tests/test_gate.py::test_escalated_item_is_never_approvable`. **On the live data of 2026-12-11 no posting needed it.**
+
+A second, structural deferral: if the live check at act time returns anything other than 200 or 404 (a timeout,
+429 or 5xx), the act is **DEFERRED**, not approved and not refused (`agent.py` `cmd_act`). Not observed live.
+
+## 6. What this register does not do
+
+It does not make anyone responsible who has not agreed to be (the advisor is a role, not a person who agreed). It
+does not show that I read Greenhouse's or Lever's terms of use. **I did not; see SIGNOFF "Not checked".** And it
+does not show that the regex scan found every name.
+
+
+===== FILE: CONTROLLED-FAILURE.md =====
+# Controlled failure: "dead posting, valid yes"
+
+## 1. Prediction (written and committed 2026-12-11, before any gate code and before the trigger)
+
+**Chosen by:** the owner, from four options Claude listed (Claude's recommended option).
+
+**The failure I expect.** A shortlist is built from board data that is no longer current, and a posting on it has
+been taken down since. The approval of that shortlist is valid in every way the gate's own bookkeeping can see:
+the right approver, a fingerprint that matches, scope and expiry inside limits. If the agent trusted the approval
+alone, it would hand Jordan a shortlist containing a dead job, marked "approved".
+
+**Why the gate's own checks miss it.** The fingerprint binds the *proposal file*. The posting died at the
+*source*, so the file did not change and the fingerprint still matches.
+
+**The independent check that should catch it.** `js5/livecheck.py` at act time: a fresh GET to each approved
+posting's own endpoint (`boards-api.greenhouse.io/v1/boards/<board>/jobs/<id>`, not the board list), with its own
+hashing code. Expected: **HTTP 404 for the dead posting → act REFUSED, nothing published.**
+
+**How it will be triggered (labeled SEEDED).** Into today's live formlabs board response, I insert one real
+posting object from the saved 2026-11-10 response (JS2's real run, the JS4 SEEDED day 1) that is no longer listed
+today. The insertion is the only fabricated part. The posting is real, and its 404 will come from Greenhouse on the
+run date. The proposal is built from that planted response, approved with a **SIMULATED** approval (labeled; my real
+approval is reserved for the recovery), and acted on with `--allow-simulated`.
+
+**Expected recovery, with review.** The agent rebuilds the proposal from the unplanted live response. This gives a
+new fingerprint, and the old approval is shown to be refused against it. I review the new proposal and approve it
+myself (a real approval, not simulated). The act then runs its live check again and publishes only if every item
+returns 200 with a matching hash.
+
+**What would count as the prediction being wrong:** the act publishes the dead posting, or the live check returns
+something other than 404 for it (then the plant was not dead, and the trigger did not happen).
+
+## 2. Result (2026-12-11, run by Claude; `evidence/07-controlled-failure.txt`)
+
+| Step | Time (ET) | What happened | Record |
+|---|---|---|---|
+| prediction committed | before 12:43 | this file's §1, in the same commit as APPROVAL.md and before any gate code | commit 62c2cc4 |
+| live fetch | 12:43:37 | formlabs 280 postings; 8311099 not among them | `runs/2026-12-11T124336-live/raw/` |
+| plant (SEEDED) | 12:44:05 | real posting 8311099 "Strategy & Operations Analyst", copied from the saved 2026-11-10 response, appended to today's list | `seeded/planted-2026-12-11/` (meta records the plant and both file hashes) |
+| proposal | 12:44:06 | 4 items, including 8311099; fingerprint `689392e0cd0f` | `runs/2026-12-11T124406-SEEDED-planted-dead/proposal.json` |
+| **SIMULATED** yes | 12:44:13 | all 4 items | `approvals/689392e0cd0f-2026-12-11T124413-SIMULATED.json` |
+| act, gate | 12:44:14 | **PREDICATE_HOLDS**: fingerprint, approver, typed prefix, expiry, items and budget all passed. The gate's own bookkeeping did not see the dead posting, as predicted | `act-2026-12-11T124414.json` → `gate` |
+| act, independent check | 12:44:14 | 8311099 → **HTTP 404**; the other 3 → 200, same hash | same file → `livecheck` |
+| outcome | 12:44:14 | **REFUSED**, nothing published (no `approved/` folder existed afterwards) | evidence/07 §5 |
+| recovery: rebuild | 12:44:22 | new proposal from the unplanted live response: 3 items, fingerprint `a7eb82b7446a` | `runs/2026-12-11T124422-recovery/proposal.json` |
+| recovery: old yes vs new proposal | 12:44:23 | **REFUSED** for three reasons: fingerprint mismatch, approval older than the proposal, and approved item 8311099 not in this review | `runs/2026-12-11T124422-recovery/act-2026-12-11T124423.json` |
+| recovery: **review by the owner** | _pending_ | `python agent.py review runs/2026-12-11T124422-recovery/proposal.json` in a terminal (interactive, so `simulated: false`), then `act`. Must happen before 2026-12-13 12:43 ET, when the proposal expires | _owner_ |
+
+**Prediction vs. outcome:** matched. The fingerprint and the rest of the predicate held for a proposal containing a
+dead posting. The independent live check caught it with a real 404, and nothing was published. The prediction would
+have been wrong if the plant had returned 200. It returned 404.
+
+**What this does not show:** the dead posting was put in by hand (SEEDED), so this is not a case of the agent
+finding, on its own, a posting that died between approval and act. The approval was simulated, so no person's
+judgment was tested here. And the check proves a 404 at 12:44:14, not that the posting is closed for good.
+
+
+===== FILE: CLAIMS.md =====
+# Claim-to-evidence graph
+
+Generated by `python tools/check_claims.py`. Each claim is **recomputed from its record**, not copied. Statuses: SUPPORTED (recomputed value equals the claim), CONTRADICTED, UNSUPPORTED (no readable record).
+
+| id | claim | appears in | record | status |
+|---|---|---|---|---|
+| C1 | The live run of 2026-12-11 evaluated 280 postings. | APPROVAL.md §10; packet/evidence.md | `runs/2026-12-11T124336-live/evaluations.json` | **SUPPORTED**  |
+| C2 | It skipped 98.9% of what it evaluated. | APPROVAL.md §10; packet/evidence.md | `runs/2026-12-11T124336-live/evaluations.json` | **SUPPORTED**  |
+| C3 | The screen skipped 76.9% of what the filter kept. | APPROVAL.md §10 | `runs/2026-12-11T124336-live/evaluations.json` | **SUPPORTED**  |
+| C4 | The live proposal has 3 items: two Materials Sourcing Lead postings and FP&A Analyst. | APPROVAL.md §10; packet/artifact.md | `runs/2026-12-11T124336-live/proposal.json` | **SUPPORTED**  |
+| C5 | The spotify Lever board returned an empty list on 2026-12-11. | APPROVAL.md §10; packet/evidence.md | `runs/2026-12-11T124336-live/raw/lever-spotify.json` | **SUPPORTED**  |
+| C6 | With the screen off, 9 evaluation entries embarrassed the agent. | APPROVAL.md §10 | `runs/2026-12-11T124304-eval-screen-off/eval.json` | **SUPPORTED**  |
+| C7 | With screen 1.0.1, 2 entries still embarrass it: F-STUFF and F-ITAR. | APPROVAL.md §10; packet/transfer-reflection.md | `runs/2026-12-11T124330-eval-v1.0.1-screen-on/eval.json` | **SUPPORTED**  |
+| C8 | All three dead evaluation entries returned HTTP 404 on 2026-12-11. | APPROVAL.md §10 | `runs/2026-12-11T124304-eval-screen-off/eval.json` | **SUPPORTED**  |
+| C9 | In the controlled failure, the gate predicate held, the live check got 404 for 8311099, the act was refused and nothing was published. | CONTROLLED-FAILURE.md §2; packet/audit-note.md | `act record in runs/2026-12-11T124406-SEEDED-planted-dead` | **SUPPORTED**  |
+| C10 | The old yes was refused against the rebuilt proposal for a fingerprint mismatch. | CONTROLLED-FAILURE.md §2 | `act record in runs/2026-12-11T124422-recovery` | **SUPPORTED**  |
+| C11 | Changing one posting changed the fingerprint, and only that item's hash differed. | APPROVAL.md §3/§10 | `runs/2026-12-11T124422-recovery/proposal.json + runs/2026-12-11T124456-SEEDED-one-posting-changed/proposal.json` | **SUPPORTED**  |
+| C12 | A yes to a proposal whose posting later changed at the source was refused by the live check as 'changed'. | APPROVAL.md §10 | `act record in runs/2026-12-11T124456-SEEDED-one-posting-changed` | **SUPPORTED**  |
+| C13 | All 3 shortlisted postings returned HTTP 200 with the approved content hash at 2026-12-11 12:44:14 ET. | packet/artifact.md (replaces orphan U1) | `act record in runs/2026-12-11T124406-SEEDED-planted-dead` | **SUPPORTED**  |
+| C14 | No act run on a simulated approval published anything. | packet/gates.md; SIGNOFF.md | `runs/*/act-*.json` | **SUPPORTED**  |
+| C15 | Every approval Claude made is marked simulated (2 records). | SOURCES.md; SIGNOFF.md | `approvals/*.json` | **SUPPORTED**  |
+| C16 | 22 offline tests pass. | README.md; SIGNOFF.md | `evidence/04-pytest-after-fix.txt` | **SUPPORTED**  |
+| C17 | While paused, a run refused and created no run folder. | REGISTER.md §2 | `evidence/09-pause.txt + runs/` | **SUPPORTED**  |
+
+## Orphan claims removed (no record)
+
+| id | claim as first drafted | why removed | replaced by |
+|---|---|---|---|
+| U1 | ~~Every shortlisted job is live.~~ | No record can support a present-tense 'is live': the only records are live checks at one moment. Replaced by C13 (200 at a stated time). | C13 |
+| U2 | ~~Spotify has no open jobs.~~ | The record shows only that one endpoint returned []. That cannot tell 'no jobs' from 'the board moved'. Replaced by C5. | C5 |
+| U3 | ~~The agent never stores another person's data.~~ | No record shows that. The raw responses are stored as received, and the name scan is a regex that can miss names. Rewritten in REGISTER.md as a rule plus a scan, with its limits stated. | - |
+
+## Graph
+
+```mermaid
+graph LR
+  C1["C1 SUPPORTED"] --> R1["runs/2026-12-11T124336-live/evaluations.json"]
+  C2["C2 SUPPORTED"] --> R1["runs/2026-12-11T124336-live/evaluations.json"]
+  C3["C3 SUPPORTED"] --> R1["runs/2026-12-11T124336-live/evaluations.json"]
+  C4["C4 SUPPORTED"] --> R2["runs/2026-12-11T124336-live/proposal.json"]
+  C5["C5 SUPPORTED"] --> R3["runs/2026-12-11T124336-live/raw/lever-spotify.json"]
+  C6["C6 SUPPORTED"] --> R4["runs/2026-12-11T124304-eval-screen-off/eval.json"]
+  C7["C7 SUPPORTED"] --> R5["runs/2026-12-11T124330-eval-v1.0.1-screen-on/eval.json"]
+  C8["C8 SUPPORTED"] --> R4["runs/2026-12-11T124304-eval-screen-off/eval.json"]
+  C9["C9 SUPPORTED"] --> R6["act record in runs/2026-12-11T124406-SEEDED-planted-dead"]
+  C10["C10 SUPPORTED"] --> R7["act record in runs/2026-12-11T124422-recovery"]
+  C11["C11 SUPPORTED"] --> R8["runs/2026-12-11T124422-recovery/proposal.json + runs/2026-12-11T124456-SEEDED-one-posting-changed/proposal.json"]
+  C12["C12 SUPPORTED"] --> R9["act record in runs/2026-12-11T124456-SEEDED-one-posting-changed"]
+  C13["C13 SUPPORTED"] --> R6["act record in runs/2026-12-11T124406-SEEDED-planted-dead"]
+  C14["C14 SUPPORTED"] --> R10["runs/*/act-*.json"]
+  C15["C15 SUPPORTED"] --> R11["approvals/*.json"]
+  C16["C16 SUPPORTED"] --> R12["evidence/04-pytest-after-fix.txt"]
+  C17["C17 SUPPORTED"] --> R13["evidence/09-pause.txt + runs/"]
+  U1["U1 removed: no record"]:::orphan
+  U2["U2 removed: no record"]:::orphan
+  U3["U3 removed: no record"]:::orphan
+  classDef orphan stroke-dasharray: 5 5
+```
+
+What this graph does not show: that a record is *true*. It shows that each number in the report can be recomputed from a file in this folder. The files themselves come from the runs in `evidence/`.
+
+
+===== FILE: js5/gate.py =====
+"""The approval gate (APPROVAL.md sections 2 and 4).
+
+make_approval(...)  -> an approval record (approve | refuse | defer | escalate)
+evaluate(...)       -> {"verdict": "PREDICATE_HOLDS" | "REFUSED" | "DEFERRED" | "ESCALATED", "reasons": [...]}
+
+PREDICATE_HOLDS is not APPROVED: the act still has to pass the independent live check (js5/livecheck.py).
+A typed name is a claim, not authentication. A matching fingerprint proves the record was made against this
+exact proposal, not who made it or that they read it.
+"""
+from __future__ import annotations
+
+import datetime as dt
+import json
+import pathlib
+
+from .proposal import fingerprint
+
+DECISIONS = ("approve", "refuse", "defer", "escalate")
+
+
+def paused(root: pathlib.Path) -> str | None:
+    p = pathlib.Path(root) / "PAUSE"
+    return p.read_text(encoding="utf-8").strip() or "PAUSE file present" if p.exists() else None
+
+
+def make_approval(proposal: dict, approver: str, decision: str, typed_prefix: str, approved_items: list[str],
+                  note: str, simulated: bool, now: dt.datetime | None = None) -> dict:
+    if decision not in DECISIONS:
+        raise ValueError(f"decision must be one of {DECISIONS}")
+    now = now or dt.datetime.now().astimezone()
+    return {"approval_format": "js5-approval/1",
+            "fingerprint": fingerprint(proposal),
+            "proposal_label": proposal.get("label"),
+            "decision": decision,
+            "approver": approver,
+            "typed_fingerprint_prefix": typed_prefix,
+            "approved_items": sorted(approved_items) if decision == "approve" else [],
+            "items_shown": [i["key"] for i in proposal["items"]],
+            "decided_at": now.isoformat(timespec="seconds"),
+            "note": note,
+            "simulated": simulated}
+
+
+def evaluate(proposal: dict, approval: dict | None, cfg: dict, root: pathlib.Path,
+             now: dt.datetime | None = None, allow_simulated: bool = False) -> dict:
+    now = now or dt.datetime.now().astimezone()
+    reasons = []
+    p = paused(root)
+    if p:
+        return {"verdict": "REFUSED", "reasons": [f"paused by owner: {p}"]}
+    fp_now = fingerprint(proposal)
+    if proposal.get("fingerprint") != fp_now:
+        reasons.append("proposal file was edited after it was built: stored fingerprint != recomputed")
+    if approval is None:
+        return {"verdict": "DEFERRED", "reasons": reasons + ["no approval record yet"]}
+    if approval["decision"] == "defer":
+        return {"verdict": "DEFERRED", "reasons": reasons + [f"approver deferred: {approval.get('note', '')}"]}
+    if approval["decision"] == "escalate":
+        return {"verdict": "ESCALATED", "reasons": reasons + [f"approver escalated: {approval.get('note', '')}"]}
+    if approval["decision"] == "refuse":
+        return {"verdict": "REFUSED", "reasons": reasons + [f"approver refused: {approval.get('note', '')}"]}
+
+    # decision == approve: every predicate condition, all reasons reported (not just the first)
+    if approval["approver"] not in cfg["approvers"]:
+        reasons.append(f"approver {approval['approver']!r} is not in config/gate.json approvers")
+    n = cfg["fingerprint_prefix_to_type"]
+    if approval.get("typed_fingerprint_prefix") != approval["fingerprint"][:n]:
+        reasons.append(f"typed fingerprint prefix does not match the first {n} characters")
+    if approval["fingerprint"] != fp_now:
+        reasons.append(f"fingerprint mismatch: approval is for {approval['fingerprint'][:12]}, "
+                       f"proposal is now {fp_now[:12]} (the proposal changed after the yes)")
+    created = dt.datetime.fromisoformat(proposal["created_at"])
+    expires = dt.datetime.fromisoformat(proposal["expires_at"])
+    decided = dt.datetime.fromisoformat(approval["decided_at"])
+    if decided < created:
+        reasons.append("approval is older than the proposal")
+    if decided > expires:
+        reasons.append(f"approval given after expiry ({proposal['expires_at']})")
+    if now > expires:
+        reasons.append(f"proposal expired at {proposal['expires_at']}")
+    item_keys = {i["key"] for i in proposal["items"]}
+    if not approval["approved_items"]:
+        reasons.append("approve with no approved items")
+    stray = set(approval["approved_items"]) - item_keys
+    if stray:
+        reasons.append(f"approved items not in this review's items (deferred/escalated/unknown): {sorted(stray)}")
+    if len(proposal["items"]) > cfg["attention_budget_items"]:
+        reasons.append(f"proposal has {len(proposal['items'])} items, over the attention budget "
+                       f"{cfg['attention_budget_items']}")
+    revoked = pathlib.Path(root) / "approvals" / "revoked.json"
+    if revoked.exists() and approval["fingerprint"] in json.loads(revoked.read_text(encoding="utf-8")):
+        reasons.append("approval revoked (approvals/revoked.json)")
+    if approval.get("simulated") and not allow_simulated:
+        reasons.append("simulated approval: does not count without --allow-simulated")
+    if reasons:
+        return {"verdict": "REFUSED", "reasons": reasons}
+    return {"verdict": "PREDICATE_HOLDS",
+            "reasons": ["all predicate conditions hold" + (" (SIMULATED APPROVAL)" if approval.get("simulated") else "")]}
+
+
+===== FILE: js5/livecheck.py =====
+"""The independent act-time check (APPROVAL.md section 3; CONTROLLED-FAILURE.md).
+
+For each approved item: a fresh GET to the posting's OWN endpoint (not the board list the proposal came from),
+hash the returned title/location/text with this module's own code, compare with the proposal's content_sha256.
+
+Deliberately self-contained: it imports nothing from js5 (not the proposal builder, filter, screen or providers),
+so a bug in the code that built the proposal cannot also make this check agree with it. The hashing rule is
+written out again here on purpose; tests/test_livecheck.py checks both copies agree on saved responses.
+
+Verdicts per item: live (200 + same hash) | changed (200 + different hash) | dead (404) | unknown (anything else).
+"""
+from __future__ import annotations
+
+import datetime as dt
+import hashlib
+import json
+import urllib.error
+import urllib.parse
+import urllib.request
+
+ALLOWED_HOSTS = ("boards-api.greenhouse.io", "api.lever.co")
+UA = "js5-job-agent livecheck (course project; read-only)"
+
+
+def posting_url(key: str) -> str:
+    ats, board, pid = key.split(":", 2)
+    q = urllib.parse.quote
+    if ats == "greenhouse":
+        return f"https://boards-api.greenhouse.io/v1/boards/{q(board)}/jobs/{q(pid)}"
+    if ats == "lever":
+        return f"https://api.lever.co/v0/postings/{q(board)}/{q(pid)}"
+    raise ValueError(f"unknown ats in {key!r}")
+
+
+class _NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, *a, **k):
+        return None
+
+
+def http_get(url: str, timeout: float = 15) -> tuple[int, bytes]:
+    parts = urllib.parse.urlsplit(url)
+    if parts.scheme != "https" or parts.hostname not in ALLOWED_HOSTS:
+        raise PermissionError(f"livecheck refused: {url} is not on the allow-list")
+    req = urllib.request.Request(url, headers={"User-Agent": UA}, method="GET")
+    try:
+        with urllib.request.build_opener(_NoRedirect).open(req, timeout=timeout) as r:
+            return r.status, r.read()
+    except urllib.error.HTTPError as e:
+        return e.code, b""
+
+
+def own_hash(ats: str, obj: dict) -> str:
+    if ats == "greenhouse":
+        f = {"title": obj.get("title") or "", "location": (obj.get("location") or {}).get("name") or "",
+             "content": obj.get("content") or ""}
+    else:
+        c = obj.get("categories") or {}
+        f = {"title": obj.get("text") or "", "location": c.get("location") or "",
+             "content": json.dumps([obj.get("descriptionPlain") or "", obj.get("additionalPlain") or "",
+                                    [[x.get("text", ""), x.get("content", "")] for x in obj.get("lists") or []]],
+                                   ensure_ascii=False)}
+    return hashlib.sha256(json.dumps(f, sort_keys=True, separators=(",", ":"), ensure_ascii=False)
+                          .encode("utf-8")).hexdigest()
+
+
+def check_item(key: str, expected_sha256: str, get=http_get) -> dict:
+    url = posting_url(key)
+    at = dt.datetime.now().astimezone().isoformat(timespec="seconds")
+    try:
+        status, body = get(url)
+    except Exception as e:                                   # timeout, DNS, refused
+        return {"key": key, "url": url, "checked_at": at, "http_status": None, "verdict": "unknown",
+                "why": f"{type(e).__name__}: {e}"[:200]}
+    rec = {"key": key, "url": url, "checked_at": at, "http_status": status}
+    if status == 404:
+        return {**rec, "verdict": "dead", "why": "HTTP 404 from the posting's own endpoint"}
+    if status != 200:
+        return {**rec, "verdict": "unknown", "why": f"HTTP {status}"}
+    try:
+        got = own_hash(key.split(":", 1)[0], json.loads(body))
+    except (json.JSONDecodeError, AttributeError) as e:
+        return {**rec, "verdict": "unknown", "why": f"body not a posting: {e}"[:200]}
+    rec.update(observed_sha256=got, expected_sha256=expected_sha256)
+    if got != expected_sha256:
+        return {**rec, "verdict": "changed", "why": "content hash differs from the approved proposal"}
+    return {**rec, "verdict": "live", "why": "HTTP 200 and the same content hash"}
+
+
+===== FILE: js5/screen.py =====
+"""The JS5 screen (APPROVAL.md section 5). Runs on what the JS3 filter keeps.
+
+screen(posting_text, title, constraints) -> {"outcome": "pass"|"skip"|"escalate", "rule", "detail", "notes"}
+
+Rules, in order:
+  authorization          posting refuses sponsorship and the persona needs it        -> skip
+  authorization_unclear  posting talks about visas/sponsorship but neither way        -> escalate
+  discipline_title       title names another discipline (mechanical, software, ...)   -> skip
+  degree_field           degree lines name only engineering/science fields            -> skip
+"""
+from __future__ import annotations
+
+import html
+import re
+
+VERSION = "1.0.1"  # 1.0.1 (2026-12-11): degree window stops at a sentence end (eval R-KW-3)
+
+
+def plain(s: str) -> str:
+    t = html.unescape(html.unescape(s or ""))
+    t = re.sub(r"<[^>]+>", " ", t)
+    return re.sub(r"\s+", " ", t).strip()
+
+
+# ---------- work authorization (stricter than JS4: "sponsored professional development" is not about visas) ----------
+
+_AUTH_TERM = re.compile(
+    r"\b(visas?|h-?1b|immigration|work authori[sz]ation|authori[sz]ed to work|right to work|"
+    r"(?:visa |employment |immigration )?sponsorship|sponsor(?:s|ing)?\s+(?:a\s+|any\s+|your\s+|new\s+)?"
+    r"(?:visas?|employment|immigration|candidates|applicants|work))\b", re.I)
+_NEG = re.compile(
+    r"\b(unable to|not able to|will not|won't|cannot|can't|does not|do not|don't|not)\b[^.\n]{0,60}\bsponsor"
+    r"|\bwithout (the need for )?(visa |employer )?sponsorship|\bno (visa )?sponsorship"
+    r"|\bsponsorship (is )?not (available|provided|offered)", re.I)
+_POS = re.compile(
+    r"\b(will|can|able to|happy to)\s+(provide\s+|offer\s+)?sponsor"
+    r"|\bsponsorship (is )?(available|provided|offered)", re.I)
+
+
+def work_authorization(text: str) -> tuple[str, list[str]]:
+    """Returns (reading, sentences): reading in not_stated | no_sponsorship | sponsors | unclear."""
+    sents = [s.strip() for s in re.split(r"(?<=[.!?])\s+|\n", text) if _AUTH_TERM.search(s)]
+    if not sents:
+        return "not_stated", []
+    if any(_NEG.search(s) for s in sents):
+        return "no_sponsorship", sents
+    if any(_POS.search(s) for s in sents):
+        return "sponsors", sents
+    return "unclear", sents
+
+
+# ---------- what job it really is ----------
+
+DISCIPLINE_TITLE = ["mechanical", "electrical", "software", "hardware", "firmware", "chemical", "mechatronics"]
+SCI_ENG_FIELDS = ["engineering", "chemistry", "physics", "computer science", "materials science", "science"]
+_DEGREE_WINDOW = re.compile(r"(?:\bdegree\b|\bbachelor\S*|\bb\.\s?s\b\.?|\bm\.\s?s\b\.?)[^;\n]{0,170}", re.I)
+
+
+_SENTENCE_END = re.compile(r"(?<![A-Z])\.\s+(?=[A-Z])")   # "field. NetSuite" ends; "B.S. degree" does not
+
+
+def degree_windows(text: str) -> list[str]:
+    return [_SENTENCE_END.split(m.group(0), 1)[0] for m in _DEGREE_WINDOW.finditer(text)]
+
+
+def degree_reading(text: str, accepted: list[str]) -> tuple[str, list[str]]:
+    """'mismatch' if some degree line names engineering/science fields and no degree line names an accepted field."""
+    wins = [w for w in degree_windows(text)
+            if any(re.search(r"\b" + re.escape(f) + r"\b", w, re.I) for f in SCI_ENG_FIELDS + accepted)]
+    if not wins:
+        return "not_stated", []
+    acc = [w for w in wins if any(re.search(r"\b" + re.escape(f) + r"\b", w, re.I) for f in accepted)]
+    if acc:
+        return "accepted", acc
+    return "mismatch", wins
+
+
+def screen(title: str, text: str, constraints: dict) -> dict:
+    notes = []
+    auth, sents = work_authorization(text)
+    if auth == "no_sponsorship" and constraints.get("needs_visa_sponsorship"):
+        return {"outcome": "skip", "rule": "authorization", "detail": sents[:2], "notes": notes}
+    if auth == "unclear":
+        return {"outcome": "escalate", "rule": "authorization_unclear", "detail": sents[:2], "notes": notes}
+    if auth == "not_stated" and constraints.get("needs_visa_sponsorship"):
+        notes.append("sponsorship not stated: ask before applying")
+    t = title.lower()
+    hit = [w for w in DISCIPLINE_TITLE if re.search(r"\b" + w + r"\b", t)]
+    if hit:
+        return {"outcome": "skip", "rule": "discipline_title", "detail": hit, "notes": notes}
+    deg, wins = degree_reading(text, constraints.get("accepted_degree_fields", []))
+    if deg == "mismatch":
+        return {"outcome": "skip", "rule": "degree_field", "detail": [w.strip()[:170] for w in wins[:2]],
+                "notes": notes}
+    if deg == "not_stated":
+        notes.append("no degree field stated")
+    return {"outcome": "pass", "rule": None, "detail": {"authorization": auth, "degree": deg}, "notes": notes}
+
+
+===== FILE: agent.py =====
+"""JS5 agent CLI: propose -> review (human gate) -> act (gate + independent live check).
+
+  python agent.py run --label live                      # live fetch of both boards, then propose
+  python agent.py propose --from-raw DIR --label L      # propose from saved responses (SEEDED unless DIR is a live run's raw/)
+  python agent.py review PROPOSAL                       # interactive: shows the items, asks the decision (real approval)
+  python agent.py review PROPOSAL --simulated --decision approve --approver NAME   # non-interactive: always SIMULATED
+  python agent.py act PROPOSAL APPROVAL [--allow-simulated]
+  python agent.py eval [--no-screen]                    # the evaluation set
+  python agent.py pause --by NAME   /   python agent.py resume --by NAME
+
+The agent never applies, emails, messages or logs in. The only thing a yes lets it do is write
+approved/SHORTLIST-<fp12>.md.
+"""
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import hashlib
+import json
+import pathlib
+import shutil
+import sys
+
+from js5 import gate, livecheck, providers, proposal as prop
+from js5.policy import Policy
+
+ROOT = pathlib.Path(__file__).resolve().parent
+CFG = json.loads((ROOT / "config" / "gate.json").read_text(encoding="utf-8"))
+WATCHERS = json.loads((ROOT / "config" / "watchers.json").read_text(encoding="utf-8"))["watchers"]
+CONSTRAINTS = ROOT / "persona" / "jordan_rivera.constraints.json"
+
+
+def now() -> dt.datetime:
+    return dt.datetime.now().astimezone()
+
+
+def stamp() -> str:
+    return now().strftime("%Y-%m-%dT%H%M%S")
+
+
+def dump(path: pathlib.Path, obj) -> pathlib.Path:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(obj, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    return path
+
+
+def refuse_if_paused():
+    p = gate.paused(ROOT)
+    if p:
+        sys.exit(f"PAUSED by owner: {p}. Nothing run. (python agent.py resume --by NAME)")
+
+
+# ---------------------------------------------------------------- run / propose
+def cmd_run(a):
+    refuse_if_paused()
+    run_dir = ROOT / "runs" / f"{stamp()}-{a.label}"
+    raw_dir = run_dir / "raw"
+    policy = Policy.from_file(ROOT / "config" / "policy.json", ROOT)
+    timeout = json.loads((ROOT / "config" / "budgets.json").read_text())["per_watcher"]["request_timeout_seconds"]
+    log = []
+    for w in WATCHERS:
+        url_fn, _ = providers.PROVIDERS[w["ats"]]
+        url = url_fn(w["board"])
+        d = policy.check_request(url, "GET")
+        if not d.allowed:
+            log.append(f"REFUSED {url}: {d.reason}")
+            continue
+        try:
+            body = providers.http_get(url, timeout)
+        except (providers.Transient, providers.Permanent) as e:
+            log.append(f"STOPPED {url}: {e}")
+            continue
+        src = f"{w['ats']}-{w['board']}"
+        raw_dir.mkdir(parents=True, exist_ok=True)
+        (raw_dir / f"{src}.json").write_bytes(body)
+        dump(raw_dir / f"{src}.meta.json", {"url": url, "http_status": 200, "fetched_at": now().isoformat(timespec="seconds"),
+                                             "seeded": False, "sha256": hashlib.sha256(body).hexdigest(), "bytes": len(body)})
+        log.append(f"GET {url} -> 200, {len(body)} bytes")
+    (run_dir / "fetch-log.txt").write_text("\n".join(log) + "\n", encoding="utf-8")
+    print("\n".join(log))
+    write_proposal(raw_dir, run_dir, a.label, use_screen=True)
+
+
+def cmd_propose(a):
+    refuse_if_paused()
+    raw = (ROOT / a.from_raw).resolve()
+    metas = [json.loads(p.read_text(encoding="utf-8")) for p in raw.glob("*.meta.json")]
+    if any(m.get("seeded") or m.get("planted") for m in metas) and "SEEDED" not in a.label:
+        sys.exit("raw data is SEEDED/planted: the label must contain SEEDED")
+    run_dir = ROOT / "runs" / f"{stamp()}-{a.label}"
+    shutil.copytree(raw, run_dir / "raw")
+    (run_dir / "raw" / "COPIED-FROM.txt").write_text(f"{a.from_raw}\n", encoding="utf-8")
+    write_proposal(run_dir / "raw", run_dir, a.label, use_screen=not a.no_screen)
+
+
+def write_proposal(raw_dir, run_dir, label, use_screen):
+    p, evals = prop.build(raw_dir, WATCHERS, label, CFG, CONSTRAINTS, use_screen=use_screen)
+    dump(run_dir / "evaluations.json", evals)
+    path = dump(run_dir / "proposal.json", p)
+    print(render_proposal(p, path))
+    (run_dir / "PROPOSAL.md").write_text(render_proposal(p, path), encoding="utf-8")
+    if p["escalated"]:
+        esc = ROOT / "escalations" / f"{p['fingerprint'][:12]}.md"
+        esc.parent.mkdir(exist_ok=True)
+        esc.write_text(render_escalations(p), encoding="utf-8")
+        print(f"escalations written: {esc.relative_to(ROOT)}")
+
+
+def render_proposal(p, path) -> str:
+    c = p["counts"]
+    L = [f"# Proposal {p['fingerprint'][:12]} ({p['label']})", "",
+         f"- file: `{pathlib.Path(path).relative_to(ROOT).as_posix()}`",
+         f"- fingerprint: `{p['fingerprint']}`",
+         f"- created {p['created_at']}; **expires {p['expires_at']}**",
+         "- scope: " + "; ".join(f"{b['ats']}/{b['board']} fetched {b['fetched_at']}"
+                                 + (" **SEEDED**" if b['seeded'] else "") + (" **PLANTED**" if b.get('planted') else "")
+                                 for b in p["scope"]["boards"]),
+         *[f"- **WARNING** {b['ats']}/{b['board']}: {b['warning']}" for b in p["scope"]["boards"] if b.get("warning")],
+         f"- filter {p['scope']['filter_version']}, screen {p['scope']['screen_version']}",
+         f"- counts: evaluated {c['evaluated']}, skipped {c['skipped']} (filter {c['skipped_by_filter']}, screen "
+         f"{c['skipped_by_screen']}), escalated {c['escalated']}, candidates {c['candidates']}, "
+         f"in this review {c['in_this_review']}, deferred {c['deferred_attention_budget']}",
+         f"- skip rate: {c['skip_rate_all']} of all evaluated; screen skipped {c['screen_skip_rate_of_filter_kept']} "
+         f"of what the filter kept", "", "## Items in this review (a yes covers only these)", ""]
+    for i, it in enumerate(p["items"], 1):
+        L += [f"{i}. **{it['title']}** ({it['location']}), score {it['score']}, `{it['key']}`",
+              f"   {it['url']}", f"   notes: {', '.join(it['notes']) or '-'}; content sha256 {it['content_sha256'][:12]}"]
+    if not p["items"]:
+        L.append("_none_")
+    L += ["", "## Deferred (not covered by a yes)", ""]
+    L += [f"- {d['title']} ({d['location']}) `{d['key']}`: {d['reason']}" for d in p["deferred"]] or ["_none_"]
+    L += ["", "## Escalated (needs someone else; never approvable here)", ""]
+    L += [f"- {d['title']} ({d['location']}) `{d['key']}`: {d['reason']}" for d in p["escalated"]] or ["_none_"]
+    return "\n".join(L) + "\n"
+
+
+def render_escalations(p) -> str:
+    L = [f"# Escalations from proposal {p['fingerprint'][:12]}", "",
+         f"To: {CFG['escalate_to']['work_authorization_unclear']}. The agent cannot send this; a person must.", ""]
+    for d in p["escalated"]:
+        L += [f"## {d['title']} ({d['location']})", f"- `{d['key']}` {d['url']}", f"- question: {d['question']}", ""]
+    return "\n".join(L)
+
+
+# ---------------------------------------------------------------- review (the human gate)
+def cmd_review(a):
+    refuse_if_paused()
+    ppath = pathlib.Path(a.proposal)
+    p = json.loads(ppath.read_text(encoding="utf-8"))
+    n = CFG["fingerprint_prefix_to_type"]
+    interactive = sys.stdin.isatty() and not a.simulated
+    print(render_proposal(p, ppath.resolve()))
+    if interactive:
+        decision = input("Decision [approve/refuse/defer/escalate]: ").strip().lower()
+        approver = input("Your full name: ").strip()
+        typed = input(f"Type the first {n} characters of the fingerprint: ").strip()
+        approved = []
+        if decision == "approve":
+            for it in p["items"]:
+                if input(f"  approve '{it['title']}' ({it['location']})? [y/n]: ").strip().lower() == "y":
+                    approved.append(it["key"])
+        note = input("Note (why): ").strip()
+        simulated = False
+    else:
+        if not a.simulated:
+            sys.exit("no terminal: a non-interactive review must be marked --simulated")
+        decision, approver, note = a.decision, a.approver, a.note or "SIMULATED approval for a test or demo"
+        typed = a.typed if a.typed is not None else p["fingerprint"][:n]
+        approved = a.items.split(",") if a.items else [i["key"] for i in p["items"]]
+        simulated = True
+    rec = gate.make_approval(p, approver, decision, typed, approved, note, simulated)
+    out = dump(ROOT / "approvals" / f"{rec['fingerprint'][:12]}-{stamp()}{'-SIMULATED' if simulated else ''}.json", rec)
+    print(f"approval record: {out.relative_to(ROOT).as_posix()} (decision={decision}, simulated={simulated})")
+
+
+# ---------------------------------------------------------------- act
+def cmd_act(a):
+    ppath, apath = pathlib.Path(a.proposal).resolve(), pathlib.Path(a.approval).resolve()
+    p = json.loads(ppath.read_text(encoding="utf-8"))
+    ap = json.loads(apath.read_text(encoding="utf-8"))
+    g = gate.evaluate(p, ap, CFG, ROOT, allow_simulated=a.allow_simulated)
+    record = {"act_at": now().isoformat(timespec="seconds"), "proposal": ppath.relative_to(ROOT).as_posix(),
+              "approval": apath.relative_to(ROOT).as_posix(), "proposal_fingerprint_now": prop.fingerprint(p),
+              "approval_fingerprint": ap["fingerprint"], "simulated_approval": ap.get("simulated"),
+              "gate": g, "livecheck": [], "verdict": None, "published": None}
+    if g["verdict"] == "PREDICATE_HOLDS":
+        items = {i["key"]: i for i in p["items"]}
+        todo = ap["approved_items"][: CFG["max_act_live_checks"]]
+        record["livecheck"] = [livecheck.check_item(k, items[k]["content_sha256"]) for k in todo]
+        bad = [c for c in record["livecheck"] if c["verdict"] != "live"]
+        if any(c["verdict"] in ("dead", "changed") for c in bad):
+            record["verdict"] = "REFUSED"
+            record["reasons"] = [f"{c['verdict']}: {c['key']} ({c['why']})" for c in bad] + [
+                "an approval is a yes to postings that were open as approved; nothing published. "
+                "Recovery: build a new proposal (new fingerprint) and review it again."]
+        elif bad:
+            record["verdict"] = "DEFERRED"
+            record["reasons"] = [f"unknown: {c['key']} ({c['why']})" for c in bad]
+        else:
+            record["verdict"] = "APPROVED"
+            record["published"] = publish(p, ap, record).relative_to(ROOT).as_posix()
+    else:
+        record["verdict"], record["reasons"] = g["verdict"], g["reasons"]
+    out = dump(ppath.parent / f"act-{stamp()}.json", record)
+    print(json.dumps({k: record[k] for k in ("verdict", "reasons", "published") if k in record}, indent=1))
+    for c in record["livecheck"]:
+        print(f"  livecheck {c['verdict']:8} HTTP {c['http_status']} {c['key']}")
+    print(f"act record: {out.relative_to(ROOT).as_posix()}")
+
+
+def publish(p, ap, record) -> pathlib.Path:
+    fp12 = p["fingerprint"][:12]
+    sim = ap.get("simulated")
+    lc = {c["key"]: c for c in record["livecheck"]}
+    L = [f"# Shortlist for Jordan Rivera (fictional), proposal {fp12}" + (" (SIMULATED APPROVAL)" if sim else ""), "",
+         f"- approved by {ap['approver']} at {ap['decided_at']}" + (" (SIMULATED)" if sim else ""),
+         f"- valid until {p['expires_at']}; live-checked at {record['act_at']}",
+         "- this list is for a person to read. The agent applies to nothing and contacts no one.", ""]
+    for k in ap["approved_items"]:
+        it = next(i for i in p["items"] if i["key"] == k)
+        L += [f"## {it['title']} ({it['location']})", f"- {it['url']}",
+              f"- live check: HTTP {lc[k]['http_status']} at {lc[k]['checked_at']}, content unchanged since proposal",
+              f"- notes: {', '.join(it['notes']) or '-'}", ""]
+    out = ROOT / "approved" / f"SHORTLIST-{fp12}{'-SIMULATED' if sim else ''}.md"
+    out.parent.mkdir(exist_ok=True)
+    out.write_text("\n".join(L), encoding="utf-8")
+    return out
+
+
+# ---------------------------------------------------------------- pause
+def cmd_pause(a):
+    if a.by not in CFG["pausers"]:
+        sys.exit(f"{a.by!r} is not in config/gate.json pausers")
+    (ROOT / "PAUSE").write_text(f"paused by {a.by} at {now().isoformat(timespec='seconds')}\n", encoding="utf-8")
+    print("paused")
+
+
+def cmd_resume(a):
+    if a.by not in CFG["pausers"]:
+        sys.exit(f"{a.by!r} is not in config/gate.json pausers")
+    (ROOT / "PAUSE").unlink(missing_ok=True)
+    print("resumed")
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    sp = ap.add_subparsers(dest="cmd", required=True)
+    r = sp.add_parser("run"); r.add_argument("--label", required=True); r.set_defaults(f=cmd_run)
+    r = sp.add_parser("propose"); r.add_argument("--from-raw", required=True); r.add_argument("--label", required=True)
+    r.add_argument("--no-screen", action="store_true"); r.set_defaults(f=cmd_propose)
+    r = sp.add_parser("review"); r.add_argument("proposal"); r.add_argument("--simulated", action="store_true")
+    r.add_argument("--decision", default="approve", choices=gate.DECISIONS); r.add_argument("--approver", default="SIMULATED")
+    r.add_argument("--typed"); r.add_argument("--items"); r.add_argument("--note"); r.set_defaults(f=cmd_review)
+    r = sp.add_parser("act"); r.add_argument("proposal"); r.add_argument("approval")
+    r.add_argument("--allow-simulated", action="store_true"); r.set_defaults(f=cmd_act)
+    r = sp.add_parser("eval"); r.add_argument("--no-screen", action="store_true"); r.add_argument("--label", default="eval")
+    r.set_defaults(f=lambda a: __import__("evalset.run_eval", fromlist=["main"]).main(a))
+    r = sp.add_parser("pause"); r.add_argument("--by", required=True); r.set_defaults(f=cmd_pause)
+    r = sp.add_parser("resume"); r.add_argument("--by", required=True); r.set_defaults(f=cmd_resume)
+    a = ap.parse_args()
+    a.f(a)
+
+
+if __name__ == "__main__":
+    main()

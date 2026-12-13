@@ -1,0 +1,9 @@
+# 2026-12-13T15:13:14-05:00 owner's FIRST real approval (typed by the owner in the terminal; act run by Claude)
+{
+ "verdict": "REFUSED",
+ "reasons": [
+  "typed fingerprint prefix does not match the first 12 characters"
+ ],
+ "published": null
+}
+act record: runs/2026-12-13T131400-live-recovery-v1.0.2/act-2026-12-13T151314.json

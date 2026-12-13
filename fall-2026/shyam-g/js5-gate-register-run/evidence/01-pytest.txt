@@ -1,0 +1,30 @@
+# 2026-12-11T12:43:03-05:00 pytest, run by Claude
+============================= test session starts =============================
+platform win32 -- Python 3.12.5, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\Shyam\JOB_Agent\js5-gate-register-run\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\Shyam\JOB_Agent\js5-gate-register-run
+collecting ... collected 21 items
+
+tests/test_gate.py::test_valid_approval_holds PASSED                     [  4%]
+tests/test_gate.py::test_one_posting_changes_changes_fingerprint_and_old_yes_is_refused PASSED [  9%]
+tests/test_gate.py::test_editing_the_proposal_file_is_detected PASSED    [ 14%]
+tests/test_gate.py::test_expiry PASSED                                   [ 19%]
+tests/test_gate.py::test_approval_older_than_proposal PASSED             [ 23%]
+tests/test_gate.py::test_only_listed_approvers_and_typed_prefix PASSED   [ 28%]
+tests/test_gate.py::test_refuse_defer_escalate_never_count PASSED        [ 33%]
+tests/test_gate.py::test_attention_budget_defers_extra_and_they_cannot_be_approved PASSED [ 38%]
+tests/test_gate.py::test_over_budget_proposal_refused PASSED             [ 42%]
+tests/test_gate.py::test_escalated_item_is_never_approvable PASSED       [ 47%]
+tests/test_gate.py::test_revoked_and_pause_and_simulated PASSED          [ 52%]
+tests/test_gate.py::test_fingerprint_is_order_and_whitespace_stable PASSED [ 57%]
+tests/test_livecheck.py::test_two_hash_copies_agree_greenhouse_and_lever PASSED [ 61%]
+tests/test_livecheck.py::test_verdicts PASSED                            [ 66%]
+tests/test_livecheck.py::test_urls_and_allow_list PASSED                 [ 71%]
+tests/test_livecheck.py::test_livecheck_imports_nothing_from_js5 PASSED  [ 76%]
+tests/test_screen_proposal.py::test_js4_false_friend_is_not_about_visas PASSED [ 80%]
+tests/test_screen_proposal.py::test_authorization_readings PASSED        [ 85%]
+tests/test_screen_proposal.py::test_screen_rules PASSED                  [ 90%]
+tests/test_screen_proposal.py::test_counts_add_up_and_empty_board_is_flagged PASSED [ 95%]
+tests/test_screen_proposal.py::test_raw_file_must_match_its_meta PASSED  [100%]
+
+============================= 21 passed in 0.24s ==============================

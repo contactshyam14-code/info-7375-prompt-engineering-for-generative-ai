@@ -1,0 +1,14 @@
+{
+  "_note": "APPROVAL.md sections 2 and 6. Values chosen by the owner on 2026-12-11 from options Claude listed (each was Claude's recommended option). Change only with a dated entry in APPROVAL.md section 9.",
+  "decided_by": "Shyam Sundar Jayaraman Gopalakrishnan",
+  "decided_on": "2026-12-11",
+  "approvers": ["Shyam Sundar Jayaraman Gopalakrishnan"],
+  "pausers": ["Shyam Sundar Jayaraman Gopalakrishnan"],
+  "escalate_to": {
+    "work_authorization_unclear": "an international-student / immigration advisor (a person; the agent cannot contact them)"
+  },
+  "expiry_hours_after_fetch": 48,
+  "attention_budget_items": 5,
+  "fingerprint_prefix_to_type": 12,
+  "max_act_live_checks": 10
+}

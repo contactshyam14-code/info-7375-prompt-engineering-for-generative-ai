@@ -1,0 +1,16 @@
+{
+ "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+ "http_status": 200,
+ "fetched_at": "2026-12-11T12:43:37-05:00",
+ "seeded": true,
+ "sha256": "d678b64bf58356c28e7b10aeded38f0763a7011bfc8d1a7abc3d846ed763275a",
+ "bytes": 2445590,
+ "planted": {
+  "swapped_id": "8382902",
+  "fields_that_differ": [
+   "content"
+  ],
+  "older_version_from": "../js4-plan-evidence-memory/runs/2026-12-06T184536-live-day2/W-A/raw/greenhouse-formlabs.json",
+  "why": "demo: one posting changes, everything else identical"
+ }
+}

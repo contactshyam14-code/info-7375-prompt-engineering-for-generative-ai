@@ -1,0 +1,14 @@
+{
+  "_note": "FICTIONAL PERSONA (Jordan Rivera, from JS1). These constraints are JS5 additions, written by Claude on 2026-12-11 so the screen has something to check. They are assumptions about a fictional person, not facts about anyone. Owner may change them (APPROVAL.md section 9).",
+  "needs_visa_sponsorship": true,
+  "background": "business / supply chain management degree, operations analyst experience; not an engineering or science degree",
+  "accepted_degree_fields": [
+    "business",
+    "supply chain",
+    "operations management",
+    "management",
+    "economics",
+    "finance",
+    "logistics"
+  ]
+}

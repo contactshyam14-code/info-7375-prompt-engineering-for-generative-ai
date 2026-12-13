@@ -1,0 +1,20 @@
+{
+ "act_at": "2026-12-11T12:44:57-05:00",
+ "proposal": "runs/2026-12-11T124422-recovery/proposal.json",
+ "approval": "approvals/3096963d6612-2026-12-11T124457-SIMULATED.json",
+ "proposal_fingerprint_now": "a7eb82b7446abb456e766b6c8ff2aef215d5c71ee42254d2803b3f27b7d0ed49",
+ "approval_fingerprint": "3096963d6612277ef1554883db96b0d9d2272576142464d6437f9ad0995ae88b",
+ "simulated_approval": true,
+ "gate": {
+  "verdict": "REFUSED",
+  "reasons": [
+   "fingerprint mismatch: approval is for 3096963d6612, proposal is now a7eb82b7446a (the proposal changed after the yes)"
+  ]
+ },
+ "livecheck": [],
+ "verdict": "REFUSED",
+ "published": null,
+ "reasons": [
+  "fingerprint mismatch: approval is for 3096963d6612, proposal is now a7eb82b7446a (the proposal changed after the yes)"
+ ]
+}

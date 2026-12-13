@@ -1,0 +1,7 @@
+{
+  "_note": "Same two watchers as JS4 (owner confirmed formlabs + spotify on 2026-12-06). Hosts are on config/policy.json's allow-list.",
+  "watchers": [
+    {"name": "W-A", "ats": "greenhouse", "board": "formlabs"},
+    {"name": "W-B", "ats": "lever", "board": "spotify"}
+  ]
+}

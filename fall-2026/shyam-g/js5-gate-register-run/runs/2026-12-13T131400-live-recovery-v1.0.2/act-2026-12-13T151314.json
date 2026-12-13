@@ -1,0 +1,20 @@
+{
+ "act_at": "2026-12-13T15:13:14-05:00",
+ "proposal": "runs/2026-12-13T131400-live-recovery-v1.0.2/proposal.json",
+ "approval": "approvals/52006546d05f-2026-12-13T151228.json",
+ "proposal_fingerprint_now": "52006546d05f3a1abd7e65d6510c2c01a9d82515254a79eefb849c28ab8ed0dc",
+ "approval_fingerprint": "52006546d05f3a1abd7e65d6510c2c01a9d82515254a79eefb849c28ab8ed0dc",
+ "simulated_approval": false,
+ "gate": {
+  "verdict": "REFUSED",
+  "reasons": [
+   "typed fingerprint prefix does not match the first 12 characters"
+  ]
+ },
+ "livecheck": [],
+ "verdict": "REFUSED",
+ "published": null,
+ "reasons": [
+  "typed fingerprint prefix does not match the first 12 characters"
+ ]
+}

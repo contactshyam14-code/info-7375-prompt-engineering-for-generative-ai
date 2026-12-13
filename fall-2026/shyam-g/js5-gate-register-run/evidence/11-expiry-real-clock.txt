@@ -1,0 +1,16 @@
+# 2026-12-13T13:10:00-05:00 EXPIRY, real clock (not simulated time): the recovery proposal expired at 2026-12-13T12:43:37-05:00; run by Claude
+## act on the recovery proposal with the SIMULATED approval from evidence/07 (wrong fingerprint too); the point is the expiry reason
+{
+ "verdict": "REFUSED",
+ "reasons": [
+  "fingerprint mismatch: approval is for 689392e0cd0f, proposal is now a7eb82b7446a (the proposal changed after the yes)",
+  "approval is older than the proposal",
+  "proposal expired at 2026-12-13T12:43:37-05:00",
+  "approved items not in this review's items (deferred/escalated/unknown): ['greenhouse:formlabs:8311099']"
+ ],
+ "published": null
+}
+act record: runs/2026-12-11T124422-recovery/act-2026-12-13T131001.json
+
+## gate verdict for the recovery proposal with NO approval yet, now
+{'verdict': 'REFUSED', 'reasons': ['approval given after expiry (2026-12-13T12:43:37-05:00)', 'proposal expired at 2026-12-13T12:43:37-05:00']}

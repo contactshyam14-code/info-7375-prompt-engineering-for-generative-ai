@@ -1,0 +1,34 @@
+# 2026-12-13T13:13:57-05:00 pytest after review fixes (screen 1.0.2, CLI boundaries), run by Claude
+============================= test session starts =============================
+platform win32 -- Python 3.12.5, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\Shyam\JOB_Agent\js5-gate-register-run\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\Shyam\JOB_Agent\js5-gate-register-run
+collecting ... collected 25 items
+
+tests/test_cli.py::test_propose_refuses_paths_outside_or_private PASSED  [  4%]
+tests/test_cli.py::test_publish_never_overwrites PASSED                  [  8%]
+tests/test_gate.py::test_valid_approval_holds PASSED                     [ 12%]
+tests/test_gate.py::test_one_posting_changes_changes_fingerprint_and_old_yes_is_refused PASSED [ 16%]
+tests/test_gate.py::test_editing_the_proposal_file_is_detected PASSED    [ 20%]
+tests/test_gate.py::test_expiry PASSED                                   [ 24%]
+tests/test_gate.py::test_approval_older_than_proposal PASSED             [ 28%]
+tests/test_gate.py::test_only_listed_approvers_and_typed_prefix PASSED   [ 32%]
+tests/test_gate.py::test_refuse_defer_escalate_never_count PASSED        [ 36%]
+tests/test_gate.py::test_attention_budget_defers_extra_and_they_cannot_be_approved PASSED [ 40%]
+tests/test_gate.py::test_over_budget_proposal_refused PASSED             [ 44%]
+tests/test_gate.py::test_escalated_item_is_never_approvable PASSED       [ 48%]
+tests/test_gate.py::test_revoked_and_pause_and_simulated PASSED          [ 52%]
+tests/test_gate.py::test_fingerprint_is_order_and_whitespace_stable PASSED [ 56%]
+tests/test_livecheck.py::test_two_hash_copies_agree_greenhouse_and_lever PASSED [ 60%]
+tests/test_livecheck.py::test_verdicts PASSED                            [ 64%]
+tests/test_livecheck.py::test_urls_and_allow_list PASSED                 [ 68%]
+tests/test_livecheck.py::test_livecheck_imports_nothing_from_js5 PASSED  [ 72%]
+tests/test_screen_proposal.py::test_js4_false_friend_is_not_about_visas PASSED [ 76%]
+tests/test_screen_proposal.py::test_authorization_readings PASSED        [ 80%]
+tests/test_screen_proposal.py::test_screen_rules PASSED                  [ 84%]
+tests/test_screen_proposal.py::test_counts_add_up_and_empty_board_is_flagged PASSED [ 88%]
+tests/test_screen_proposal.py::test_raw_file_must_match_its_meta PASSED  [ 92%]
+tests/test_screen_proposal.py::test_degree_window_stops_at_sentence_end PASSED [ 96%]
+tests/test_screen_proposal.py::test_favorable_sentence_with_distant_not_is_not_a_refusal PASSED [100%]
+
+============================= 25 passed in 1.15s ==============================

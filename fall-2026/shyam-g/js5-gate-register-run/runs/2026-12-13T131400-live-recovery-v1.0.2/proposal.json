@@ -1,0 +1,102 @@
+{
+ "proposal_format": "js5-proposal/1",
+ "label": "live-recovery-v1.0.2",
+ "created_at": "2026-12-13T13:14:00-05:00",
+ "expires_at": "2026-12-15T13:10:09-05:00",
+ "scope": {
+  "boards": [
+   {
+    "watcher": "W-A",
+    "ats": "greenhouse",
+    "board": "formlabs",
+    "list_url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+    "fetched_at": "2026-12-13T13:10:09-05:00",
+    "seeded": false,
+    "planted": null,
+    "raw_sha256": "f82bc4a5979efbe2d4067d730387da9f05e85db1555281c75c9808de14ec4fe3",
+    "postings": 282,
+    "warning": null
+   },
+   {
+    "watcher": "W-B",
+    "ats": "lever",
+    "board": "spotify",
+    "list_url": "https://api.lever.co/v0/postings/spotify?mode=json",
+    "fetched_at": "2026-12-13T13:10:10-05:00",
+    "seeded": false,
+    "planted": null,
+    "raw_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "postings": 0,
+    "warning": "board returned an empty list: cannot tell 'no jobs' from 'board moved'; nothing from it is proposed or marked gone"
+   }
+  ],
+  "filter_version": "1.2.0",
+  "screen_version": "1.0.2",
+  "persona": "Jordan Rivera (fictional)",
+  "constraints_sha256": "1a07568f41fb62db87e24612b40bce29b72583bcfba4b0f8d75fc736d1279817",
+  "action_if_approved": "write approved/SHORTLIST-<fp12>.md; nothing else"
+ },
+ "items": [
+  {
+   "key": "greenhouse:formlabs:8382840",
+   "title": "Materials Sourcing Lead",
+   "location": "Somerville, MA",
+   "url": "https://careers.formlabs.com/job/8382840/apply/?gh_jid=8382840",
+   "score": 7,
+   "filter": "keep:score",
+   "content_sha256": "dd3501f4bf2fe5326be65f9196b373b0f828fc37d00d95f6297e111e4533b943",
+   "notes": [
+    "sponsorship not stated: ask before applying"
+   ]
+  },
+  {
+   "key": "greenhouse:formlabs:8382902",
+   "title": "Materials Sourcing Lead",
+   "location": "Boston, MA",
+   "url": "https://careers.formlabs.com/job/8382902/apply/?gh_jid=8382902",
+   "score": 7,
+   "filter": "keep:score",
+   "content_sha256": "7e1e1503bec5fe3ed56b0a018a23fd79848ff899d83160589b2ddb4d6e8a9dda",
+   "notes": [
+    "sponsorship not stated: ask before applying"
+   ]
+  },
+  {
+   "key": "greenhouse:formlabs:8074475",
+   "title": "FP&A Analyst",
+   "location": "Somerville, MA",
+   "url": "https://careers.formlabs.com/job/8074475/apply/?gh_jid=8074475",
+   "score": 5,
+   "filter": "keep:score",
+   "content_sha256": "339f0cbce1ef52e4c25cbe226164ae00183ce97e76aa584d76e71048a7fadec1",
+   "notes": [
+    "sponsorship not stated: ask before applying",
+    "no degree field stated"
+   ]
+  }
+ ],
+ "deferred": [],
+ "escalated": [],
+ "counts": {
+  "evaluated": 282,
+  "skipped_by_filter": 269,
+  "kept_by_filter": 13,
+  "skipped_by_screen": 10,
+  "escalated": 0,
+  "candidates": 3,
+  "in_this_review": 3,
+  "deferred_attention_budget": 0,
+  "skipped": 279,
+  "skip_rate_all": 0.9894,
+  "screen_skip_rate_of_filter_kept": 0.7692,
+  "by_rule": {
+   "degree_field": 9,
+   "discipline_title": 1,
+   "reject:location": 102,
+   "reject:no_role_word": 91,
+   "reject:score": 6,
+   "reject:seniority_title": 70
+  }
+ },
+ "fingerprint": "52006546d05f3a1abd7e65d6510c2c01a9d82515254a79eefb849c28ab8ed0dc"
+}

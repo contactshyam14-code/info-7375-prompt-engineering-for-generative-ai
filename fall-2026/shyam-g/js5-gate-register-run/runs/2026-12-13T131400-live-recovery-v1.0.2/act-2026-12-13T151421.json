@@ -1,0 +1,48 @@
+{
+ "act_at": "2026-12-13T15:14:20-05:00",
+ "proposal": "runs/2026-12-13T131400-live-recovery-v1.0.2/proposal.json",
+ "approval": "approvals/52006546d05f-2026-12-13T151408.json",
+ "proposal_fingerprint_now": "52006546d05f3a1abd7e65d6510c2c01a9d82515254a79eefb849c28ab8ed0dc",
+ "approval_fingerprint": "52006546d05f3a1abd7e65d6510c2c01a9d82515254a79eefb849c28ab8ed0dc",
+ "simulated_approval": false,
+ "gate": {
+  "verdict": "PREDICATE_HOLDS",
+  "reasons": [
+   "all predicate conditions hold"
+  ]
+ },
+ "livecheck": [
+  {
+   "key": "greenhouse:formlabs:8074475",
+   "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs/8074475",
+   "checked_at": "2026-12-13T15:14:20-05:00",
+   "http_status": 200,
+   "observed_sha256": "339f0cbce1ef52e4c25cbe226164ae00183ce97e76aa584d76e71048a7fadec1",
+   "expected_sha256": "339f0cbce1ef52e4c25cbe226164ae00183ce97e76aa584d76e71048a7fadec1",
+   "verdict": "live",
+   "why": "HTTP 200 and the same content hash"
+  },
+  {
+   "key": "greenhouse:formlabs:8382840",
+   "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs/8382840",
+   "checked_at": "2026-12-13T15:14:20-05:00",
+   "http_status": 200,
+   "observed_sha256": "dd3501f4bf2fe5326be65f9196b373b0f828fc37d00d95f6297e111e4533b943",
+   "expected_sha256": "dd3501f4bf2fe5326be65f9196b373b0f828fc37d00d95f6297e111e4533b943",
+   "verdict": "live",
+   "why": "HTTP 200 and the same content hash"
+  },
+  {
+   "key": "greenhouse:formlabs:8382902",
+   "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs/8382902",
+   "checked_at": "2026-12-13T15:14:21-05:00",
+   "http_status": 200,
+   "observed_sha256": "7e1e1503bec5fe3ed56b0a018a23fd79848ff899d83160589b2ddb4d6e8a9dda",
+   "expected_sha256": "7e1e1503bec5fe3ed56b0a018a23fd79848ff899d83160589b2ddb4d6e8a9dda",
+   "verdict": "live",
+   "why": "HTTP 200 and the same content hash"
+  }
+ ],
+ "verdict": "APPROVED",
+ "published": "approved/SHORTLIST-52006546d05f-2026-12-13T151408.md"
+}

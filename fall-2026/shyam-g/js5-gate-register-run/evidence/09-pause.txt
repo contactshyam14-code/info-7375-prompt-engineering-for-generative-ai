@@ -1,0 +1,17 @@
+# 2026-12-11T12:45:09-05:00 PAUSE switch (REGISTER.md Owners), run by Claude
+## someone not in pausers tries to pause
+'Someone Else' is not in config/gate.json pausers
+## owner pauses
+paused
+## a run while paused (no network call is made)
+PAUSED by owner: paused by Shyam Sundar Jayaraman Gopalakrishnan at 2026-12-11T12:45:09-05:00. Nothing run. (python agent.py resume --by NAME)
+exit=1
+## acting on the recovery proposal while paused (with the SIMULATED approval from evidence/07): refused
+{
+ "verdict": "REFUSED",
+ "reasons": [
+  "paused by owner: paused by Shyam Sundar Jayaraman Gopalakrishnan at 2026-12-11T12:45:09-05:00"
+ ],
+ "published": null
+## owner resumes
+resumed

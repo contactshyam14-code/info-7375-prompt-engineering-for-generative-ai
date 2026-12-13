@@ -1,0 +1,52 @@
+{
+ "act_at": "2026-12-11T12:44:57-05:00",
+ "proposal": "runs/2026-12-11T124456-SEEDED-one-posting-changed/proposal.json",
+ "approval": "approvals/3096963d6612-2026-12-11T124457-SIMULATED.json",
+ "proposal_fingerprint_now": "3096963d6612277ef1554883db96b0d9d2272576142464d6437f9ad0995ae88b",
+ "approval_fingerprint": "3096963d6612277ef1554883db96b0d9d2272576142464d6437f9ad0995ae88b",
+ "simulated_approval": true,
+ "gate": {
+  "verdict": "PREDICATE_HOLDS",
+  "reasons": [
+   "all predicate conditions hold (SIMULATED APPROVAL)"
+  ]
+ },
+ "livecheck": [
+  {
+   "key": "greenhouse:formlabs:8074475",
+   "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs/8074475",
+   "checked_at": "2026-12-11T12:44:57-05:00",
+   "http_status": 200,
+   "observed_sha256": "339f0cbce1ef52e4c25cbe226164ae00183ce97e76aa584d76e71048a7fadec1",
+   "expected_sha256": "339f0cbce1ef52e4c25cbe226164ae00183ce97e76aa584d76e71048a7fadec1",
+   "verdict": "live",
+   "why": "HTTP 200 and the same content hash"
+  },
+  {
+   "key": "greenhouse:formlabs:8382840",
+   "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs/8382840",
+   "checked_at": "2026-12-11T12:44:58-05:00",
+   "http_status": 200,
+   "observed_sha256": "dd3501f4bf2fe5326be65f9196b373b0f828fc37d00d95f6297e111e4533b943",
+   "expected_sha256": "dd3501f4bf2fe5326be65f9196b373b0f828fc37d00d95f6297e111e4533b943",
+   "verdict": "live",
+   "why": "HTTP 200 and the same content hash"
+  },
+  {
+   "key": "greenhouse:formlabs:8382902",
+   "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs/8382902",
+   "checked_at": "2026-12-11T12:44:58-05:00",
+   "http_status": 200,
+   "observed_sha256": "7e1e1503bec5fe3ed56b0a018a23fd79848ff899d83160589b2ddb4d6e8a9dda",
+   "expected_sha256": "26970524d85300b155608df57cf82764f4454ac69e914116761ca73721655178",
+   "verdict": "changed",
+   "why": "content hash differs from the approved proposal"
+  }
+ ],
+ "verdict": "REFUSED",
+ "published": null,
+ "reasons": [
+  "changed: greenhouse:formlabs:8382902 (content hash differs from the approved proposal)",
+  "an approval is a yes to postings that were open as approved; nothing published. Recovery: build a new proposal (new fingerprint) and review it again."
+ ]
+}

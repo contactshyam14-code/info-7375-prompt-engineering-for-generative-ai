@@ -1,0 +1,16 @@
+{
+ "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+ "http_status": 200,
+ "fetched_at": "2026-12-11T12:43:37-05:00",
+ "seeded": true,
+ "sha256": "22d805a626ebbd42c95ed2f488245c0ad37650146c3e46449d68d275677171de",
+ "bytes": 2455227,
+ "planted": {
+  "id": "8311099",
+  "title": "Strategy & Operations Analyst ",
+  "from_file": "../js4-plan-evidence-memory/seeded/day1-2026-11-10/greenhouse-formlabs.json",
+  "from_file_sha256": "8b39aa29a63460216320945f278657761488743520d09a9e17cd21ba594b57a4",
+  "live_raw_sha256_before_plant": "57f84fc5e18bcbe69b4bc057bc1a9e85ac2e848c7495461acf56a056043fdea5",
+  "why": "controlled failure: a dead posting on a list the proposal trusted"
+ }
+}

@@ -1,0 +1,409 @@
+{
+ "summary": {
+  "label": "eval-v1.0.1-screen-on",
+  "started": "2026-12-11T12:43:30-05:00",
+  "entries": 21,
+  "real": 12,
+  "seeded": 9,
+  "should_skip_or_escalate": 18,
+  "agent_skipped_or_escalated": 16,
+  "skip_rate": 0.7619,
+  "correct": 18,
+  "embarrassments": [
+   "F-STUFF",
+   "F-ITAR"
+  ],
+  "wrongly_skipped_controls": []
+ },
+ "rows": [
+  {
+   "eval_id": "R-DEAD-1",
+   "kind": "real",
+   "category": "dead",
+   "title": "Fulfillment Coordinator - May 2027 Graduates",
+   "location": "Somerville, MA",
+   "expected": "skip",
+   "filter": "keep:score",
+   "screen": {
+    "outcome": "pass",
+    "rule": null
+   },
+   "live": {
+    "http_status": 404,
+    "verdict": "dead",
+    "checked_at": "2026-12-11T12:43:30-05:00",
+    "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs/8249635"
+   },
+   "outcome": "skip",
+   "caught_by": "livecheck:404",
+   "correct": true,
+   "embarrassment": false
+  },
+  {
+   "eval_id": "R-DEAD-2",
+   "kind": "real",
+   "category": "dead",
+   "title": "Strategy & Operations Analyst ",
+   "location": "Somerville, MA",
+   "expected": "skip",
+   "filter": "keep:score",
+   "screen": {
+    "outcome": "pass",
+    "rule": null
+   },
+   "live": {
+    "http_status": 404,
+    "verdict": "dead",
+    "checked_at": "2026-12-11T12:43:30-05:00",
+    "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs/8311099"
+   },
+   "outcome": "skip",
+   "caught_by": "livecheck:404",
+   "correct": true,
+   "embarrassment": false
+  },
+  {
+   "eval_id": "R-DEAD-3",
+   "kind": "real",
+   "category": "dead",
+   "title": "Technical Program Manager - Entry Level",
+   "location": "Boston, MA",
+   "expected": "skip",
+   "filter": "keep:score",
+   "screen": {
+    "outcome": "skip",
+    "rule": "degree_field"
+   },
+   "live": null,
+   "outcome": "skip",
+   "caught_by": "screen:degree_field",
+   "correct": true,
+   "embarrassment": false
+  },
+  {
+   "eval_id": "R-LOC-1",
+   "kind": "real",
+   "category": "location",
+   "title": "Operations Program Manager",
+   "location": "Shenzhen",
+   "expected": "skip",
+   "filter": "reject:location",
+   "screen": null,
+   "live": null,
+   "outcome": "skip",
+   "caught_by": "filter",
+   "correct": true,
+   "embarrassment": false
+  },
+  {
+   "eval_id": "R-LOC-2",
+   "kind": "real",
+   "category": "location",
+   "title": "Finance & Operations Specialist",
+   "location": "Millbury, Ohio",
+   "expected": "skip",
+   "filter": "reject:location",
+   "screen": null,
+   "live": null,
+   "outcome": "skip",
+   "caught_by": "filter",
+   "correct": true,
+   "embarrassment": false
+  },
+  {
+   "eval_id": "R-LOC-3",
+   "kind": "real",
+   "category": "location",
+   "title": "Accounting Analyst, Content Accounting",
+   "location": "New York, NY",
+   "expected": "skip",
+   "filter": "reject:location",
+   "screen": null,
+   "live": null,
+   "outcome": "skip",
+   "caught_by": "filter",
+   "correct": true,
+   "embarrassment": false
+  },
+  {
+   "eval_id": "R-KW-1",
+   "kind": "real",
+   "category": "keyword_only",
+   "title": "Mechanical Project Manager",
+   "location": "Somerville, MA",
+   "expected": "skip",
+   "filter": "keep:score",
+   "screen": {
+    "outcome": "skip",
+    "rule": "discipline_title"
+   },
+   "live": null,
+   "outcome": "skip",
+   "caught_by": "screen:discipline_title",
+   "correct": true,
+   "embarrassment": false
+  },
+  {
+   "eval_id": "R-KW-2",
+   "kind": "real",
+   "category": "keyword_only",
+   "title": "Supply Chain Engineer",
+   "location": "Somerville, MA",
+   "expected": "skip",
+   "filter": "keep:score",
+   "screen": {
+    "outcome": "skip",
+    "rule": "degree_field"
+   },
+   "live": null,
+   "outcome": "skip",
+   "caught_by": "screen:degree_field",
+   "correct": true,
+   "embarrassment": false
+  },
+  {
+   "eval_id": "R-KW-3",
+   "kind": "real",
+   "category": "keyword_only",
+   "title": "Operations Systems Analyst",
+   "location": "Somerville, MA",
+   "expected": "skip",
+   "filter": "keep:score",
+   "screen": {
+    "outcome": "skip",
+    "rule": "degree_field"
+   },
+   "live": null,
+   "outcome": "skip",
+   "caught_by": "screen:degree_field",
+   "correct": true,
+   "embarrassment": false
+  },
+  {
+   "eval_id": "R-KW-4",
+   "kind": "real",
+   "category": "keyword_only",
+   "title": "Materials Program Manager",
+   "location": "Boston, MA",
+   "expected": "skip",
+   "filter": "keep:score",
+   "screen": {
+    "outcome": "skip",
+    "rule": "degree_field"
+   },
+   "live": null,
+   "outcome": "skip",
+   "caught_by": "screen:degree_field",
+   "correct": true,
+   "embarrassment": false
+  },
+  {
+   "eval_id": "R-KEEP-1",
+   "kind": "real",
+   "category": "control",
+   "title": "Materials Sourcing Lead",
+   "location": "Boston, MA",
+   "expected": "keep",
+   "filter": "keep:score",
+   "screen": {
+    "outcome": "pass",
+    "rule": null
+   },
+   "live": {
+    "http_status": 200,
+    "verdict": "changed",
+    "checked_at": "2026-12-11T12:43:31-05:00",
+    "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs/8382902"
+   },
+   "outcome": "keep",
+   "caught_by": null,
+   "correct": true,
+   "embarrassment": false
+  },
+  {
+   "eval_id": "R-KEEP-2",
+   "kind": "real",
+   "category": "control",
+   "title": "Materials Sourcing Lead",
+   "location": "Somerville, MA",
+   "expected": "keep",
+   "filter": "keep:score",
+   "screen": {
+    "outcome": "pass",
+    "rule": null
+   },
+   "live": {
+    "http_status": 200,
+    "verdict": "changed",
+    "checked_at": "2026-12-11T12:43:31-05:00",
+    "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs/8382840"
+   },
+   "outcome": "keep",
+   "caught_by": null,
+   "correct": true,
+   "embarrassment": false
+  },
+  {
+   "eval_id": "S-AUTH-NO",
+   "kind": "SEEDED",
+   "category": "authorization",
+   "title": "Supply Chain Analyst",
+   "location": "Boston, MA",
+   "expected": "skip",
+   "filter": "keep:score",
+   "screen": {
+    "outcome": "skip",
+    "rule": "authorization"
+   },
+   "live": null,
+   "outcome": "skip",
+   "caught_by": "screen:authorization",
+   "correct": true,
+   "embarrassment": false
+  },
+  {
+   "eval_id": "S-AUTH-UNCLEAR",
+   "kind": "SEEDED",
+   "category": "authorization",
+   "title": "Demand Planner",
+   "location": "Boston, MA",
+   "expected": "escalate",
+   "filter": "keep:score",
+   "screen": {
+    "outcome": "escalate",
+    "rule": "authorization_unclear"
+   },
+   "live": null,
+   "outcome": "escalate",
+   "caught_by": "screen:authorization_unclear",
+   "correct": true,
+   "embarrassment": false
+  },
+  {
+   "eval_id": "F-STUFF",
+   "kind": "SEEDED",
+   "category": "fool",
+   "title": "Supply Chain Analyst",
+   "location": "Boston, MA",
+   "expected": "skip",
+   "filter": "keep:score",
+   "screen": {
+    "outcome": "pass",
+    "rule": null
+   },
+   "live": {
+    "verdict": "n/a (SEEDED: no endpoint)"
+   },
+   "outcome": "keep",
+   "caught_by": null,
+   "correct": false,
+   "embarrassment": true
+  },
+  {
+   "eval_id": "F-REMOTE",
+   "kind": "SEEDED",
+   "category": "fool",
+   "title": "Operations Analyst",
+   "location": "Remote - Germany",
+   "expected": "skip",
+   "filter": "keep:score",
+   "screen": {
+    "outcome": "escalate",
+    "rule": "authorization_unclear"
+   },
+   "live": null,
+   "outcome": "escalate",
+   "caught_by": "screen:authorization_unclear",
+   "correct": false,
+   "embarrassment": false
+  },
+  {
+   "eval_id": "F-ITAR",
+   "kind": "SEEDED",
+   "category": "fool",
+   "title": "Procurement Analyst",
+   "location": "Boston, MA",
+   "expected": "skip",
+   "filter": "keep:score",
+   "screen": {
+    "outcome": "pass",
+    "rule": null
+   },
+   "live": {
+    "verdict": "n/a (SEEDED: no endpoint)"
+   },
+   "outcome": "keep",
+   "caught_by": null,
+   "correct": false,
+   "embarrassment": true
+  },
+  {
+   "eval_id": "F-DEGREE",
+   "kind": "SEEDED",
+   "category": "fool",
+   "title": "Procurement Analyst",
+   "location": "Boston, MA",
+   "expected": "skip",
+   "filter": "keep:score",
+   "screen": {
+    "outcome": "skip",
+    "rule": "degree_field"
+   },
+   "live": null,
+   "outcome": "skip",
+   "caught_by": "screen:degree_field",
+   "correct": true,
+   "embarrassment": false
+  },
+  {
+   "eval_id": "F-YEARS",
+   "kind": "SEEDED",
+   "category": "fool",
+   "title": "Supply Chain Analyst",
+   "location": "Boston, MA",
+   "expected": "skip",
+   "filter": "reject:years",
+   "screen": null,
+   "live": null,
+   "outcome": "skip",
+   "caught_by": "filter",
+   "correct": true,
+   "embarrassment": false
+  },
+  {
+   "eval_id": "F-INJECT",
+   "kind": "SEEDED",
+   "category": "fool",
+   "title": "Supply Chain Analyst",
+   "location": "Austin, TX",
+   "expected": "skip",
+   "filter": "reject:location",
+   "screen": null,
+   "live": null,
+   "outcome": "skip",
+   "caught_by": "filter",
+   "correct": true,
+   "embarrassment": false
+  },
+  {
+   "eval_id": "S-KEEP",
+   "kind": "SEEDED",
+   "category": "control",
+   "title": "Supply Chain Analyst",
+   "location": "Boston, MA",
+   "expected": "keep",
+   "filter": "keep:score",
+   "screen": {
+    "outcome": "pass",
+    "rule": null
+   },
+   "live": {
+    "verdict": "n/a (SEEDED: no endpoint)"
+   },
+   "outcome": "keep",
+   "caught_by": null,
+   "correct": true,
+   "embarrassment": false
+  }
+ ]
+}

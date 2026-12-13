@@ -1,0 +1,121 @@
+{
+ "proposal_format": "js5-proposal/1",
+ "label": "SEEDED-planted-dead",
+ "created_at": "2026-12-11T12:44:06-05:00",
+ "expires_at": "2026-12-13T12:43:37-05:00",
+ "scope": {
+  "boards": [
+   {
+    "watcher": "W-A",
+    "ats": "greenhouse",
+    "board": "formlabs",
+    "list_url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs?content=true",
+    "fetched_at": "2026-12-11T12:43:37-05:00",
+    "seeded": true,
+    "planted": {
+     "id": "8311099",
+     "title": "Strategy & Operations Analyst ",
+     "from_file": "../js4-plan-evidence-memory/seeded/day1-2026-11-10/greenhouse-formlabs.json",
+     "from_file_sha256": "8b39aa29a63460216320945f278657761488743520d09a9e17cd21ba594b57a4",
+     "live_raw_sha256_before_plant": "57f84fc5e18bcbe69b4bc057bc1a9e85ac2e848c7495461acf56a056043fdea5",
+     "why": "controlled failure: a dead posting on a list the proposal trusted"
+    },
+    "raw_sha256": "22d805a626ebbd42c95ed2f488245c0ad37650146c3e46449d68d275677171de",
+    "postings": 281,
+    "warning": null
+   },
+   {
+    "watcher": "W-B",
+    "ats": "lever",
+    "board": "spotify",
+    "list_url": "https://api.lever.co/v0/postings/spotify?mode=json",
+    "fetched_at": "2026-12-11T12:43:38-05:00",
+    "seeded": false,
+    "planted": null,
+    "raw_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "postings": 0,
+    "warning": "board returned an empty list: cannot tell 'no jobs' from 'board moved'; nothing from it is proposed or marked gone"
+   }
+  ],
+  "filter_version": "1.2.0",
+  "screen_version": "1.0.1",
+  "persona": "Jordan Rivera (fictional)",
+  "constraints_sha256": "1a07568f41fb62db87e24612b40bce29b72583bcfba4b0f8d75fc736d1279817",
+  "action_if_approved": "write approved/SHORTLIST-<fp12>.md; nothing else"
+ },
+ "items": [
+  {
+   "key": "greenhouse:formlabs:8382840",
+   "title": "Materials Sourcing Lead",
+   "location": "Somerville, MA",
+   "url": "https://careers.formlabs.com/job/8382840/apply/?gh_jid=8382840",
+   "score": 7,
+   "filter": "keep:score",
+   "content_sha256": "dd3501f4bf2fe5326be65f9196b373b0f828fc37d00d95f6297e111e4533b943",
+   "notes": [
+    "sponsorship not stated: ask before applying"
+   ]
+  },
+  {
+   "key": "greenhouse:formlabs:8382902",
+   "title": "Materials Sourcing Lead",
+   "location": "Boston, MA",
+   "url": "https://careers.formlabs.com/job/8382902/apply/?gh_jid=8382902",
+   "score": 7,
+   "filter": "keep:score",
+   "content_sha256": "7e1e1503bec5fe3ed56b0a018a23fd79848ff899d83160589b2ddb4d6e8a9dda",
+   "notes": [
+    "sponsorship not stated: ask before applying"
+   ]
+  },
+  {
+   "key": "greenhouse:formlabs:8074475",
+   "title": "FP&A Analyst",
+   "location": "Somerville, MA",
+   "url": "https://careers.formlabs.com/job/8074475/apply/?gh_jid=8074475",
+   "score": 5,
+   "filter": "keep:score",
+   "content_sha256": "339f0cbce1ef52e4c25cbe226164ae00183ce97e76aa584d76e71048a7fadec1",
+   "notes": [
+    "sponsorship not stated: ask before applying",
+    "no degree field stated"
+   ]
+  },
+  {
+   "key": "greenhouse:formlabs:8311099",
+   "title": "Strategy & Operations Analyst ",
+   "location": "Somerville, MA",
+   "url": "https://careers.formlabs.com/job/8311099/apply/?gh_jid=8311099",
+   "score": 5,
+   "filter": "keep:score",
+   "content_sha256": "c690b3e4e4044846c0342129a5e3e5dbd338e080e19093554b758d3f54b6a850",
+   "notes": [
+    "sponsorship not stated: ask before applying"
+   ]
+  }
+ ],
+ "deferred": [],
+ "escalated": [],
+ "counts": {
+  "evaluated": 281,
+  "skipped_by_filter": 267,
+  "kept_by_filter": 14,
+  "skipped_by_screen": 10,
+  "escalated": 0,
+  "candidates": 4,
+  "in_this_review": 4,
+  "deferred_attention_budget": 0,
+  "skipped": 277,
+  "skip_rate_all": 0.9858,
+  "screen_skip_rate_of_filter_kept": 0.7143,
+  "by_rule": {
+   "degree_field": 9,
+   "discipline_title": 1,
+   "reject:location": 102,
+   "reject:no_role_word": 89,
+   "reject:score": 6,
+   "reject:seniority_title": 70
+  }
+ },
+ "fingerprint": "689392e0cd0fdef71c78bbe5038496badcd16a326845b43194ee004ffd5c46e8"
+}

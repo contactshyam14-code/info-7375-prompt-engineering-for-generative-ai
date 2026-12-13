@@ -1,0 +1,60 @@
+{
+ "act_at": "2026-12-11T12:44:13-05:00",
+ "proposal": "runs/2026-12-11T124406-SEEDED-planted-dead/proposal.json",
+ "approval": "approvals/689392e0cd0f-2026-12-11T124413-SIMULATED.json",
+ "proposal_fingerprint_now": "689392e0cd0fdef71c78bbe5038496badcd16a326845b43194ee004ffd5c46e8",
+ "approval_fingerprint": "689392e0cd0fdef71c78bbe5038496badcd16a326845b43194ee004ffd5c46e8",
+ "simulated_approval": true,
+ "gate": {
+  "verdict": "PREDICATE_HOLDS",
+  "reasons": [
+   "all predicate conditions hold (SIMULATED APPROVAL)"
+  ]
+ },
+ "livecheck": [
+  {
+   "key": "greenhouse:formlabs:8074475",
+   "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs/8074475",
+   "checked_at": "2026-12-11T12:44:13-05:00",
+   "http_status": 200,
+   "observed_sha256": "339f0cbce1ef52e4c25cbe226164ae00183ce97e76aa584d76e71048a7fadec1",
+   "expected_sha256": "339f0cbce1ef52e4c25cbe226164ae00183ce97e76aa584d76e71048a7fadec1",
+   "verdict": "live",
+   "why": "HTTP 200 and the same content hash"
+  },
+  {
+   "key": "greenhouse:formlabs:8311099",
+   "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs/8311099",
+   "checked_at": "2026-12-11T12:44:13-05:00",
+   "http_status": 404,
+   "verdict": "dead",
+   "why": "HTTP 404 from the posting's own endpoint"
+  },
+  {
+   "key": "greenhouse:formlabs:8382840",
+   "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs/8382840",
+   "checked_at": "2026-12-11T12:44:13-05:00",
+   "http_status": 200,
+   "observed_sha256": "dd3501f4bf2fe5326be65f9196b373b0f828fc37d00d95f6297e111e4533b943",
+   "expected_sha256": "dd3501f4bf2fe5326be65f9196b373b0f828fc37d00d95f6297e111e4533b943",
+   "verdict": "live",
+   "why": "HTTP 200 and the same content hash"
+  },
+  {
+   "key": "greenhouse:formlabs:8382902",
+   "url": "https://boards-api.greenhouse.io/v1/boards/formlabs/jobs/8382902",
+   "checked_at": "2026-12-11T12:44:13-05:00",
+   "http_status": 200,
+   "observed_sha256": "7e1e1503bec5fe3ed56b0a018a23fd79848ff899d83160589b2ddb4d6e8a9dda",
+   "expected_sha256": "7e1e1503bec5fe3ed56b0a018a23fd79848ff899d83160589b2ddb4d6e8a9dda",
+   "verdict": "live",
+   "why": "HTTP 200 and the same content hash"
+  }
+ ],
+ "verdict": "REFUSED",
+ "published": null,
+ "reasons": [
+  "dead: greenhouse:formlabs:8311099 (HTTP 404 from the posting's own endpoint)",
+  "an approval is a yes to postings that were open as approved; nothing published. Recovery: build a new proposal (new fingerprint) and review it again."
+ ]
+}

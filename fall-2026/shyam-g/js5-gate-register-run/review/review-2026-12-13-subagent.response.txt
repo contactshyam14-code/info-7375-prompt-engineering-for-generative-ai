@@ -1,0 +1,54 @@
+# Reviewer response, received 2026-12-13 (~13:20 ET)
+# Reviewer: a fresh Claude Code subagent (Claude Opus 5.5) with no access to the main conversation, told to read only
+# review/review-2026-12-13T131033.prompt.txt and to use no other tools (`claude -p` had failed: OAuth session expired).
+# The text below is its answer, verbatim.
+
+1. **Owner never gave a real approval, and the approval window has likely closed**
+   - Files: packet/evidence.md (last row "_pending_"), packet/artifact.md, CONTROLLED-FAILURE.md §2 (recovery review "_pending_"), packet/plan.md G5, packet/transfer-reflection.md, REGISTER.md header.
+   - Why it matters: The recovery proposal a7eb82b7446a expires 2026-12-13 12:43 ET; this review prompt is dated 2026-12-13 13:10, REGISTER.md was edited on 12-13 (retention decision), yet every record still says the owner's review is pending. The brief's success condition (an approved/SHORTLIST exists, a real approval passed the gate) is unmet; the controlled failure's "expected recovery, with review" was never completed; the decision section is blank. artifact.md still gives "how to reproduce" commands for an expired proposal.
+   - Evidence that would settle it: a non-simulated `approvals/a7eb82b7446a-*.json` with decided_at < 12:43, the matching `act-*.json` showing APPROVED and `approved/SHORTLIST-a7eb82b7446a.md`; or, if absent, a new live run + real review and an updated packet stating the window was missed.
+
+2. **Act-time live check is capped below the attention budget, so approved items can go unchecked**
+   - Files: agent.py (`cmd_act`, `publish`), packet/plan.md ("≤4 live checks per act"), APPROVAL.md §6 (budget 5).
+   - Why it matters: `todo = ap["approved_items"][:CFG["max_act_live_checks"]]` checks only the first N approved items, then `publish` iterates over all approved items and reads `lc[k]`. If the plan's "≤4 live checks per act" is the real setting while a review can approve 5 items, the 5th item is never live-checked: at best the act crashes with KeyError (no act record written), at worst, if the code were changed, an unchecked item would publish. The claim "publishes only if every item returned 200 with matching hash" fails for exactly the case the budget allows.
+   - Evidence that would settle it: the value of `max_act_live_checks` in config/gate.json and a test that acts on a 5-item approval and asserts REFUSED/DEFERRED with an act record written.
+
+3. **The "simulated" label and the approval record are forgeable/bypassable; the real-vs-simulated distinction is honor-system only**
+   - Files: agent.py (`cmd_review`), js5/gate.py (`evaluate`), packet/action-surface-map.md, CLAIMS.md C15, packet/premortem.md.
+   - Why it matters: An approval is a plain JSON file with no integrity check; editing `"simulated": true` to false (or changing `approver`) passes predicates 2 and 9. `simulated=False` is set whenever `sys.stdin.isatty()` is true, so any agent or person in a pseudo-terminal produces a "real" approval. In the non-interactive path `typed` defaults to the correct prefix, so predicate 3 (typed prefix) proves nothing there. C15 ("every approval Claude made is simulated") cannot actually be recomputed from records — the records show the flag, not who wrote the file.
+   - Evidence that would settle it: a test where a hand-edited approval with `simulated:false` is rejected (it won't be with current code), or a signature/HMAC over the approval; an honest restatement of C15 as "2 records carry simulated:true".
+
+4. **"The agent reads only paths under this folder" is not enforced for CLI file inputs**
+   - Files: packet/data-boundary.md ("check_read"), agent.py (`cmd_propose`, `cmd_review`, `cmd_act`).
+   - Why it matters: `cmd_propose` resolves `ROOT / a.from_raw` and `shutil.copytree`s the whole directory into `runs/` without any `Policy.check_read`; an absolute path or `../` reads anything, and `--from-raw private/...` would copy the gitignored private folder into `runs/`, which the register says is committed to GitHub. `review`/`act` likewise open arbitrary paths before any check. The data boundary is stated, not shown.
+   - Evidence that would settle it: the code of `js5/policy.py` `check_read` and where it is called; a test showing `propose --from-raw ../x` and `--from-raw private` are refused.
+
+5. **SEEDED/live labeling is self-declared; provenance check is satisfiable by rewriting both files**
+   - Files: agent.py (`cmd_propose`), packet/data-boundary.md (Provenance), tests/test_screen_proposal.py.
+   - Why it matters: The SEEDED label requirement fires only if a meta file says `seeded`/`planted`; the byte check compares a raw file to its own meta sha256. Edited data with a regenerated meta (or a planted file whose meta omits the flag) is proposed under any label, including "live", and appears unplanted in `scope.boards`. The register's real/SEEDED distinction depends on this.
+   - Evidence that would settle it: a test where a modified raw + regenerated meta without flags is refused or flagged; or a provenance link from meta to the fetch log/independent record.
+
+6. **The screen has untested false-skip paths, and the evaluation set was used both to fix and to judge it**
+   - Files: js5/screen.py, APPROVAL.md §5/§9/§10, REGISTER.md §1 (posting 8319126).
+   - Why it matters: `_NEG` matches "not … sponsor" anywhere within 60 characters and is checked before `_POS`, so a favorable sentence like "candidates not currently authorized to work will be considered for sponsorship" reads as no_sponsorship and the posting is silently skipped for a persona who needs a visa. Authorization rules run before `degree_field`, so the labor-certification posting 8319126 being reported as skipped "by degree field" implies its text matched none of `_AUTH_TERM` (visa, sponsorship, work authorization…) — worth verifying. Screen 1.0.1 was fixed against the same 21-entry set that then scores it; there are only 3 keep-controls and a known "or equivalent experience" false skip, so false-skip risk is essentially unmeasured.
+   - Evidence that would settle it: the evaluations.json entry for 8319126 (rule and detail); tests for negation/positive sponsorship sentences; a held-out set with many more real keep-controls scored with screen 1.0.1 frozen.
+
+7. **The claim graph and link checker demonstrate recomputation, not support, and some claims drift from their records**
+   - Files: CLAIMS.md, all packet/*.md "Links" tables, packet/plan.md G1, packet/artifact.md.
+   - Why it matters: Link checks pass if a single word appears in the target ("apply", "allow", "pytest", "PREDICATE_HOLDS"), which does not show the target supports the claim. C13 (200 at 12:44:14) comes from the act on the *planted* proposal, but artifact.md presents it as the "last live check" of the recovery proposal, which was never live-checked (its act was refused at the gate) and is now days old. plan.md G1 says evidence/01 and 04 show "22 passed" but evidence/01 shows 21. C2's 98.9% skip rate is a headline claim the packet itself says reflects board composition, not judgment.
+   - Evidence that would settle it: tools/check_claims.py and tools/check_links.py source; tightened phrase checks (full claim sentence); C13 reworded to name its proposal; corrected G1 count.
+
+8. **Register retention is self-contradictory and publishes third-party immigration-related data indefinitely**
+   - Files: REGISTER.md (header, §1, §4), packet/data-boundary.md.
+   - Why it matters: Rows say "kept indefinitely, as a portfolio record" and also "the GitHub copy is deleted with the semester folder"; git history keeps everything regardless. Raw responses kept forever in a public repo include role email addresses and posting 8319126, a labor-certification notice tied to a specific foreign worker's case; "I would remove it on request" is no real remedy since the unnamed worker cannot know it is there. The boards' terms of use were never read (REGISTER §6), yet the data is republished indefinitely.
+   - Evidence that would settle it: a single consistent retention/deletion rule; a decision to redact 8319126 from committed raw files (or justification for keeping it); a check of Greenhouse/Lever terms regarding storing and republishing.
+
+9. **Duplicate publish is called "harmless/identical" but can overwrite a different list**
+   - Files: packet/premortem.md (Duplicate action), agent.py (`publish`), packet/artifact.md.
+   - Why it matters: The file name depends only on the proposal fingerprint, so two approvals of the same proposal with different approved item subsets, approvers, or times overwrite each other with no record of the earlier version; the "identical content" claim is false. There is also no re-check of pause/revocation between predicate and write. Separately, items 1 and 2 are the same job, so the shortlist the owner would approve really holds two jobs, not three.
+   - Evidence that would settle it: a test of two partial approvals of one proposal showing whether the first shortlist survives; a record of what was overwritten.
+
+10. **The ship/narrow/defer/stop decision rests on self-chosen, mostly SEEDED tests and one employer**
+   - Files: packet/transfer-reflection.md, packet/premortem.md, APPROVAL.md §8/§10.
+   - Why it matters: "The gate refused every bad case it was given" covers only author-picked cases (a planted dead posting, a swapped posting, a reused yes). No real approval, escalation, or deferral has happened. The live check detects only 404 (a board returning 200 for closed jobs, or a post-act change, passes). spotify returned `[]` (110 postings in JS4) and was never explained, so the agent covers one employer. The persona-usefulness of the 2 distinct jobs was never assessed.
+   - Evidence that would settle it: a real end-to-end approve/act; an explanation for the spotify result (board moved/different endpoint); a measured false-skip rate on real keep-controls; multiple live runs over different days; the owner's filled-in decision citing those records.

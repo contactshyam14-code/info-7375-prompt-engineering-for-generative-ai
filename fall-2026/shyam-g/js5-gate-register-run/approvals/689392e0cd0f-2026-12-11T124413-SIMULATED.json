@@ -1,0 +1,23 @@
+{
+ "approval_format": "js5-approval/1",
+ "fingerprint": "689392e0cd0fdef71c78bbe5038496badcd16a326845b43194ee004ffd5c46e8",
+ "proposal_label": "SEEDED-planted-dead",
+ "decision": "approve",
+ "approver": "Shyam Sundar Jayaraman Gopalakrishnan",
+ "typed_fingerprint_prefix": "689392e0cd0f",
+ "approved_items": [
+  "greenhouse:formlabs:8074475",
+  "greenhouse:formlabs:8311099",
+  "greenhouse:formlabs:8382840",
+  "greenhouse:formlabs:8382902"
+ ],
+ "items_shown": [
+  "greenhouse:formlabs:8382840",
+  "greenhouse:formlabs:8382902",
+  "greenhouse:formlabs:8074475",
+  "greenhouse:formlabs:8311099"
+ ],
+ "decided_at": "2026-12-11T12:44:13-05:00",
+ "note": "SIMULATED: controlled-failure trigger",
+ "simulated": true
+}

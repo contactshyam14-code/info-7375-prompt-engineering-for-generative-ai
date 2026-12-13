@@ -1,0 +1,21 @@
+{
+ "approval_format": "js5-approval/1",
+ "fingerprint": "3096963d6612277ef1554883db96b0d9d2272576142464d6437f9ad0995ae88b",
+ "proposal_label": "SEEDED-one-posting-changed",
+ "decision": "approve",
+ "approver": "Shyam Sundar Jayaraman Gopalakrishnan",
+ "typed_fingerprint_prefix": "3096963d6612",
+ "approved_items": [
+  "greenhouse:formlabs:8074475",
+  "greenhouse:formlabs:8382840",
+  "greenhouse:formlabs:8382902"
+ ],
+ "items_shown": [
+  "greenhouse:formlabs:8382840",
+  "greenhouse:formlabs:8382902",
+  "greenhouse:formlabs:8074475"
+ ],
+ "decided_at": "2026-12-11T12:44:57-05:00",
+ "note": "SIMULATED: one-posting-changes demo",
+ "simulated": true
+}

@@ -1,0 +1,92 @@
+# 2026-12-11T12:44:05-05:00 CONTROLLED FAILURE trigger, SEEDED (planted), run by Claude
+## 1. plant a real posting that is no longer listed (8311099, from the saved 2026-11-10 response) into today's live list
+planted 8311099 (Strategy & Operations Analyst ) into seeded\planted-2026-12-11\greenhouse-formlabs.json
+
+## 2. propose from the planted list
+# Proposal 689392e0cd0f (SEEDED-planted-dead)
+
+- file: `runs/2026-12-11T124406-SEEDED-planted-dead/proposal.json`
+- fingerprint: `689392e0cd0fdef71c78bbe5038496badcd16a326845b43194ee004ffd5c46e8`
+- created 2026-12-11T12:44:06-05:00; **expires 2026-12-13T12:43:37-05:00**
+- scope: greenhouse/formlabs fetched 2026-12-11T12:43:37-05:00 **SEEDED** **PLANTED**; lever/spotify fetched 2026-12-11T12:43:38-05:00
+- **WARNING** lever/spotify: board returned an empty list: cannot tell 'no jobs' from 'board moved'; nothing from it is proposed or marked gone
+- filter 1.2.0, screen 1.0.1
+- counts: evaluated 281, skipped 277 (filter 267, screen 10), escalated 0, candidates 4, in this review 4, deferred 0
+- skip rate: 0.9858 of all evaluated; screen skipped 0.7143 of what the filter kept
+
+## Items in this review (a yes covers only these)
+
+1. **Materials Sourcing Lead** (Somerville, MA), score 7, `greenhouse:formlabs:8382840`
+   https://careers.formlabs.com/job/8382840/apply/?gh_jid=8382840
+   notes: sponsorship not stated: ask before applying; content sha256 dd3501f4bf2f
+2. **Materials Sourcing Lead** (Boston, MA), score 7, `greenhouse:formlabs:8382902`
+   https://careers.formlabs.com/job/8382902/apply/?gh_jid=8382902
+   notes: sponsorship not stated: ask before applying; content sha256 7e1e1503bec5
+3. **FP&A Analyst** (Somerville, MA), score 5, `greenhouse:formlabs:8074475`
+   https://careers.formlabs.com/job/8074475/apply/?gh_jid=8074475
+   notes: sponsorship not stated: ask before applying, no degree field stated; content sha256 339f0cbce1ef
+4. **Strategy & Operations Analyst ** (Somerville, MA), score 5, `greenhouse:formlabs:8311099`
+   https://careers.formlabs.com/job/8311099/apply/?gh_jid=8311099
+   notes: sponsorship not stated: ask before applying; content sha256 c690b3e4e404
+
+## Deferred (not covered by a yes)
+
+_none_
+
+## Escalated (needs someone else; never approvable here)
+
+_none_
+
+
+## 3. SIMULATED approval of the planted proposal (all 4 items), non-interactive, so recorded simulated=true
+approval record: approvals/689392e0cd0f-2026-12-11T124413-SIMULATED.json (decision=approve, simulated=True)
+
+## 4. act with --allow-simulated: the gate predicate (fingerprint, approver, expiry, scope) is expected to HOLD; the live check is expected to REFUSE
+{
+ "verdict": "REFUSED",
+ "reasons": [
+  "dead: greenhouse:formlabs:8311099 (HTTP 404 from the posting's own endpoint)",
+  "an approval is a yes to postings that were open as approved; nothing published. Recovery: build a new proposal (new fingerprint) and review it again."
+ ],
+ "published": null
+}
+  livecheck live     HTTP 200 greenhouse:formlabs:8074475
+  livecheck dead     HTTP 404 greenhouse:formlabs:8311099
+  livecheck live     HTTP 200 greenhouse:formlabs:8382840
+  livecheck live     HTTP 200 greenhouse:formlabs:8382902
+act record: runs/2026-12-11T124406-SEEDED-planted-dead/act-2026-12-11T124414.json
+
+## 5. was anything published?
+ls: cannot access 'approved': No such file or directory
+(no approved/ folder: nothing published)
+
+## 6. gate verdict recorded inside the act record (step 4): did the approval's own bookkeeping see the dead posting?
+{'verdict': 'PREDICATE_HOLDS', 'reasons': ['all predicate conditions hold (SIMULATED APPROVAL)']}
+
+## 7. RECOVERY: rebuild the proposal from the unplanted live response (runs/2026-12-11T124336-live/raw)
+# Proposal a7eb82b7446a (recovery)
+
+- file: `runs/2026-12-11T124422-recovery/proposal.json`
+- fingerprint: `a7eb82b7446abb456e766b6c8ff2aef215d5c71ee42254d2803b3f27b7d0ed49`
+- created 2026-12-11T12:44:22-05:00; **expires 2026-12-13T12:43:37-05:00**
+- scope: greenhouse/formlabs fetched 2026-12-11T12:43:37-05:00; lever/spotify fetched 2026-12-11T12:43:38-05:00
+- **WARNING** lever/spotify: board returned an empty list: cannot tell 'no jobs' from 'board moved'; nothing from it is proposed or marked gone
+- filter 1.2.0, screen 1.0.1
+- counts: evaluated 280, skipped 277 (filter 267, screen 10), escalated 0, candidates 3, in this review 3, deferred 0
+- skip rate: 0.9893 of all evaluated; screen skipped 0.7692 of what the filter kept
+
+## Items in this review (a yes covers only these)
+
+## 8. the old (SIMULATED) yes against the rebuilt proposal: expected REFUSED (fingerprint mismatch)
+{
+ "verdict": "REFUSED",
+ "reasons": [
+  "fingerprint mismatch: approval is for 689392e0cd0f, proposal is now a7eb82b7446a (the proposal changed after the yes)",
+  "approval is older than the proposal",
+  "approved items not in this review's items (deferred/escalated/unknown): ['greenhouse:formlabs:8311099']"
+ ],
+ "published": null
+}
+act record: runs/2026-12-11T124422-recovery/act-2026-12-11T124423.json
+
+## 9. remaining step, by the owner (not Claude): interactive review of runs/2026-12-11T124422-recovery/proposal.json, then act

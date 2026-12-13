@@ -1,0 +1,38 @@
+# 2026-12-11T12:44:55-05:00 ONE POSTING CHANGES (APPROVAL.md section 3), SEEDED swap, run by Claude
+## 1. proposal B = today's live list with formlabs 8382902 replaced by its real 2026-12-06 version (JS4 live day 2)
+swapped 8382902: fields that differ between versions: ['content']
+# Proposal 3096963d6612 (SEEDED-one-posting-changed)
+
+- file: `runs/2026-12-11T124456-SEEDED-one-posting-changed/proposal.json`
+- fingerprint: `3096963d6612277ef1554883db96b0d9d2272576142464d6437f9ad0995ae88b`
+
+## 2. per-item content hashes: recovery proposal (today's version) vs proposal B
+fingerprints: a7eb82b7446a vs 3096963d6612
+  greenhouse:formlabs:8382840 dd3501f4bf2f dd3501f4bf2f SAME
+  greenhouse:formlabs:8382902 7e1e1503bec5 26970524d853 DIFFERENT
+  greenhouse:formlabs:8074475 339f0cbce1ef 339f0cbce1ef SAME
+
+## 3. a SIMULATED yes to proposal B; then the old yes is presented with the proposal rebuilt from today's data (the recovery proposal)
+approval record: approvals/3096963d6612-2026-12-11T124457-SIMULATED.json (decision=approve, simulated=True)
+{
+ "verdict": "REFUSED",
+ "reasons": [
+  "fingerprint mismatch: approval is for 3096963d6612, proposal is now a7eb82b7446a (the proposal changed after the yes)"
+ ],
+ "published": null
+}
+act record: runs/2026-12-11T124422-recovery/act-2026-12-11T124457.json
+
+## 4. the same SIMULATED yes against proposal B itself: predicate holds; the live check sees the source no longer matches
+{
+ "verdict": "REFUSED",
+ "reasons": [
+  "changed: greenhouse:formlabs:8382902 (content hash differs from the approved proposal)",
+  "an approval is a yes to postings that were open as approved; nothing published. Recovery: build a new proposal (new fingerprint) and review it again."
+ ],
+ "published": null
+}
+  livecheck live     HTTP 200 greenhouse:formlabs:8074475
+  livecheck live     HTTP 200 greenhouse:formlabs:8382840
+  livecheck changed  HTTP 200 greenhouse:formlabs:8382902
+act record: runs/2026-12-11T124456-SEEDED-one-posting-changed/act-2026-12-11T124458.json

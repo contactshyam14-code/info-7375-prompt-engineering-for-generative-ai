@@ -20,6 +20,23 @@
 | 13 | 12-13 15:12 | My first real approval: at the fingerprint question I pasted the whole "fingerprint: …" line. The gate refused it ("typed fingerprint prefix does not match") | `evidence/16`, `approvals/52006546d05f-2026-12-13T151228.json` | I didn't understand "first 12 characters" until Claude explained it; my own gate caught my own mistake | — |
 | 14 | 12-13 15:14 | Second attempt: typed `52006546d05f`, approved all 3 after reading them; act → APPROVED, 3/3 HTTP 200, shortlist published | `evidence/17`, `approved/SHORTLIST-52006546d05f-2026-12-13T151408.md` | The approval only counted once the fingerprint matched exactly | Claude ran `act` at my request |
 
+## Every change to the scripts, by commit (from `git log`; written by Claude, 2026-12-13)
+
+| Commit | When (ET) | Script(s) | What changed and why |
+|---|---|---|---|
+| 62c2cc4 | 12-11 12:37 | `js5/filter.py`, `providers.py`, `policy.py` | copied unchanged from JS4, in the same commit as APPROVAL.md, before any gate code |
+| b86c72f | 12-11 12:42 | `js5/gate.py`, `livecheck.py`, `proposal.py`, `screen.py`, `agent.py`, `evalset/*.py`, `tests/*` | first version of the gate, the independent live check, the fingerprint, screen 1.0.0, the CLI, the evaluation set; 21 tests |
+| beab9c0 | 12-11 12:43 | `js5/screen.py`, `tests/test_screen_proposal.py` | screen **1.0.0 → 1.0.1**: the degree window stops at the end of its sentence. Found by evaluation entry R-KW-3; regression test added |
+| fbc2166 | 12-11 12:44 | `agent.py`, `tools/plant_dead.py` | proposals warn on an empty board (spotify `[]`); plant tool for the controlled failure, committed before the trigger |
+| 22c6e83 | 12-11 12:45 | `tools/swap_posting.py` | the "one posting changes" demo |
+| bbaffba | 12-11 12:47 | `tools/check_claims.py` | claim-to-evidence checker. It contradicted claim C15 ("3" simulated approvals → there were 2), and the claim was corrected |
+| e8ab197 | 12-13 13:10 | `tools/check_links.py` | packet link checker (each link-claim's phrase must appear in its target) |
+| 39a78ee | 12-13 13:12 | `review/run_review.py`, `js5/claude_cli.py`, `tools/check_claims.py` | reviewer script (its `claude -p` call then failed: OAuth expired); claims C18–C19 |
+| e90b2b8 | 12-13 13:15 | `js5/screen.py`, `agent.py`, `tests/test_cli.py`, `tests/test_screen_proposal.py`, `make_zip.py`, `tools/check_claims.py` | **after review:** screen **1.0.2** (finding 6: a favorable sponsorship sentence was read as a refusal); `propose --from-raw` refuses paths outside the project or in `private/` (finding 4); a shortlist file is never overwritten (finding 9); `act` defers if the approved items exceed the live-check cap (finding 2); 25 tests |
+| acfed70 | 12-13 15:15 | `tools/check_claims.py` | claim C20 for my two real approvals (15:12 refused, 15:14 approved) |
+
+No script changed after acfed70. The GitHub branch `shyam-g-js5` holds the same files.
+
 ## What I accepted, modified or rejected from Claude (mine)
 - ‡ Accepted the gate design, code and tests; I chose all four gate values, the failure prediction and the audit predictions.
 - ‡ Accepted the fixes after review; the genuine / false-positive verdicts are recorded in audit-note §9.2.

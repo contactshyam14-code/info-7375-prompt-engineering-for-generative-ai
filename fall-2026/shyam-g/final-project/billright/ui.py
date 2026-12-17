@@ -101,6 +101,29 @@ pre.view{background:#0F172A;color:#E2E8F0;border-radius:10px;padding:16px;overfl
 @keyframes s{to{transform:rotate(360deg)}}form.busy .spinner{display:inline-block}form.busy button[type=submit]{opacity:.6;pointer-events:none}
 .sr{position:absolute;left:-9999px}footer{max-width:1100px;margin:0 auto;padding:8px 28px 28px;color:var(--muted);font-size:13px}
 @media (prefers-reduced-motion: reduce){.spinner{animation:none}}
+body{font-size:16px}main{max-width:1080px}
+.hero2{background:linear-gradient(135deg,#0F766E 0%,#115E59 55%,#134E4A 100%);color:#fff;border-radius:18px;padding:36px 34px 30px;
+margin-bottom:18px;box-shadow:0 10px 30px rgba(15,118,110,.25)}
+.hero2 h1{font-size:36px;line-height:1.15;margin:6px 0 10px;letter-spacing:-.3px}
+.eyebrow{text-transform:uppercase;letter-spacing:1.2px;font-size:12px;font-weight:600;opacity:.9;margin:0}
+.lead{font-size:17px;max-width:720px;margin:0;opacity:.96}
+a.btn.light{background:#fff;color:#0F766E}a.btn.light:hover{background:#F0FDFA}
+a.btn.ghost{color:#fff;border:1px solid rgba(255,255,255,.7)}a.btn.ghost:hover{background:rgba(255,255,255,.12)}
+.trust{list-style:none;display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:20px 0 0}
+.trust li{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);padding:6px 12px 6px 30px;border-radius:999px;
+font-size:14px;position:relative}
+.trust li::before{content:"";position:absolute;left:12px;top:50%;width:10px;height:6px;border-left:2px solid #fff;
+border-bottom:2px solid #fff;transform:translateY(-70%) rotate(-45deg)}
+.steps{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;padding:0;margin:0 0 20px}
+.steps li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;display:flex;gap:12px;align-items:flex-start}
+.steps .n{flex:none;width:30px;height:30px;border-radius:50%;background:#CCFBF1;color:#115E59;font-weight:700;display:grid;place-items:center}
+.steps b{display:block}.steps span:not(.n){color:var(--muted);font-size:13px}
+.panel{border-radius:14px;box-shadow:0 1px 2px rgba(15,23,42,.04),0 6px 18px rgba(15,23,42,.05)}
+.panel.feature{border:2px solid #5EEAD4;padding:22px 24px}
+.drop{border:2px dashed #CBD5E1;border-radius:12px;padding:12px 14px;background:#F8FAFC}.drop:hover{border-color:#14B8A6}
+.drop label{margin-top:0}input[type=file]{font:inherit;max-width:100%}
+h2.section{font-size:19px;color:var(--ink);margin:28px 0 12px}
+@media (max-width:640px){.hero2{padding:26px 20px}.hero2 h1{font-size:28px}.brand small{display:none}}
 """
 
 JS = """
@@ -204,31 +227,44 @@ BillRight never sends anything: approved letters go to a folder for you to send.
                      if own else """<div class="banner info">No bill files yet. Copy the template into <code>my-bills/</code>,
 fill it in from your paper bill and EOB (see the guide in <code>templates/OWN-BILL-GUIDE.md</code>), then reload this page.</div>""")
         notice_html = f'<div class="banner ok">{esc(notice)}</div>' if notice else ""
-        body = f"""{notice_html}<section class="hero"><h1>Is your medical bill right?</h1>
-<p>BillRight compares each line of a provider's bill with your insurer's Explanation of Benefits, flags possible overcharges with the
-arithmetic shown, and drafts a dispute letter. <b>You approve every letter</b>, and BillRight never sends anything.</p></section>
-<div class="grid">
-<form class="panel" method="post" action="/run" data-busy><h2>Try a synthetic case</h2>
-<p class="sub">Made-up bills with planted errors. Safe to explore.</p>{self.csrf()}<input type="hidden" name="source" value="case">
-<label for="case">Case</label><select id="case" name="path">{cases}</select>{deciders('case')}
-<div class="actions"><button class="primary" type="submit">Check this bill</button><span class="spinner" aria-hidden="true"></span>
-<span class="busy-msg status" data-msg="Checking… the local AI can take about a minute."></span></div></form>
-<form class="panel" method="post" action="/run" data-busy><h2>Check my own bill</h2>
-<p class="sub">Your file stays in <code>my-bills/</code> on this computer. It is never committed or uploaded.</p>
-{self.csrf()}<input type="hidden" name="source" value="mine">{own_panel}</form>
-</div>
-<form class="panel" style="margin-top:16px" method="post" action="/upload" enctype="multipart/form-data" data-busy>
-<h2>Upload your bill and EOB</h2><p class="sub">The local AI reads them and fills in the lines. You check every number before anything is audited.
-Text PDFs, .txt, or a template .csv. Photos and scanned images are not supported. Files stay in <code>my-bills/</code>.</p>
+        body = f"""{notice_html}<section class="hero2">
+<p class="eyebrow">Private · runs on this computer · free</p>
+<h1>Is your medical bill right?</h1>
+<p class="lead">Upload your itemized bill and your insurer's Explanation of Benefits. BillRight checks every line, shows the arithmetic,
+and drafts a dispute letter. <b>You approve every letter</b>, and nothing is ever sent for you.</p>
+<div class="actions"><a class="btn light" href="#upload">Upload my bill</a><a class="btn ghost" href="#try">Try a sample bill</a></div>
+<ul class="trust"><li>Stays on your laptop</li><li>Every amount checked by arithmetic</li><li>Nothing happens without your approval</li></ul>
+</section>
+<ol class="steps" aria-label="How it works">
+<li><span class="n">1</span><div><b>Upload</b><span>Your bill and EOB, as text PDFs</span></div></li>
+<li><span class="n">2</span><div><b>AI reads</b><span>The local AI fills in the lines</span></div></li>
+<li><span class="n">3</span><div><b>You confirm</b><span>Check every number against your paper</span></div></li>
+<li><span class="n">4</span><div><b>Audit and letter</b><span>Possible issues, next steps, a letter you approve</span></div></li>
+</ol>
+<form id="upload" class="panel feature" method="post" action="/upload" enctype="multipart/form-data" data-busy>
+<h2>Upload your bill and EOB</h2><p class="sub">Text PDFs, .txt, or the template .csv. Files stay in <code>my-bills/</code> on this computer.
+Photos and scanned images are not supported.</p>
 {self.csrf()}<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
-<div><label for="bill">Itemized bill</label><input id="bill" type="file" name="bill" accept=".pdf,.txt,.csv" required></div>
-<div><label for="eob">Explanation of Benefits (optional if in the same file)</label><input id="eob" type="file" name="eob" accept=".pdf,.txt,.csv"></div></div>
+<div class="drop"><label for="bill">Itemized bill</label><input id="bill" type="file" name="bill" accept=".pdf,.txt,.csv" required></div>
+<div class="drop"><label for="eob">Explanation of Benefits <span class="note">(optional if in the same file)</span></label><input id="eob" type="file" name="eob" accept=".pdf,.txt,.csv"></div></div>
 <div class="actions"><button class="primary" type="submit" {'' if ready else 'disabled'}>Scan with the local AI</button>
 <span class="spinner" aria-hidden="true"></span><span class="busy-msg status" data-msg="Reading your documents… this can take a minute."></span>
+<span class="status">Local AI {local_status}</span>
 {'' if ready else '<span class="status">Start Ollama to scan PDFs. A template .csv works with the button below.</span>'}</div>
 {'' if ready else '<div class="actions"><button class="secondary" type="submit" formaction="/upload?csv_only=1">Upload a template .csv (no AI)</button></div>'}</form>
+<h2 class="section" id="try">Or try it without your own documents</h2>
+<div class="grid">
+<form class="panel" method="post" action="/run" data-busy><h2>Try a sample bill</h2>
+<p class="sub">Made-up bills with planted errors. Safe to explore.</p>{self.csrf()}<input type="hidden" name="source" value="case">
+<label for="case">Sample case</label><select id="case" name="path">{cases}</select>{deciders('case')}
+<div class="actions"><button class="primary" type="submit">Check this bill</button><span class="spinner" aria-hidden="true"></span>
+<span class="busy-msg status" data-msg="Checking… the local AI can take about a minute."></span></div></form>
+<form class="panel" method="post" action="/run" data-busy><h2>Check a bill you typed in</h2>
+<p class="sub">A filled-in template .csv in <code>my-bills/</code>. Never committed or uploaded.</p>
+{self.csrf()}<input type="hidden" name="source" value="mine">{own_panel}</form>
+</div>
 <form method="post" action="/mine/sample" style="margin-top:12px">{self.csrf()}
-<button class="secondary" type="submit">Put a synthetic sample into my-bills/ to try the own-bill flow</button></form>
+<button class="secondary" type="submit">Put a synthetic sample into my-bills/ to try this</button></form>
 {self.recent_runs()}"""
         return self.page("Check a bill", body)
 

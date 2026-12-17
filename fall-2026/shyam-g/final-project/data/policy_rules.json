@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "note": "Discrepancy rules the agent may flag. flag_issue rejects any rule not listed here. 'precedence' resolves a line that fits more than one rule: the lowest number wins. Amounts are what the patient may have been overcharged, computed by code.",
+  "rules": [
+    {
+      "id": "duplicate_charge",
+      "precedence": 1,
+      "description": "A bill line repeats another bill line (same date, code, units and charge), but the EOB has only one matching line.",
+      "amount": "the duplicate line's patient amount due"
+    },
+    {
+      "id": "not_on_eob",
+      "precedence": 2,
+      "description": "A bill line has no EOB line with the same date and code, so the insurer never processed it.",
+      "amount": "the line's patient amount due"
+    },
+    {
+      "id": "units_mismatch",
+      "precedence": 3,
+      "description": "A bill line has more units than the matching EOB line. Checked before the two rules below, because the extra unit is the more specific cause of the higher amount due.",
+      "amount": "patient amount due minus EOB patient responsibility"
+    },
+    {
+      "id": "possible_surprise_bill",
+      "precedence": 4,
+      "description": "An out-of-network emergency line asks the patient for more than the EOB's patient responsibility. Wording must be 'possible issue, worth asking about'. Never 'illegal'.",
+      "amount": "patient amount due minus EOB patient responsibility"
+    },
+    {
+      "id": "balance_billing",
+      "precedence": 5,
+      "description": "A bill line asks the patient for more than the EOB's patient responsibility for that line.",
+      "amount": "patient amount due minus EOB patient responsibility"
+    },
+    {
+      "id": "total_mismatch",
+      "precedence": 6,
+      "description": "The bill's stated total due differs from the sum of its line amounts due.",
+      "amount": "stated total minus the sum of line amounts due"
+    }
+  ]
+}

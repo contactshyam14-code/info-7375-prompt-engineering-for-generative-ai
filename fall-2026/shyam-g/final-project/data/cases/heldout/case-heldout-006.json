@@ -1,0 +1,171 @@
+{
+  "synthetic": true,
+  "case_id": "case-heldout-006",
+  "split": "heldout",
+  "generator": {
+    "script": "scripts/make_cases.py",
+    "version": 1,
+    "seed": "heldout-2026",
+    "min_per_rule": 2
+  },
+  "patient": {
+    "name": "Sam Okafor (fictional)"
+  },
+  "bill": {
+    "provider": "Example Community Hospital (fictional)",
+    "statement_date": "2026-11-13",
+    "lines": [
+      {
+        "line_id": "B1",
+        "date": "2026-10-13",
+        "code": "SYN-0402",
+        "description": "Ankle or wrist X-ray",
+        "units": 1,
+        "charge": "314.00",
+        "patient_amount_due": "227.52",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B2",
+        "date": "2026-10-13",
+        "code": "SYN-0602",
+        "description": "Injection of medication",
+        "units": 3,
+        "charge": "147.00",
+        "patient_amount_due": "28.58",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B3",
+        "date": "2026-10-13",
+        "code": "SYN-0501",
+        "description": "Electrocardiogram (heart rhythm test)",
+        "units": 1,
+        "charge": "235.00",
+        "patient_amount_due": "169.20",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B4",
+        "date": "2026-10-13",
+        "code": "SYN-0701",
+        "description": "Stitches - simple wound repair",
+        "units": 1,
+        "charge": "632.00",
+        "patient_amount_due": "120.77",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B5",
+        "date": "2026-10-13",
+        "code": "SYN-0702",
+        "description": "Splint application",
+        "units": 2,
+        "charge": "428.00",
+        "patient_amount_due": "49.95",
+        "place_of_service": "emergency department",
+        "note": ""
+      }
+    ],
+    "stated_total_due": "596.02"
+  },
+  "eob": {
+    "insurer": "Example Mutual Insurance (fictional)",
+    "claim_ref": "SYN-CLM-27133",
+    "lines": [
+      {
+        "line_id": "E1",
+        "date": "2026-10-13",
+        "code": "SYN-0702",
+        "units": 2,
+        "billed": "428.00",
+        "allowed": "166.49",
+        "plan_paid": "116.54",
+        "patient_responsibility": "49.95",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E2",
+        "date": "2026-10-13",
+        "code": "SYN-0402",
+        "units": 1,
+        "billed": "314.00",
+        "allowed": "144.13",
+        "plan_paid": "86.48",
+        "patient_responsibility": "57.65",
+        "network": "out-of-network"
+      },
+      {
+        "line_id": "E3",
+        "date": "2026-10-13",
+        "code": "SYN-0602",
+        "units": 3,
+        "billed": "147.00",
+        "allowed": "71.44",
+        "plan_paid": "42.86",
+        "patient_responsibility": "28.58",
+        "network": "out-of-network"
+      },
+      {
+        "line_id": "E4",
+        "date": "2026-10-13",
+        "code": "SYN-0501",
+        "units": 1,
+        "billed": "235.00",
+        "allowed": "94.00",
+        "plan_paid": "65.80",
+        "patient_responsibility": "28.20",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E5",
+        "date": "2026-10-13",
+        "code": "SYN-0701",
+        "units": 1,
+        "billed": "632.00",
+        "allowed": "402.58",
+        "plan_paid": "281.81",
+        "patient_responsibility": "120.77",
+        "network": "in-network"
+      }
+    ],
+    "total_patient_responsibility": "285.15"
+  },
+  "expected": {
+    "issues": [
+      {
+        "rule": "possible_surprise_bill",
+        "bill_lines": [
+          "B1"
+        ],
+        "eob_lines": [
+          "E2"
+        ],
+        "amount": "169.87"
+      },
+      {
+        "rule": "balance_billing",
+        "bill_lines": [
+          "B3"
+        ],
+        "eob_lines": [
+          "E4"
+        ],
+        "amount": "141.00"
+      }
+    ],
+    "total_overcharge": "310.87",
+    "clean_bill_lines": [
+      "B2",
+      "B4",
+      "B5"
+    ]
+  },
+  "generation_notes": {
+    "distractors": []
+  }
+}

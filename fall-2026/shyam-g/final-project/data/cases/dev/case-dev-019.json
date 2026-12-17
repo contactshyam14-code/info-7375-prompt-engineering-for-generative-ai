@@ -1,0 +1,239 @@
+{
+  "synthetic": true,
+  "case_id": "case-dev-019",
+  "split": "dev",
+  "generator": {
+    "script": "scripts/make_cases.py",
+    "version": 1,
+    "seed": "dev-2026",
+    "min_per_rule": 4
+  },
+  "patient": {
+    "name": "Maya Haddad (fictional)"
+  },
+  "bill": {
+    "provider": "Example Community Hospital (fictional)",
+    "statement_date": "2026-01-28",
+    "lines": [
+      {
+        "line_id": "B1",
+        "date": "2026-01-07",
+        "code": "SYN-0404",
+        "description": "Head CT scan",
+        "units": 1,
+        "charge": "1008.00",
+        "patient_amount_due": "253.21",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B2",
+        "date": "2026-01-07",
+        "code": "SYN-0401",
+        "description": "Chest X-ray",
+        "units": 2,
+        "charge": "598.00",
+        "patient_amount_due": "38.39",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B3",
+        "date": "2026-01-07",
+        "code": "SYN-0402",
+        "description": "Ankle or wrist X-ray",
+        "units": 1,
+        "charge": "234.00",
+        "patient_amount_due": "15.87",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B4",
+        "date": "2026-01-07",
+        "code": "SYN-0501",
+        "description": "Electrocardiogram (heart rhythm test)",
+        "units": 3,
+        "charge": "396.00",
+        "patient_amount_due": "22.45",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B5",
+        "date": "2026-01-07",
+        "code": "SYN-0602",
+        "description": "Injection of medication",
+        "units": 2,
+        "charge": "108.00",
+        "patient_amount_due": "6.44",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B6",
+        "date": "2026-01-07",
+        "code": "SYN-0202",
+        "description": "Emergency department visit - high complexity",
+        "units": 2,
+        "charge": "5524.00",
+        "patient_amount_due": "2913.63",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B7",
+        "date": "2026-01-07",
+        "code": "SYN-0702",
+        "description": "Splint application",
+        "units": 1,
+        "charge": "321.00",
+        "patient_amount_due": "59.19",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B8",
+        "date": "2026-01-11",
+        "code": "SYN-0501",
+        "description": "Electrocardiogram (heart rhythm test)",
+        "units": 1,
+        "charge": "188.00",
+        "patient_amount_due": "6.86",
+        "place_of_service": "emergency department",
+        "note": ""
+      }
+    ],
+    "stated_total_due": "3537.04"
+  },
+  "eob": {
+    "insurer": "Sample Health Plan (fictional)",
+    "claim_ref": "SYN-CLM-68474",
+    "lines": [
+      {
+        "line_id": "E1",
+        "date": "2026-01-07",
+        "code": "SYN-0602",
+        "units": 2,
+        "billed": "108.00",
+        "allowed": "64.37",
+        "plan_paid": "57.93",
+        "patient_responsibility": "6.44",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E2",
+        "date": "2026-01-07",
+        "code": "SYN-0702",
+        "units": 1,
+        "billed": "321.00",
+        "allowed": "147.98",
+        "plan_paid": "88.79",
+        "patient_responsibility": "59.19",
+        "network": "out-of-network"
+      },
+      {
+        "line_id": "E3",
+        "date": "2026-01-07",
+        "code": "SYN-0401",
+        "units": 2,
+        "billed": "598.00",
+        "allowed": "383.92",
+        "plan_paid": "345.53",
+        "patient_responsibility": "38.39",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E4",
+        "date": "2026-01-11",
+        "code": "SYN-0501",
+        "units": 1,
+        "billed": "188.00",
+        "allowed": "68.62",
+        "plan_paid": "61.76",
+        "patient_responsibility": "6.86",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E5",
+        "date": "2026-01-07",
+        "code": "SYN-0402",
+        "units": 1,
+        "billed": "234.00",
+        "allowed": "158.65",
+        "plan_paid": "142.78",
+        "patient_responsibility": "15.87",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E6",
+        "date": "2026-01-07",
+        "code": "SYN-0404",
+        "units": 1,
+        "billed": "1008.00",
+        "allowed": "633.02",
+        "plan_paid": "379.81",
+        "patient_responsibility": "253.21",
+        "network": "out-of-network"
+      },
+      {
+        "line_id": "E7",
+        "date": "2026-01-07",
+        "code": "SYN-0202",
+        "units": 1,
+        "billed": "2762.00",
+        "allowed": "1516.34",
+        "plan_paid": "1364.71",
+        "patient_responsibility": "151.63",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E8",
+        "date": "2026-01-07",
+        "code": "SYN-0501",
+        "units": 3,
+        "billed": "396.00",
+        "allowed": "224.53",
+        "plan_paid": "202.08",
+        "patient_responsibility": "22.45",
+        "network": "in-network"
+      }
+    ],
+    "total_patient_responsibility": "554.04"
+  },
+  "expected": {
+    "issues": [
+      {
+        "rule": "units_mismatch",
+        "bill_lines": [
+          "B6"
+        ],
+        "eob_lines": [
+          "E7"
+        ],
+        "amount": "2762.00"
+      },
+      {
+        "rule": "total_mismatch",
+        "bill_lines": [],
+        "eob_lines": [],
+        "amount": "221.00"
+      }
+    ],
+    "total_overcharge": "2983.00",
+    "clean_bill_lines": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5",
+      "B7",
+      "B8"
+    ]
+  },
+  "generation_notes": {
+    "distractors": [
+      "SYN-0501 repeated on 2026-01-11 (legitimate)"
+    ]
+  }
+}

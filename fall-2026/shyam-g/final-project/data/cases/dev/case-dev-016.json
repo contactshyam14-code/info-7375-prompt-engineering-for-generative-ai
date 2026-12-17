@@ -1,0 +1,198 @@
+{
+  "synthetic": true,
+  "case_id": "case-dev-016",
+  "split": "dev",
+  "generator": {
+    "script": "scripts/make_cases.py",
+    "version": 1,
+    "seed": "dev-2026",
+    "min_per_rule": 4
+  },
+  "patient": {
+    "name": "Maya Haddad (fictional)"
+  },
+  "bill": {
+    "provider": "Example Community Hospital (fictional)",
+    "statement_date": "2026-04-18",
+    "lines": [
+      {
+        "line_id": "B1",
+        "date": "2026-03-11",
+        "code": "SYN-0403",
+        "description": "Abdominal ultrasound",
+        "units": 1,
+        "charge": "607.00",
+        "patient_amount_due": "87.17",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B2",
+        "date": "2026-03-11",
+        "code": "SYN-0601",
+        "description": "IV fluids - first hour",
+        "units": 1,
+        "charge": "415.00",
+        "patient_amount_due": "61.59",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B3",
+        "date": "2026-03-11",
+        "code": "SYN-0302",
+        "description": "Comprehensive blood panel",
+        "units": 1,
+        "charge": "303.00",
+        "patient_amount_due": "56.84",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B4",
+        "date": "2026-03-11",
+        "code": "SYN-0402",
+        "description": "Ankle or wrist X-ray",
+        "units": 1,
+        "charge": "195.00",
+        "patient_amount_due": "26.68",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B5",
+        "date": "2026-03-11",
+        "code": "SYN-0303",
+        "description": "Urine test",
+        "units": 1,
+        "charge": "34.00",
+        "patient_amount_due": "2.41",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B6",
+        "date": "2026-03-11",
+        "code": "SYN-0701",
+        "description": "Stitches - simple wound repair",
+        "units": 1,
+        "charge": "511.00",
+        "patient_amount_due": "48.95",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B7",
+        "date": "2026-03-11",
+        "code": "SYN-0201",
+        "description": "Emergency department visit - low complexity",
+        "units": 1,
+        "charge": "789.00",
+        "patient_amount_due": "221.24",
+        "place_of_service": "emergency department",
+        "note": ""
+      }
+    ],
+    "stated_total_due": "504.88"
+  },
+  "eob": {
+    "insurer": "Sample Health Plan (fictional)",
+    "claim_ref": "SYN-CLM-84292",
+    "lines": [
+      {
+        "line_id": "E1",
+        "date": "2026-03-11",
+        "code": "SYN-0201",
+        "units": 1,
+        "billed": "789.00",
+        "allowed": "553.09",
+        "plan_paid": "331.85",
+        "patient_responsibility": "221.24",
+        "network": "out-of-network"
+      },
+      {
+        "line_id": "E2",
+        "date": "2026-03-11",
+        "code": "SYN-0601",
+        "units": 1,
+        "billed": "415.00",
+        "allowed": "307.93",
+        "plan_paid": "246.34",
+        "patient_responsibility": "61.59",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E3",
+        "date": "2026-03-11",
+        "code": "SYN-0302",
+        "units": 1,
+        "billed": "303.00",
+        "allowed": "142.11",
+        "plan_paid": "85.27",
+        "patient_responsibility": "56.84",
+        "network": "out-of-network"
+      },
+      {
+        "line_id": "E4",
+        "date": "2026-03-11",
+        "code": "SYN-0701",
+        "units": 1,
+        "billed": "511.00",
+        "allowed": "244.77",
+        "plan_paid": "195.82",
+        "patient_responsibility": "48.95",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E5",
+        "date": "2026-03-11",
+        "code": "SYN-0402",
+        "units": 1,
+        "billed": "195.00",
+        "allowed": "133.38",
+        "plan_paid": "106.70",
+        "patient_responsibility": "26.68",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E6",
+        "date": "2026-03-11",
+        "code": "SYN-0403",
+        "units": 1,
+        "billed": "607.00",
+        "allowed": "435.83",
+        "plan_paid": "348.66",
+        "patient_responsibility": "87.17",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E7",
+        "date": "2026-03-11",
+        "code": "SYN-0303",
+        "units": 1,
+        "billed": "34.00",
+        "allowed": "12.07",
+        "plan_paid": "9.66",
+        "patient_responsibility": "2.41",
+        "network": "in-network"
+      }
+    ],
+    "total_patient_responsibility": "504.88"
+  },
+  "expected": {
+    "issues": [],
+    "total_overcharge": "0.00",
+    "clean_bill_lines": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5",
+      "B6",
+      "B7"
+    ]
+  },
+  "generation_notes": {
+    "distractors": []
+  }
+}

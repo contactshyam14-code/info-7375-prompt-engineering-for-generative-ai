@@ -1,0 +1,56 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "final-project\.venv\Scripts\billright.exe\__main__.py", line 7, in <module>
+  File "final-project\billright\cli.py", line 245, in entry
+    sys.exit(main())
+             ^^^^^^
+  File "final-project\billright\cli.py", line 186, in main
+    rep = evaluate.run_eval(a.split, factory, decider_label, settings, mode_label=mode_label, model=model)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "final-project\billright\evaluate.py", line 179, in run_eval
+    r = loop.run(p, decider_factory(case), settings=settings, budget=budget)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "final-project\billright\loop.py", line 121, in run
+    proposal = decider.propose(obs)
+               ^^^^^^^^^^^^^^^^^^^^
+  File "final-project\billright\deciders.py", line 222, in propose
+    response = self.client.send(self.build_request(obs))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "final-project\billright\llm.py", line 131, in send
+    response = self.transport(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "final-project\billright\llm.py", line 83, in send
+    with urlopen(req, timeout=timeout) as resp:  # noqa: S310 - host checked above
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python>\Lib\urllib\request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python>\Lib\urllib\request.py", line 515, in open
+    response = self._open(req, data)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "<python>\Lib\urllib\request.py", line 532, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python>\Lib\urllib\request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "<python>\Lib\urllib\request.py", line 1373, in http_open
+    return self.do_open(http.client.HTTPConnection, req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python>\Lib\urllib\request.py", line 1348, in do_open
+    r = h.getresponse()
+        ^^^^^^^^^^^^^^^
+  File "<python>\Lib\http\client.py", line 1428, in getresponse
+    response.begin()
+  File "<python>\Lib\http\client.py", line 331, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "<python>\Lib\http\client.py", line 292, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python>\Lib\socket.py", line 720, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+TimeoutError: timed out
+exit=1

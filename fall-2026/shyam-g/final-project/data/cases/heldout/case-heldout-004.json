@@ -1,0 +1,191 @@
+{
+  "synthetic": true,
+  "case_id": "case-heldout-004",
+  "split": "heldout",
+  "generator": {
+    "script": "scripts/make_cases.py",
+    "version": 1,
+    "seed": "heldout-2026",
+    "min_per_rule": 2
+  },
+  "patient": {
+    "name": "Lee Morgan (fictional)"
+  },
+  "bill": {
+    "provider": "Example Community Hospital (fictional)",
+    "statement_date": "2026-03-12",
+    "lines": [
+      {
+        "line_id": "B1",
+        "date": "2026-02-05",
+        "code": "SYN-0403",
+        "description": "Abdominal ultrasound",
+        "units": 2,
+        "charge": "1690.00",
+        "patient_amount_due": "956.54",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B2",
+        "date": "2026-02-05",
+        "code": "SYN-0304",
+        "description": "Strep or flu rapid test",
+        "units": 1,
+        "charge": "84.00",
+        "patient_amount_due": "12.90",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B3",
+        "date": "2026-02-05",
+        "code": "SYN-0404",
+        "description": "Head CT scan",
+        "units": 1,
+        "charge": "2674.00",
+        "patient_amount_due": "531.06",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B4",
+        "date": "2026-02-05",
+        "code": "SYN-0501",
+        "description": "Electrocardiogram (heart rhythm test)",
+        "units": 1,
+        "charge": "153.00",
+        "patient_amount_due": "26.72",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B5",
+        "date": "2026-02-05",
+        "code": "SYN-0201",
+        "description": "Emergency department visit - low complexity",
+        "units": 1,
+        "charge": "432.00",
+        "patient_amount_due": "58.06",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B6",
+        "date": "2026-02-05",
+        "code": "SYN-0602",
+        "description": "Injection of medication",
+        "units": 1,
+        "charge": "85.00",
+        "patient_amount_due": "16.18",
+        "place_of_service": "emergency department",
+        "note": ""
+      }
+    ],
+    "stated_total_due": "1681.46"
+  },
+  "eob": {
+    "insurer": "Sample Health Plan (fictional)",
+    "claim_ref": "SYN-CLM-93695",
+    "lines": [
+      {
+        "line_id": "E1",
+        "date": "2026-02-05",
+        "code": "SYN-0501",
+        "units": 1,
+        "billed": "153.00",
+        "allowed": "89.05",
+        "plan_paid": "62.33",
+        "patient_responsibility": "26.72",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E2",
+        "date": "2026-02-05",
+        "code": "SYN-0201",
+        "units": 1,
+        "billed": "432.00",
+        "allowed": "193.54",
+        "plan_paid": "135.48",
+        "patient_responsibility": "58.06",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E3",
+        "date": "2026-02-05",
+        "code": "SYN-0403",
+        "units": 1,
+        "billed": "845.00",
+        "allowed": "371.80",
+        "plan_paid": "260.26",
+        "patient_responsibility": "111.54",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E4",
+        "date": "2026-02-05",
+        "code": "SYN-0304",
+        "units": 1,
+        "billed": "84.00",
+        "allowed": "43.01",
+        "plan_paid": "30.11",
+        "patient_responsibility": "12.90",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E5",
+        "date": "2026-02-05",
+        "code": "SYN-0404",
+        "units": 1,
+        "billed": "2674.00",
+        "allowed": "1770.19",
+        "plan_paid": "1239.13",
+        "patient_responsibility": "531.06",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E6",
+        "date": "2026-02-05",
+        "code": "SYN-0602",
+        "units": 1,
+        "billed": "85.00",
+        "allowed": "40.46",
+        "plan_paid": "24.28",
+        "patient_responsibility": "16.18",
+        "network": "out-of-network"
+      }
+    ],
+    "total_patient_responsibility": "756.46"
+  },
+  "expected": {
+    "issues": [
+      {
+        "rule": "units_mismatch",
+        "bill_lines": [
+          "B1"
+        ],
+        "eob_lines": [
+          "E3"
+        ],
+        "amount": "845.00"
+      },
+      {
+        "rule": "total_mismatch",
+        "bill_lines": [],
+        "eob_lines": [],
+        "amount": "80.00"
+      }
+    ],
+    "total_overcharge": "925.00",
+    "clean_bill_lines": [
+      "B2",
+      "B3",
+      "B4",
+      "B5",
+      "B6"
+    ]
+  },
+  "generation_notes": {
+    "distractors": []
+  }
+}

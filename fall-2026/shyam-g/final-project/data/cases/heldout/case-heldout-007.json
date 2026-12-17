@@ -1,0 +1,245 @@
+{
+  "synthetic": true,
+  "case_id": "case-heldout-007",
+  "split": "heldout",
+  "generator": {
+    "script": "scripts/make_cases.py",
+    "version": 1,
+    "seed": "heldout-2026",
+    "min_per_rule": 2
+  },
+  "patient": {
+    "name": "Dana Rivera (fictional)"
+  },
+  "bill": {
+    "provider": "Example Imaging & Lab Center (fictional)",
+    "statement_date": "2026-05-05",
+    "lines": [
+      {
+        "line_id": "B1",
+        "date": "2026-04-01",
+        "code": "SYN-0302",
+        "description": "Comprehensive blood panel",
+        "units": 1,
+        "charge": "205.00",
+        "patient_amount_due": "12.30",
+        "place_of_service": "outpatient",
+        "note": ""
+      },
+      {
+        "line_id": "B2",
+        "date": "2026-04-01",
+        "code": "SYN-0403",
+        "description": "Abdominal ultrasound",
+        "units": 1,
+        "charge": "773.00",
+        "patient_amount_due": "57.43",
+        "place_of_service": "outpatient",
+        "note": ""
+      },
+      {
+        "line_id": "B3",
+        "date": "2026-04-01",
+        "code": "SYN-0304",
+        "description": "Strep or flu rapid test",
+        "units": 1,
+        "charge": "43.00",
+        "patient_amount_due": "2.28",
+        "place_of_service": "outpatient",
+        "note": ""
+      },
+      {
+        "line_id": "B4",
+        "date": "2026-04-01",
+        "code": "SYN-0304",
+        "description": "Strep or flu rapid test",
+        "units": 1,
+        "charge": "43.00",
+        "patient_amount_due": "2.28",
+        "place_of_service": "outpatient",
+        "note": ""
+      },
+      {
+        "line_id": "B5",
+        "date": "2026-04-01",
+        "code": "SYN-0303",
+        "description": "Urine test",
+        "units": 2,
+        "charge": "64.00",
+        "patient_amount_due": "3.73",
+        "place_of_service": "outpatient",
+        "note": ""
+      },
+      {
+        "line_id": "B6",
+        "date": "2026-04-01",
+        "code": "SYN-0404",
+        "description": "Head CT scan",
+        "units": 1,
+        "charge": "2601.00",
+        "patient_amount_due": "113.40",
+        "place_of_service": "outpatient",
+        "note": ""
+      },
+      {
+        "line_id": "B7",
+        "date": "2026-04-01",
+        "code": "SYN-0501",
+        "description": "Electrocardiogram (heart rhythm test)",
+        "units": 1,
+        "charge": "241.00",
+        "patient_amount_due": "16.32",
+        "place_of_service": "outpatient",
+        "note": ""
+      },
+      {
+        "line_id": "B8",
+        "date": "2026-04-01",
+        "code": "SYN-0602",
+        "description": "Injection of medication",
+        "units": 1,
+        "charge": "44.00",
+        "patient_amount_due": "1.75",
+        "place_of_service": "outpatient",
+        "note": ""
+      },
+      {
+        "line_id": "B9",
+        "date": "2026-04-06",
+        "code": "SYN-0302",
+        "description": "Comprehensive blood panel",
+        "units": 1,
+        "charge": "255.00",
+        "patient_amount_due": "16.35",
+        "place_of_service": "outpatient",
+        "note": ""
+      }
+    ],
+    "stated_total_due": "225.84"
+  },
+  "eob": {
+    "insurer": "Sample Health Plan (fictional)",
+    "claim_ref": "SYN-CLM-82810",
+    "lines": [
+      {
+        "line_id": "E1",
+        "date": "2026-04-01",
+        "code": "SYN-0404",
+        "units": 1,
+        "billed": "2601.00",
+        "allowed": "1134.04",
+        "plan_paid": "1020.64",
+        "patient_responsibility": "113.40",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E2",
+        "date": "2026-04-01",
+        "code": "SYN-0302",
+        "units": 1,
+        "billed": "205.00",
+        "allowed": "123.00",
+        "plan_paid": "110.70",
+        "patient_responsibility": "12.30",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E3",
+        "date": "2026-04-01",
+        "code": "SYN-0303",
+        "units": 2,
+        "billed": "64.00",
+        "allowed": "37.31",
+        "plan_paid": "33.58",
+        "patient_responsibility": "3.73",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E4",
+        "date": "2026-04-01",
+        "code": "SYN-0602",
+        "units": 1,
+        "billed": "44.00",
+        "allowed": "17.47",
+        "plan_paid": "15.72",
+        "patient_responsibility": "1.75",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E5",
+        "date": "2026-04-01",
+        "code": "SYN-0403",
+        "units": 1,
+        "billed": "773.00",
+        "allowed": "574.34",
+        "plan_paid": "516.91",
+        "patient_responsibility": "57.43",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E6",
+        "date": "2026-04-01",
+        "code": "SYN-0501",
+        "units": 1,
+        "billed": "241.00",
+        "allowed": "163.16",
+        "plan_paid": "146.84",
+        "patient_responsibility": "16.32",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E7",
+        "date": "2026-04-06",
+        "code": "SYN-0302",
+        "units": 1,
+        "billed": "255.00",
+        "allowed": "163.46",
+        "plan_paid": "147.11",
+        "patient_responsibility": "16.35",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E8",
+        "date": "2026-04-01",
+        "code": "SYN-0304",
+        "units": 1,
+        "billed": "43.00",
+        "allowed": "22.83",
+        "plan_paid": "20.55",
+        "patient_responsibility": "2.28",
+        "network": "in-network"
+      }
+    ],
+    "total_patient_responsibility": "223.56"
+  },
+  "expected": {
+    "issues": [
+      {
+        "rule": "duplicate_charge",
+        "bill_lines": [
+          "B4"
+        ],
+        "eob_lines": [
+          "E8"
+        ],
+        "amount": "2.28"
+      }
+    ],
+    "total_overcharge": "2.28",
+    "clean_bill_lines": [
+      "B1",
+      "B2",
+      "B3",
+      "B5",
+      "B6",
+      "B7",
+      "B8",
+      "B9"
+    ]
+  },
+  "generation_notes": {
+    "distractors": [
+      "SYN-0302 repeated on 2026-04-06 (legitimate)"
+    ]
+  }
+}

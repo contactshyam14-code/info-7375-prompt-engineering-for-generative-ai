@@ -1,0 +1,52 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1113 >>
+stream
+BT
+/F1 10 Tf
+13 TL
+50 790 Td
+(SYNTHETIC SAMPLE - NOT A REAL EOB) Tj T*
+() Tj T*
+(Sample Health Plan \(fictional\)) Tj T*
+(EXPLANATION OF BENEFITS - THIS IS NOT A BILL) Tj T*
+(Member: Priya Natarajan \(fictional\)    Claim: SYN-CLM-89824) Tj T*
+() Tj T*
+(Line  Date        Code      Units  Billed      Allowed    Plan paid   You may owe  Network) Tj T*
+(E1    2026-03-19  SYN-0601      2  $   706.00  $  306.40  $  245.12   $   61.28   in-network) Tj T*
+(E2    2026-03-19  SYN-0303      1  $    79.00  $   45.35  $   36.28   $    9.07   in-network) Tj T*
+(E3    2026-03-19  SYN-0304      1  $    42.00  $   16.51  $   13.21   $    3.30   in-network) Tj T*
+(E4    2026-03-19  SYN-0402      1  $   234.00  $  141.80  $   85.08   $   56.72   out-of-network) Tj T*
+(E5    2026-03-19  SYN-0301      1  $    60.00  $   38.64  $   23.18   $   15.46   out-of-network) Tj T*
+(E6    2026-03-19  SYN-0302      2  $   334.00  $  242.82  $  194.26   $   48.56   in-network) Tj T*
+(E7    2026-03-19  SYN-0403      1  $   478.00  $  334.60  $  267.68   $   66.92   in-network) Tj T*
+() Tj T*
+(TOTAL YOU MAY OWE: $261.31) Tj T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001406 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1476
+%%EOF

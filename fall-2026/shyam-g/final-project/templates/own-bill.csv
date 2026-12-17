@@ -1,0 +1,2 @@
+source,line_ref,date,code,description,units,amount_charged,allowed,plan_paid,you_owe,network,place_of_service,note
+bill,EXAMPLE,2026-03-02,SYN-0301,Basic blood panel,1,120.00,,,24.00,,office,This row is an example - delete it

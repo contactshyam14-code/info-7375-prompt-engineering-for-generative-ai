@@ -1,0 +1,4 @@
+platform win32 -- Python 3.12.5, pytest-9.2.0, pluggy-1.7.0 -- final-project\.venv\Scripts\python.exe
+tests/test_loop.py::test_a_wrong_claimed_amount_stops_the_run_before_any_gate PASSED [ 50%]
+tests/test_reconcile.py::test_verify_claim_rejects_a_wrong_amount PASSED [100%]
+====================== 2 passed, 19 deselected in 2.14s =======================

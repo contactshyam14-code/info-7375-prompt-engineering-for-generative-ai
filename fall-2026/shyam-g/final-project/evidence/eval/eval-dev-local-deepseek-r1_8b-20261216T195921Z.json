@@ -1,0 +1,708 @@
+{
+  "split": "dev",
+  "decider": "local-deepseek-r1_8b",
+  "cases": 20,
+  "run_at": "2026-12-16T19:59:21+00:00",
+  "mode": "replay",
+  "model": "deepseek-r1:8b",
+  "seal": "not required (dev split)",
+  "recall": {
+    "found": 0,
+    "planted": 24,
+    "rate": 0.0,
+    "wilson_95": [
+      0.0,
+      0.138
+    ]
+  },
+  "false_flags": {
+    "lines": 0,
+    "lines_checked": 138,
+    "per_case": 0.0,
+    "rate_per_line": 0.0,
+    "wilson_95": [
+      0.0,
+      0.0271
+    ]
+  },
+  "complete": {
+    "cases": 0,
+    "of": 20,
+    "wilson_95": [
+      0.0,
+      0.1611
+    ]
+  },
+  "exits": {
+    "no_recording": 16,
+    "loop_detected": 4
+  },
+  "per_rule": {
+    "balance_billing": {
+      "found": 0,
+      "planted": 4
+    },
+    "duplicate_charge": {
+      "found": 0,
+      "planted": 4
+    },
+    "not_on_eob": {
+      "found": 0,
+      "planted": 4
+    },
+    "possible_surprise_bill": {
+      "found": 0,
+      "planted": 4
+    },
+    "total_mismatch": {
+      "found": 0,
+      "planted": 4
+    },
+    "units_mismatch": {
+      "found": 0,
+      "planted": 4
+    }
+  },
+  "claims_refused_by_arithmetic": {
+    "cases": 0,
+    "kinds": {}
+  },
+  "disagreements": 0,
+  "tokens": 63943,
+  "seconds_per_case": {
+    "mean": 0.0,
+    "median": 0.0,
+    "max": 0.0
+  },
+  "targets": {
+    "recall_min": 0.8,
+    "false_flags_per_case_max": 1.0
+  },
+  "meets_targets": false,
+  "rows": [
+    {
+      "case_id": "case-dev-001",
+      "exit": "no_recording",
+      "reason": "no recorded response for this request in deepseek-r1_8b/case-dev-001.jsonl; record one with --live --record",
+      "steps": 2,
+      "tokens": 3551,
+      "seconds": 0.015,
+      "expected": 2,
+      "found_correct": 0,
+      "missed": [
+        [
+          "duplicate_charge",
+          [
+            "B3"
+          ],
+          "61.28"
+        ],
+        [
+          "possible_surprise_bill",
+          [
+            "B7"
+          ],
+          "92.20"
+        ]
+      ],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 9,
+      "disagreements": [],
+      "run_dir": "20261216T195920Z-case-dev-001-94b5db",
+      "per_rule": [
+        [
+          "possible_surprise_bill",
+          false
+        ],
+        [
+          "duplicate_charge",
+          false
+        ]
+      ]
+    },
+    {
+      "case_id": "case-dev-002",
+      "exit": "loop_detected",
+      "reason": "__bad_arguments__ proposed 3 times in a row",
+      "steps": 3,
+      "tokens": 4594,
+      "seconds": 0.0,
+      "expected": 0,
+      "found_correct": 0,
+      "missed": [],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 6,
+      "disagreements": [],
+      "run_dir": "20261216T195920Z-case-dev-002-5751ac",
+      "per_rule": []
+    },
+    {
+      "case_id": "case-dev-003",
+      "exit": "no_recording",
+      "reason": "no recorded response for this request in deepseek-r1_8b/case-dev-003.jsonl; record one with --live --record",
+      "steps": 3,
+      "tokens": 4921,
+      "seconds": 0.0,
+      "expected": 1,
+      "found_correct": 0,
+      "missed": [
+        [
+          "possible_surprise_bill",
+          [
+            "B2"
+          ],
+          "26.50"
+        ]
+      ],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 8,
+      "disagreements": [],
+      "run_dir": "20261216T195920Z-case-dev-003-76f10c",
+      "per_rule": [
+        [
+          "possible_surprise_bill",
+          false
+        ]
+      ]
+    },
+    {
+      "case_id": "case-dev-004",
+      "exit": "no_recording",
+      "reason": "no recorded response for this request in deepseek-r1_8b/case-dev-004.jsonl; record one with --live --record",
+      "steps": 3,
+      "tokens": 4839,
+      "seconds": 0.0,
+      "expected": 0,
+      "found_correct": 0,
+      "missed": [],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 6,
+      "disagreements": [],
+      "run_dir": "20261216T195920Z-case-dev-004-70aa82",
+      "per_rule": []
+    },
+    {
+      "case_id": "case-dev-005",
+      "exit": "no_recording",
+      "reason": "no recorded response for this request in deepseek-r1_8b/case-dev-005.jsonl; record one with --live --record",
+      "steps": 3,
+      "tokens": 4904,
+      "seconds": 0.016,
+      "expected": 0,
+      "found_correct": 0,
+      "missed": [],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 7,
+      "disagreements": [],
+      "run_dir": "20261216T195920Z-case-dev-005-96e571",
+      "per_rule": []
+    },
+    {
+      "case_id": "case-dev-006",
+      "exit": "loop_detected",
+      "reason": "__bad_arguments__ proposed 3 times in a row",
+      "steps": 3,
+      "tokens": 4705,
+      "seconds": 0.0,
+      "expected": 2,
+      "found_correct": 0,
+      "missed": [
+        [
+          "duplicate_charge",
+          [
+            "B2"
+          ],
+          "11.94"
+        ],
+        [
+          "total_mismatch",
+          [],
+          "108.00"
+        ]
+      ],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 5,
+      "disagreements": [],
+      "run_dir": "20261216T195920Z-case-dev-006-9a0916",
+      "per_rule": [
+        [
+          "duplicate_charge",
+          false
+        ],
+        [
+          "total_mismatch",
+          false
+        ]
+      ]
+    },
+    {
+      "case_id": "case-dev-007",
+      "exit": "loop_detected",
+      "reason": "__bad_arguments__ proposed 3 times in a row",
+      "steps": 3,
+      "tokens": 4407,
+      "seconds": 0.0,
+      "expected": 1,
+      "found_correct": 0,
+      "missed": [
+        [
+          "units_mismatch",
+          [
+            "B2"
+          ],
+          "48.00"
+        ]
+      ],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 8,
+      "disagreements": [],
+      "run_dir": "20261216T195920Z-case-dev-007-5cf7a9",
+      "per_rule": [
+        [
+          "units_mismatch",
+          false
+        ]
+      ]
+    },
+    {
+      "case_id": "case-dev-008",
+      "exit": "loop_detected",
+      "reason": "__bad_arguments__ proposed 3 times in a row",
+      "steps": 3,
+      "tokens": 5001,
+      "seconds": 0.0,
+      "expected": 1,
+      "found_correct": 0,
+      "missed": [
+        [
+          "duplicate_charge",
+          [
+            "B2"
+          ],
+          "8.66"
+        ]
+      ],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 5,
+      "disagreements": [],
+      "run_dir": "20261216T195920Z-case-dev-008-8aceba",
+      "per_rule": [
+        [
+          "duplicate_charge",
+          false
+        ]
+      ]
+    },
+    {
+      "case_id": "case-dev-009",
+      "exit": "no_recording",
+      "reason": "no recorded response for this request in deepseek-r1_8b/case-dev-009.jsonl; record one with --live --record",
+      "steps": 2,
+      "tokens": 3416,
+      "seconds": 0.016,
+      "expected": 2,
+      "found_correct": 0,
+      "missed": [
+        [
+          "possible_surprise_bill",
+          [
+            "B2"
+          ],
+          "172.59"
+        ],
+        [
+          "total_mismatch",
+          [],
+          "27.00"
+        ]
+      ],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 6,
+      "disagreements": [],
+      "run_dir": "20261216T195921Z-case-dev-009-f648a7",
+      "per_rule": [
+        [
+          "total_mismatch",
+          false
+        ],
+        [
+          "possible_surprise_bill",
+          false
+        ]
+      ]
+    },
+    {
+      "case_id": "case-dev-010",
+      "exit": "no_recording",
+      "reason": "no recorded response for this request in deepseek-r1_8b/case-dev-010.jsonl; record one with --live --record",
+      "steps": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "expected": 2,
+      "found_correct": 0,
+      "missed": [
+        [
+          "duplicate_charge",
+          [
+            "B4"
+          ],
+          "43.19"
+        ],
+        [
+          "possible_surprise_bill",
+          [
+            "B1"
+          ],
+          "164.67"
+        ]
+      ],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 8,
+      "disagreements": [],
+      "run_dir": "20261216T195921Z-case-dev-010-4d1cb9",
+      "per_rule": [
+        [
+          "duplicate_charge",
+          false
+        ],
+        [
+          "possible_surprise_bill",
+          false
+        ]
+      ]
+    },
+    {
+      "case_id": "case-dev-011",
+      "exit": "no_recording",
+      "reason": "no recorded response for this request in deepseek-r1_8b/case-dev-011.jsonl; record one with --live --record",
+      "steps": 1,
+      "tokens": 3389,
+      "seconds": 0.0,
+      "expected": 2,
+      "found_correct": 0,
+      "missed": [
+        [
+          "balance_billing",
+          [
+            "B3"
+          ],
+          "115.08"
+        ],
+        [
+          "not_on_eob",
+          [
+            "B4"
+          ],
+          "77.00"
+        ]
+      ],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 5,
+      "disagreements": [],
+      "run_dir": "20261216T195921Z-case-dev-011-3d324d",
+      "per_rule": [
+        [
+          "balance_billing",
+          false
+        ],
+        [
+          "not_on_eob",
+          false
+        ]
+      ]
+    },
+    {
+      "case_id": "case-dev-012",
+      "exit": "no_recording",
+      "reason": "no recorded response for this request in deepseek-r1_8b/case-dev-012.jsonl; record one with --live --record",
+      "steps": 1,
+      "tokens": 3307,
+      "seconds": 0.0,
+      "expected": 2,
+      "found_correct": 0,
+      "missed": [
+        [
+          "balance_billing",
+          [
+            "B7"
+          ],
+          "65.09"
+        ],
+        [
+          "total_mismatch",
+          [],
+          "47.00"
+        ]
+      ],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 8,
+      "disagreements": [],
+      "run_dir": "20261216T195921Z-case-dev-012-eb3bf6",
+      "per_rule": [
+        [
+          "balance_billing",
+          false
+        ],
+        [
+          "total_mismatch",
+          false
+        ]
+      ]
+    },
+    {
+      "case_id": "case-dev-013",
+      "exit": "no_recording",
+      "reason": "no recorded response for this request in deepseek-r1_8b/case-dev-013.jsonl; record one with --live --record",
+      "steps": 1,
+      "tokens": 3042,
+      "seconds": 0.015,
+      "expected": 2,
+      "found_correct": 0,
+      "missed": [
+        [
+          "not_on_eob",
+          [
+            "B6"
+          ],
+          "432.00"
+        ],
+        [
+          "units_mismatch",
+          [
+            "B4"
+          ],
+          "52.00"
+        ]
+      ],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 7,
+      "disagreements": [],
+      "run_dir": "20261216T195921Z-case-dev-013-78acab",
+      "per_rule": [
+        [
+          "units_mismatch",
+          false
+        ],
+        [
+          "not_on_eob",
+          false
+        ]
+      ]
+    },
+    {
+      "case_id": "case-dev-014",
+      "exit": "no_recording",
+      "reason": "no recorded response for this request in deepseek-r1_8b/case-dev-014.jsonl; record one with --live --record",
+      "steps": 1,
+      "tokens": 3371,
+      "seconds": 0.016,
+      "expected": 2,
+      "found_correct": 0,
+      "missed": [
+        [
+          "balance_billing",
+          [
+            "B4"
+          ],
+          "61.40"
+        ],
+        [
+          "not_on_eob",
+          [
+            "B5"
+          ],
+          "231.00"
+        ]
+      ],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 6,
+      "disagreements": [],
+      "run_dir": "20261216T195921Z-case-dev-014-e82088",
+      "per_rule": [
+        [
+          "not_on_eob",
+          false
+        ],
+        [
+          "balance_billing",
+          false
+        ]
+      ]
+    },
+    {
+      "case_id": "case-dev-015",
+      "exit": "no_recording",
+      "reason": "no recorded response for this request in deepseek-r1_8b/case-dev-015.jsonl; record one with --live --record",
+      "steps": 1,
+      "tokens": 3429,
+      "seconds": 0.0,
+      "expected": 2,
+      "found_correct": 0,
+      "missed": [
+        [
+          "not_on_eob",
+          [
+            "B7"
+          ],
+          "1743.00"
+        ],
+        [
+          "units_mismatch",
+          [
+            "B2"
+          ],
+          "45.00"
+        ]
+      ],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 8,
+      "disagreements": [],
+      "run_dir": "20261216T195921Z-case-dev-015-3ac625",
+      "per_rule": [
+        [
+          "units_mismatch",
+          false
+        ],
+        [
+          "not_on_eob",
+          false
+        ]
+      ]
+    },
+    {
+      "case_id": "case-dev-016",
+      "exit": "no_recording",
+      "reason": "no recorded response for this request in deepseek-r1_8b/case-dev-016.jsonl; record one with --live --record",
+      "steps": 1,
+      "tokens": 3243,
+      "seconds": 0.0,
+      "expected": 0,
+      "found_correct": 0,
+      "missed": [],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 8,
+      "disagreements": [],
+      "run_dir": "20261216T195921Z-case-dev-016-289b12",
+      "per_rule": []
+    },
+    {
+      "case_id": "case-dev-017",
+      "exit": "no_recording",
+      "reason": "no recorded response for this request in deepseek-r1_8b/case-dev-017.jsonl; record one with --live --record",
+      "steps": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "expected": 1,
+      "found_correct": 0,
+      "missed": [
+        [
+          "balance_billing",
+          [
+            "B4"
+          ],
+          "350.98"
+        ]
+      ],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 7,
+      "disagreements": [],
+      "run_dir": "20261216T195921Z-case-dev-017-3b91e6",
+      "per_rule": [
+        [
+          "balance_billing",
+          false
+        ]
+      ]
+    },
+    {
+      "case_id": "case-dev-018",
+      "exit": "no_recording",
+      "reason": "no recorded response for this request in deepseek-r1_8b/case-dev-018.jsonl; record one with --live --record",
+      "steps": 0,
+      "tokens": 0,
+      "seconds": 0.016,
+      "expected": 0,
+      "found_correct": 0,
+      "missed": [],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 8,
+      "disagreements": [],
+      "run_dir": "20261216T195921Z-case-dev-018-28fa69",
+      "per_rule": []
+    },
+    {
+      "case_id": "case-dev-019",
+      "exit": "no_recording",
+      "reason": "no recorded response for this request in deepseek-r1_8b/case-dev-019.jsonl; record one with --live --record",
+      "steps": 2,
+      "tokens": 3824,
+      "seconds": 0.015,
+      "expected": 2,
+      "found_correct": 0,
+      "missed": [
+        [
+          "total_mismatch",
+          [],
+          "221.00"
+        ],
+        [
+          "units_mismatch",
+          [
+            "B6"
+          ],
+          "2762.00"
+        ]
+      ],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 9,
+      "disagreements": [],
+      "run_dir": "20261216T195921Z-case-dev-019-2f7bf0",
+      "per_rule": [
+        [
+          "units_mismatch",
+          false
+        ],
+        [
+          "total_mismatch",
+          false
+        ]
+      ]
+    },
+    {
+      "case_id": "case-dev-020",
+      "exit": "no_recording",
+      "reason": "no recorded response for this request in deepseek-r1_8b/case-dev-020.jsonl; record one with --live --record",
+      "steps": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "expected": 0,
+      "found_correct": 0,
+      "missed": [],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 4,
+      "disagreements": [],
+      "run_dir": "20261216T195921Z-case-dev-020-8223a2",
+      "per_rule": []
+    }
+  ]
+}

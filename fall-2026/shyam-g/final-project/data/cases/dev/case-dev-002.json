@@ -1,0 +1,152 @@
+{
+  "synthetic": true,
+  "case_id": "case-dev-002",
+  "split": "dev",
+  "generator": {
+    "script": "scripts/make_cases.py",
+    "version": 1,
+    "seed": "dev-2026",
+    "min_per_rule": 4
+  },
+  "patient": {
+    "name": "Priya Natarajan (fictional)"
+  },
+  "bill": {
+    "provider": "Example Family Clinic (fictional)",
+    "statement_date": "2026-07-03",
+    "lines": [
+      {
+        "line_id": "B1",
+        "date": "2026-05-27",
+        "code": "SYN-0701",
+        "description": "Stitches - simple wound repair",
+        "units": 1,
+        "charge": "751.00",
+        "patient_amount_due": "69.54",
+        "place_of_service": "office",
+        "note": ""
+      },
+      {
+        "line_id": "B2",
+        "date": "2026-05-27",
+        "code": "SYN-0404",
+        "description": "Head CT scan",
+        "units": 1,
+        "charge": "2286.00",
+        "patient_amount_due": "200.71",
+        "place_of_service": "office",
+        "note": ""
+      },
+      {
+        "line_id": "B3",
+        "date": "2026-05-27",
+        "code": "SYN-0301",
+        "description": "Basic blood panel",
+        "units": 1,
+        "charge": "125.00",
+        "patient_amount_due": "15.58",
+        "place_of_service": "office",
+        "note": ""
+      },
+      {
+        "line_id": "B4",
+        "date": "2026-05-27",
+        "code": "SYN-0101",
+        "description": "Office visit - new patient (plain-language description written for this project)",
+        "units": 1,
+        "charge": "151.00",
+        "patient_amount_due": "21.02",
+        "place_of_service": "office",
+        "note": ""
+      },
+      {
+        "line_id": "B5",
+        "date": "2026-05-27",
+        "code": "SYN-0501",
+        "description": "Electrocardiogram (heart rhythm test)",
+        "units": 3,
+        "charge": "729.00",
+        "patient_amount_due": "85.15",
+        "place_of_service": "office",
+        "note": ""
+      }
+    ],
+    "stated_total_due": "392.00"
+  },
+  "eob": {
+    "insurer": "Sample Health Plan (fictional)",
+    "claim_ref": "SYN-CLM-27173",
+    "lines": [
+      {
+        "line_id": "E1",
+        "date": "2026-05-27",
+        "code": "SYN-0501",
+        "units": 3,
+        "billed": "729.00",
+        "allowed": "425.74",
+        "plan_paid": "340.59",
+        "patient_responsibility": "85.15",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E2",
+        "date": "2026-05-27",
+        "code": "SYN-0404",
+        "units": 1,
+        "billed": "2286.00",
+        "allowed": "1003.55",
+        "plan_paid": "802.84",
+        "patient_responsibility": "200.71",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E3",
+        "date": "2026-05-27",
+        "code": "SYN-0101",
+        "units": 1,
+        "billed": "151.00",
+        "allowed": "105.10",
+        "plan_paid": "84.08",
+        "patient_responsibility": "21.02",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E4",
+        "date": "2026-05-27",
+        "code": "SYN-0701",
+        "units": 1,
+        "billed": "751.00",
+        "allowed": "347.71",
+        "plan_paid": "278.17",
+        "patient_responsibility": "69.54",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E5",
+        "date": "2026-05-27",
+        "code": "SYN-0301",
+        "units": 1,
+        "billed": "125.00",
+        "allowed": "77.88",
+        "plan_paid": "62.30",
+        "patient_responsibility": "15.58",
+        "network": "in-network"
+      }
+    ],
+    "total_patient_responsibility": "392.00"
+  },
+  "expected": {
+    "issues": [],
+    "total_overcharge": "0.00",
+    "clean_bill_lines": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5"
+    ]
+  },
+  "generation_notes": {
+    "distractors": []
+  }
+}

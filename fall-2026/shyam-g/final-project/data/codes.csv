@@ -1,0 +1,22 @@
+# SYNTHETIC
+code,description,unit_price_min,unit_price_max,setting
+SYN-0101,Office visit - new patient (plain-language description written for this project),150,320,office
+SYN-0102,Office visit - returning patient,90,210,office
+SYN-0103,Telehealth visit,70,160,office
+SYN-0201,Emergency department visit - low complexity,350,900,emergency
+SYN-0202,Emergency department visit - high complexity,1200,3200,emergency
+SYN-0301,Basic blood panel,40,180,any
+SYN-0302,Comprehensive blood panel,80,320,any
+SYN-0303,Urine test,20,90,any
+SYN-0304,Strep or flu rapid test,25,110,any
+SYN-0401,Chest X-ray,120,480,any
+SYN-0402,Ankle or wrist X-ray,90,360,any
+SYN-0403,Abdominal ultrasound,300,1100,any
+SYN-0404,Head CT scan,900,3400,any
+SYN-0501,Electrocardiogram (heart rhythm test),60,260,any
+SYN-0601,IV fluids - first hour,150,620,emergency
+SYN-0602,Injection of medication,30,140,any
+SYN-0701,Stitches - simple wound repair,220,780,any
+SYN-0702,Splint application,110,420,any
+SYN-0801,Physical therapy session,90,240,office
+SYN-0901,Vaccine administration,25,80,office

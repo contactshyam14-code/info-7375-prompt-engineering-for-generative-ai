@@ -1,0 +1,152 @@
+{
+  "synthetic": true,
+  "case_id": "case-dev-004",
+  "split": "dev",
+  "generator": {
+    "script": "scripts/make_cases.py",
+    "version": 1,
+    "seed": "dev-2026",
+    "min_per_rule": 4
+  },
+  "patient": {
+    "name": "Jordan Diaz (fictional)"
+  },
+  "bill": {
+    "provider": "Example Family Clinic (fictional)",
+    "statement_date": "2026-10-22",
+    "lines": [
+      {
+        "line_id": "B1",
+        "date": "2026-09-10",
+        "code": "SYN-0701",
+        "description": "Stitches - simple wound repair",
+        "units": 1,
+        "charge": "437.00",
+        "patient_amount_due": "25.87",
+        "place_of_service": "office",
+        "note": ""
+      },
+      {
+        "line_id": "B2",
+        "date": "2026-09-10",
+        "code": "SYN-0402",
+        "description": "Ankle or wrist X-ray",
+        "units": 2,
+        "charge": "694.00",
+        "patient_amount_due": "49.97",
+        "place_of_service": "office",
+        "note": ""
+      },
+      {
+        "line_id": "B3",
+        "date": "2026-09-10",
+        "code": "SYN-0404",
+        "description": "Head CT scan",
+        "units": 1,
+        "charge": "2870.00",
+        "patient_amount_due": "178.80",
+        "place_of_service": "office",
+        "note": ""
+      },
+      {
+        "line_id": "B4",
+        "date": "2026-09-10",
+        "code": "SYN-0403",
+        "description": "Abdominal ultrasound",
+        "units": 1,
+        "charge": "571.00",
+        "patient_amount_due": "33.12",
+        "place_of_service": "office",
+        "note": ""
+      },
+      {
+        "line_id": "B5",
+        "date": "2026-09-10",
+        "code": "SYN-0302",
+        "description": "Comprehensive blood panel",
+        "units": 3,
+        "charge": "456.00",
+        "patient_amount_due": "34.02",
+        "place_of_service": "office",
+        "note": ""
+      }
+    ],
+    "stated_total_due": "321.78"
+  },
+  "eob": {
+    "insurer": "Sample Health Plan (fictional)",
+    "claim_ref": "SYN-CLM-97555",
+    "lines": [
+      {
+        "line_id": "E1",
+        "date": "2026-09-10",
+        "code": "SYN-0404",
+        "units": 1,
+        "billed": "2870.00",
+        "allowed": "1788.01",
+        "plan_paid": "1609.21",
+        "patient_responsibility": "178.80",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E2",
+        "date": "2026-09-10",
+        "code": "SYN-0403",
+        "units": 1,
+        "billed": "571.00",
+        "allowed": "331.18",
+        "plan_paid": "298.06",
+        "patient_responsibility": "33.12",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E3",
+        "date": "2026-09-10",
+        "code": "SYN-0302",
+        "units": 3,
+        "billed": "456.00",
+        "allowed": "340.18",
+        "plan_paid": "306.16",
+        "patient_responsibility": "34.02",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E4",
+        "date": "2026-09-10",
+        "code": "SYN-0701",
+        "units": 1,
+        "billed": "437.00",
+        "allowed": "258.70",
+        "plan_paid": "232.83",
+        "patient_responsibility": "25.87",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E5",
+        "date": "2026-09-10",
+        "code": "SYN-0402",
+        "units": 2,
+        "billed": "694.00",
+        "allowed": "499.68",
+        "plan_paid": "449.71",
+        "patient_responsibility": "49.97",
+        "network": "in-network"
+      }
+    ],
+    "total_patient_responsibility": "321.78"
+  },
+  "expected": {
+    "issues": [],
+    "total_overcharge": "0.00",
+    "clean_bill_lines": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5"
+    ]
+  },
+  "generation_notes": {
+    "distractors": []
+  }
+}

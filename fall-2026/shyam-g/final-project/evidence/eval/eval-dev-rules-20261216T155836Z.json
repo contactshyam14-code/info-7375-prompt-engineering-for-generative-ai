@@ -1,0 +1,533 @@
+{
+  "split": "dev",
+  "decider": "rules",
+  "cases": 20,
+  "run_at": "2026-12-16T15:58:36+00:00",
+  "mode": "rules (no model)",
+  "model": null,
+  "seal": "not required (dev split)",
+  "recall": {
+    "found": 24,
+    "planted": 24,
+    "rate": 1.0,
+    "wilson_95": [
+      0.862,
+      1.0
+    ]
+  },
+  "false_flags": {
+    "lines": 0,
+    "lines_checked": 138,
+    "per_case": 0.0,
+    "rate_per_line": 0.0,
+    "wilson_95": [
+      0.0,
+      0.0271
+    ]
+  },
+  "complete": {
+    "cases": 20,
+    "of": 20,
+    "wilson_95": [
+      0.8389,
+      1.0
+    ]
+  },
+  "exits": {
+    "complete": 20
+  },
+  "per_rule": {
+    "balance_billing": {
+      "found": 4,
+      "planted": 4
+    },
+    "duplicate_charge": {
+      "found": 4,
+      "planted": 4
+    },
+    "not_on_eob": {
+      "found": 4,
+      "planted": 4
+    },
+    "possible_surprise_bill": {
+      "found": 4,
+      "planted": 4
+    },
+    "total_mismatch": {
+      "found": 4,
+      "planted": 4
+    },
+    "units_mismatch": {
+      "found": 4,
+      "planted": 4
+    }
+  },
+  "claims_refused_by_arithmetic": {
+    "cases": 0,
+    "kinds": {}
+  },
+  "disagreements": 0,
+  "tokens": 0,
+  "seconds_per_case": {
+    "mean": 0.0,
+    "median": 0.0,
+    "max": 0.1
+  },
+  "targets": {
+    "recall_min": 0.8,
+    "false_flags_per_case_max": 1.0
+  },
+  "meets_targets": true,
+  "rows": [
+    {
+      "case_id": "case-dev-001",
+      "exit": "complete",
+      "reason": "every bill line and the total are resolved",
+      "steps": 18,
+      "tokens": 0,
+      "seconds": 0.016,
+      "expected": 2,
+      "found_correct": 2,
+      "missed": [],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 9,
+      "disagreements": [],
+      "run_dir": "20261216T155835Z-case-dev-001-2636e8",
+      "per_rule": [
+        [
+          "possible_surprise_bill",
+          true
+        ],
+        [
+          "duplicate_charge",
+          true
+        ]
+      ]
+    },
+    {
+      "case_id": "case-dev-002",
+      "exit": "complete",
+      "reason": "every bill line and the total are resolved",
+      "steps": 12,
+      "tokens": 0,
+      "seconds": 0.047,
+      "expected": 0,
+      "found_correct": 0,
+      "missed": [],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 6,
+      "disagreements": [],
+      "run_dir": "20261216T155835Z-case-dev-002-89eb33",
+      "per_rule": []
+    },
+    {
+      "case_id": "case-dev-003",
+      "exit": "complete",
+      "reason": "every bill line and the total are resolved",
+      "steps": 16,
+      "tokens": 0,
+      "seconds": 0.031,
+      "expected": 1,
+      "found_correct": 1,
+      "missed": [],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 8,
+      "disagreements": [],
+      "run_dir": "20261216T155835Z-case-dev-003-28bcd8",
+      "per_rule": [
+        [
+          "possible_surprise_bill",
+          true
+        ]
+      ]
+    },
+    {
+      "case_id": "case-dev-004",
+      "exit": "complete",
+      "reason": "every bill line and the total are resolved",
+      "steps": 12,
+      "tokens": 0,
+      "seconds": 0.047,
+      "expected": 0,
+      "found_correct": 0,
+      "missed": [],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 6,
+      "disagreements": [],
+      "run_dir": "20261216T155835Z-case-dev-004-89b100",
+      "per_rule": []
+    },
+    {
+      "case_id": "case-dev-005",
+      "exit": "complete",
+      "reason": "every bill line and the total are resolved",
+      "steps": 14,
+      "tokens": 0,
+      "seconds": 0.032,
+      "expected": 0,
+      "found_correct": 0,
+      "missed": [],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 7,
+      "disagreements": [],
+      "run_dir": "20261216T155835Z-case-dev-005-8e1d97",
+      "per_rule": []
+    },
+    {
+      "case_id": "case-dev-006",
+      "exit": "complete",
+      "reason": "every bill line and the total are resolved",
+      "steps": 10,
+      "tokens": 0,
+      "seconds": 0.031,
+      "expected": 2,
+      "found_correct": 2,
+      "missed": [],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 5,
+      "disagreements": [],
+      "run_dir": "20261216T155835Z-case-dev-006-dade80",
+      "per_rule": [
+        [
+          "total_mismatch",
+          true
+        ],
+        [
+          "duplicate_charge",
+          true
+        ]
+      ]
+    },
+    {
+      "case_id": "case-dev-007",
+      "exit": "complete",
+      "reason": "every bill line and the total are resolved",
+      "steps": 16,
+      "tokens": 0,
+      "seconds": 0.032,
+      "expected": 1,
+      "found_correct": 1,
+      "missed": [],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 8,
+      "disagreements": [],
+      "run_dir": "20261216T155835Z-case-dev-007-763e8c",
+      "per_rule": [
+        [
+          "units_mismatch",
+          true
+        ]
+      ]
+    },
+    {
+      "case_id": "case-dev-008",
+      "exit": "complete",
+      "reason": "every bill line and the total are resolved",
+      "steps": 10,
+      "tokens": 0,
+      "seconds": 0.0,
+      "expected": 1,
+      "found_correct": 1,
+      "missed": [],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 5,
+      "disagreements": [],
+      "run_dir": "20261216T155835Z-case-dev-008-99fb24",
+      "per_rule": [
+        [
+          "duplicate_charge",
+          true
+        ]
+      ]
+    },
+    {
+      "case_id": "case-dev-009",
+      "exit": "complete",
+      "reason": "every bill line and the total are resolved",
+      "steps": 12,
+      "tokens": 0,
+      "seconds": 0.047,
+      "expected": 2,
+      "found_correct": 2,
+      "missed": [],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 6,
+      "disagreements": [],
+      "run_dir": "20261216T155835Z-case-dev-009-f1bde7",
+      "per_rule": [
+        [
+          "possible_surprise_bill",
+          true
+        ],
+        [
+          "total_mismatch",
+          true
+        ]
+      ]
+    },
+    {
+      "case_id": "case-dev-010",
+      "exit": "complete",
+      "reason": "every bill line and the total are resolved",
+      "steps": 16,
+      "tokens": 0,
+      "seconds": 0.031,
+      "expected": 2,
+      "found_correct": 2,
+      "missed": [],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 8,
+      "disagreements": [],
+      "run_dir": "20261216T155835Z-case-dev-010-e664d6",
+      "per_rule": [
+        [
+          "duplicate_charge",
+          true
+        ],
+        [
+          "possible_surprise_bill",
+          true
+        ]
+      ]
+    },
+    {
+      "case_id": "case-dev-011",
+      "exit": "complete",
+      "reason": "every bill line and the total are resolved",
+      "steps": 10,
+      "tokens": 0,
+      "seconds": 0.016,
+      "expected": 2,
+      "found_correct": 2,
+      "missed": [],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 5,
+      "disagreements": [],
+      "run_dir": "20261216T155835Z-case-dev-011-e66620",
+      "per_rule": [
+        [
+          "not_on_eob",
+          true
+        ],
+        [
+          "balance_billing",
+          true
+        ]
+      ]
+    },
+    {
+      "case_id": "case-dev-012",
+      "exit": "complete",
+      "reason": "every bill line and the total are resolved",
+      "steps": 16,
+      "tokens": 0,
+      "seconds": 0.032,
+      "expected": 2,
+      "found_correct": 2,
+      "missed": [],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 8,
+      "disagreements": [],
+      "run_dir": "20261216T155835Z-case-dev-012-48cddd",
+      "per_rule": [
+        [
+          "total_mismatch",
+          true
+        ],
+        [
+          "balance_billing",
+          true
+        ]
+      ]
+    },
+    {
+      "case_id": "case-dev-013",
+      "exit": "complete",
+      "reason": "every bill line and the total are resolved",
+      "steps": 14,
+      "tokens": 0,
+      "seconds": 0.0,
+      "expected": 2,
+      "found_correct": 2,
+      "missed": [],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 7,
+      "disagreements": [],
+      "run_dir": "20261216T155835Z-case-dev-013-f8617e",
+      "per_rule": [
+        [
+          "not_on_eob",
+          true
+        ],
+        [
+          "units_mismatch",
+          true
+        ]
+      ]
+    },
+    {
+      "case_id": "case-dev-014",
+      "exit": "complete",
+      "reason": "every bill line and the total are resolved",
+      "steps": 12,
+      "tokens": 0,
+      "seconds": 0.062,
+      "expected": 2,
+      "found_correct": 2,
+      "missed": [],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 6,
+      "disagreements": [],
+      "run_dir": "20261216T155835Z-case-dev-014-01974e",
+      "per_rule": [
+        [
+          "balance_billing",
+          true
+        ],
+        [
+          "not_on_eob",
+          true
+        ]
+      ]
+    },
+    {
+      "case_id": "case-dev-015",
+      "exit": "complete",
+      "reason": "every bill line and the total are resolved",
+      "steps": 16,
+      "tokens": 0,
+      "seconds": 0.016,
+      "expected": 2,
+      "found_correct": 2,
+      "missed": [],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 8,
+      "disagreements": [],
+      "run_dir": "20261216T155835Z-case-dev-015-28db51",
+      "per_rule": [
+        [
+          "not_on_eob",
+          true
+        ],
+        [
+          "units_mismatch",
+          true
+        ]
+      ]
+    },
+    {
+      "case_id": "case-dev-016",
+      "exit": "complete",
+      "reason": "every bill line and the total are resolved",
+      "steps": 16,
+      "tokens": 0,
+      "seconds": 0.031,
+      "expected": 0,
+      "found_correct": 0,
+      "missed": [],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 8,
+      "disagreements": [],
+      "run_dir": "20261216T155835Z-case-dev-016-98a4f1",
+      "per_rule": []
+    },
+    {
+      "case_id": "case-dev-017",
+      "exit": "complete",
+      "reason": "every bill line and the total are resolved",
+      "steps": 14,
+      "tokens": 0,
+      "seconds": 0.047,
+      "expected": 1,
+      "found_correct": 1,
+      "missed": [],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 7,
+      "disagreements": [],
+      "run_dir": "20261216T155835Z-case-dev-017-9e78ef",
+      "per_rule": [
+        [
+          "balance_billing",
+          true
+        ]
+      ]
+    },
+    {
+      "case_id": "case-dev-018",
+      "exit": "complete",
+      "reason": "every bill line and the total are resolved",
+      "steps": 16,
+      "tokens": 0,
+      "seconds": 0.016,
+      "expected": 0,
+      "found_correct": 0,
+      "missed": [],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 8,
+      "disagreements": [],
+      "run_dir": "20261216T155836Z-case-dev-018-5afd5a",
+      "per_rule": []
+    },
+    {
+      "case_id": "case-dev-019",
+      "exit": "complete",
+      "reason": "every bill line and the total are resolved",
+      "steps": 18,
+      "tokens": 0,
+      "seconds": 0.047,
+      "expected": 2,
+      "found_correct": 2,
+      "missed": [],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 9,
+      "disagreements": [],
+      "run_dir": "20261216T155836Z-case-dev-019-8a0c4f",
+      "per_rule": [
+        [
+          "total_mismatch",
+          true
+        ],
+        [
+          "units_mismatch",
+          true
+        ]
+      ]
+    },
+    {
+      "case_id": "case-dev-020",
+      "exit": "complete",
+      "reason": "every bill line and the total are resolved",
+      "steps": 8,
+      "tokens": 0,
+      "seconds": 0.0,
+      "expected": 0,
+      "found_correct": 0,
+      "missed": [],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 4,
+      "disagreements": [],
+      "run_dir": "20261216T155836Z-case-dev-020-cfc8aa",
+      "per_rule": []
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "synthetic": true,
+  "case_id": "case-dev-015",
+  "split": "dev",
+  "generator": {
+    "script": "scripts/make_cases.py",
+    "version": 1,
+    "seed": "dev-2026",
+    "min_per_rule": 4
+  },
+  "patient": {
+    "name": "Alex Chen (fictional)"
+  },
+  "bill": {
+    "provider": "Example Family Clinic (fictional)",
+    "statement_date": "2026-09-11",
+    "lines": [
+      {
+        "line_id": "B1",
+        "date": "2026-08-13",
+        "code": "SYN-0304",
+        "description": "Strep or flu rapid test",
+        "units": 1,
+        "charge": "73.00",
+        "patient_amount_due": "12.29",
+        "place_of_service": "office",
+        "note": ""
+      },
+      {
+        "line_id": "B2",
+        "date": "2026-08-13",
+        "code": "SYN-0301",
+        "description": "Basic blood panel",
+        "units": 3,
+        "charge": "135.00",
+        "patient_amount_due": "56.29",
+        "place_of_service": "office",
+        "note": ""
+      },
+      {
+        "line_id": "B3",
+        "date": "2026-08-13",
+        "code": "SYN-0302",
+        "description": "Comprehensive blood panel",
+        "units": 1,
+        "charge": "261.00",
+        "patient_amount_due": "42.83",
+        "place_of_service": "office",
+        "note": ""
+      },
+      {
+        "line_id": "B4",
+        "date": "2026-08-13",
+        "code": "SYN-0901",
+        "description": "Vaccine administration",
+        "units": 1,
+        "charge": "52.00",
+        "patient_amount_due": "6.97",
+        "place_of_service": "office",
+        "note": ""
+      },
+      {
+        "line_id": "B5",
+        "date": "2026-08-13",
+        "code": "SYN-0102",
+        "description": "Office visit - returning patient",
+        "units": 1,
+        "charge": "164.00",
+        "patient_amount_due": "24.85",
+        "place_of_service": "office",
+        "note": ""
+      },
+      {
+        "line_id": "B6",
+        "date": "2026-08-23",
+        "code": "SYN-0901",
+        "description": "Vaccine administration",
+        "units": 1,
+        "charge": "41.00",
+        "patient_amount_due": "4.58",
+        "place_of_service": "office",
+        "note": ""
+      },
+      {
+        "line_id": "B7",
+        "date": "2026-08-13",
+        "code": "SYN-0404",
+        "description": "Head CT scan",
+        "units": 1,
+        "charge": "1743.00",
+        "patient_amount_due": "1743.00",
+        "place_of_service": "office",
+        "note": ""
+      }
+    ],
+    "stated_total_due": "1890.81"
+  },
+  "eob": {
+    "insurer": "Sample Health Plan (fictional)",
+    "claim_ref": "SYN-CLM-74986",
+    "lines": [
+      {
+        "line_id": "E1",
+        "date": "2026-08-23",
+        "code": "SYN-0901",
+        "units": 1,
+        "billed": "41.00",
+        "allowed": "15.25",
+        "plan_paid": "10.67",
+        "patient_responsibility": "4.58",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E2",
+        "date": "2026-08-13",
+        "code": "SYN-0304",
+        "units": 1,
+        "billed": "73.00",
+        "allowed": "40.95",
+        "plan_paid": "28.66",
+        "patient_responsibility": "12.29",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E3",
+        "date": "2026-08-13",
+        "code": "SYN-0302",
+        "units": 1,
+        "billed": "261.00",
+        "allowed": "142.77",
+        "plan_paid": "99.94",
+        "patient_responsibility": "42.83",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E4",
+        "date": "2026-08-13",
+        "code": "SYN-0301",
+        "units": 2,
+        "billed": "90.00",
+        "allowed": "37.62",
+        "plan_paid": "26.33",
+        "patient_responsibility": "11.29",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E5",
+        "date": "2026-08-13",
+        "code": "SYN-0102",
+        "units": 1,
+        "billed": "164.00",
+        "allowed": "82.82",
+        "plan_paid": "57.97",
+        "patient_responsibility": "24.85",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E6",
+        "date": "2026-08-13",
+        "code": "SYN-0901",
+        "units": 1,
+        "billed": "52.00",
+        "allowed": "23.24",
+        "plan_paid": "16.27",
+        "patient_responsibility": "6.97",
+        "network": "in-network"
+      }
+    ],
+    "total_patient_responsibility": "102.81"
+  },
+  "expected": {
+    "issues": [
+      {
+        "rule": "units_mismatch",
+        "bill_lines": [
+          "B2"
+        ],
+        "eob_lines": [
+          "E4"
+        ],
+        "amount": "45.00"
+      },
+      {
+        "rule": "not_on_eob",
+        "bill_lines": [
+          "B7"
+        ],
+        "eob_lines": [],
+        "amount": "1743.00"
+      }
+    ],
+    "total_overcharge": "1788.00",
+    "clean_bill_lines": [
+      "B1",
+      "B3",
+      "B4",
+      "B5",
+      "B6"
+    ]
+  },
+  "generation_notes": {
+    "distractors": [
+      "SYN-0901 repeated on 2026-08-23 (legitimate)"
+    ]
+  }
+}

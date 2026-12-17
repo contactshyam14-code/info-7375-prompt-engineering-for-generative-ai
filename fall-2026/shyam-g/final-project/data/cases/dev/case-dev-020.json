@@ -1,0 +1,106 @@
+{
+  "synthetic": true,
+  "case_id": "case-dev-020",
+  "split": "dev",
+  "generator": {
+    "script": "scripts/make_cases.py",
+    "version": 1,
+    "seed": "dev-2026",
+    "min_per_rule": 4
+  },
+  "patient": {
+    "name": "Sam Okafor (fictional)"
+  },
+  "bill": {
+    "provider": "Example Community Hospital (fictional)",
+    "statement_date": "2026-03-12",
+    "lines": [
+      {
+        "line_id": "B1",
+        "date": "2026-01-29",
+        "code": "SYN-0501",
+        "description": "Electrocardiogram (heart rhythm test)",
+        "units": 1,
+        "charge": "172.00",
+        "patient_amount_due": "22.53",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B2",
+        "date": "2026-01-29",
+        "code": "SYN-0304",
+        "description": "Strep or flu rapid test",
+        "units": 1,
+        "charge": "67.00",
+        "patient_amount_due": "5.45",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B3",
+        "date": "2026-01-29",
+        "code": "SYN-0301",
+        "description": "Basic blood panel",
+        "units": 1,
+        "charge": "178.00",
+        "patient_amount_due": "13.56",
+        "place_of_service": "emergency department",
+        "note": ""
+      }
+    ],
+    "stated_total_due": "41.54"
+  },
+  "eob": {
+    "insurer": "Example Mutual Insurance (fictional)",
+    "claim_ref": "SYN-CLM-14557",
+    "lines": [
+      {
+        "line_id": "E1",
+        "date": "2026-01-29",
+        "code": "SYN-0301",
+        "units": 1,
+        "billed": "178.00",
+        "allowed": "67.82",
+        "plan_paid": "54.26",
+        "patient_responsibility": "13.56",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E2",
+        "date": "2026-01-29",
+        "code": "SYN-0501",
+        "units": 1,
+        "billed": "172.00",
+        "allowed": "112.66",
+        "plan_paid": "90.13",
+        "patient_responsibility": "22.53",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E3",
+        "date": "2026-01-29",
+        "code": "SYN-0304",
+        "units": 1,
+        "billed": "67.00",
+        "allowed": "27.27",
+        "plan_paid": "21.82",
+        "patient_responsibility": "5.45",
+        "network": "in-network"
+      }
+    ],
+    "total_patient_responsibility": "41.54"
+  },
+  "expected": {
+    "issues": [],
+    "total_overcharge": "0.00",
+    "clean_bill_lines": [
+      "B1",
+      "B2",
+      "B3"
+    ]
+  },
+  "generation_notes": {
+    "distractors": []
+  }
+}

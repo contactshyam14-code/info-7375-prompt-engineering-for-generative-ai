@@ -1,0 +1,183 @@
+{
+  "synthetic": true,
+  "case_id": "case-dev-013",
+  "split": "dev",
+  "generator": {
+    "script": "scripts/make_cases.py",
+    "version": 1,
+    "seed": "dev-2026",
+    "min_per_rule": 4
+  },
+  "patient": {
+    "name": "Maya Haddad (fictional)"
+  },
+  "bill": {
+    "provider": "Example Community Hospital (fictional)",
+    "statement_date": "2026-04-14",
+    "lines": [
+      {
+        "line_id": "B1",
+        "date": "2026-03-24",
+        "code": "SYN-0602",
+        "description": "Injection of medication",
+        "units": 1,
+        "charge": "35.00",
+        "patient_amount_due": "7.00",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B2",
+        "date": "2026-03-24",
+        "code": "SYN-0702",
+        "description": "Splint application",
+        "units": 1,
+        "charge": "226.00",
+        "patient_amount_due": "9.00",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B3",
+        "date": "2026-03-24",
+        "code": "SYN-0501",
+        "description": "Electrocardiogram (heart rhythm test)",
+        "units": 1,
+        "charge": "99.00",
+        "patient_amount_due": "19.48",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B4",
+        "date": "2026-03-24",
+        "code": "SYN-0303",
+        "description": "Urine test",
+        "units": 2,
+        "charge": "104.00",
+        "patient_amount_due": "55.40",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B5",
+        "date": "2026-03-26",
+        "code": "SYN-0602",
+        "description": "Injection of medication",
+        "units": 1,
+        "charge": "109.00",
+        "patient_amount_due": "16.74",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B6",
+        "date": "2026-03-24",
+        "code": "SYN-0701",
+        "description": "Stitches - simple wound repair",
+        "units": 1,
+        "charge": "432.00",
+        "patient_amount_due": "432.00",
+        "place_of_service": "emergency department",
+        "note": ""
+      }
+    ],
+    "stated_total_due": "539.62"
+  },
+  "eob": {
+    "insurer": "Example Mutual Insurance (fictional)",
+    "claim_ref": "SYN-CLM-39371",
+    "lines": [
+      {
+        "line_id": "E1",
+        "date": "2026-03-24",
+        "code": "SYN-0602",
+        "units": 1,
+        "billed": "35.00",
+        "allowed": "17.50",
+        "plan_paid": "10.50",
+        "patient_responsibility": "7.00",
+        "network": "out-of-network"
+      },
+      {
+        "line_id": "E2",
+        "date": "2026-03-24",
+        "code": "SYN-0702",
+        "units": 1,
+        "billed": "226.00",
+        "allowed": "89.95",
+        "plan_paid": "80.95",
+        "patient_responsibility": "9.00",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E3",
+        "date": "2026-03-26",
+        "code": "SYN-0602",
+        "units": 1,
+        "billed": "109.00",
+        "allowed": "41.86",
+        "plan_paid": "25.12",
+        "patient_responsibility": "16.74",
+        "network": "out-of-network"
+      },
+      {
+        "line_id": "E4",
+        "date": "2026-03-24",
+        "code": "SYN-0303",
+        "units": 1,
+        "billed": "52.00",
+        "allowed": "33.96",
+        "plan_paid": "30.56",
+        "patient_responsibility": "3.40",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E5",
+        "date": "2026-03-24",
+        "code": "SYN-0501",
+        "units": 1,
+        "billed": "99.00",
+        "allowed": "48.71",
+        "plan_paid": "29.23",
+        "patient_responsibility": "19.48",
+        "network": "out-of-network"
+      }
+    ],
+    "total_patient_responsibility": "55.62"
+  },
+  "expected": {
+    "issues": [
+      {
+        "rule": "units_mismatch",
+        "bill_lines": [
+          "B4"
+        ],
+        "eob_lines": [
+          "E4"
+        ],
+        "amount": "52.00"
+      },
+      {
+        "rule": "not_on_eob",
+        "bill_lines": [
+          "B6"
+        ],
+        "eob_lines": [],
+        "amount": "432.00"
+      }
+    ],
+    "total_overcharge": "484.00",
+    "clean_bill_lines": [
+      "B1",
+      "B2",
+      "B3",
+      "B5"
+    ]
+  },
+  "generation_notes": {
+    "distractors": [
+      "SYN-0602 repeated on 2026-03-26 (legitimate)"
+    ]
+  }
+}

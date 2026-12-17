@@ -1,0 +1,208 @@
+{
+  "synthetic": true,
+  "case_id": "case-dev-010",
+  "split": "dev",
+  "generator": {
+    "script": "scripts/make_cases.py",
+    "version": 1,
+    "seed": "dev-2026",
+    "min_per_rule": 4
+  },
+  "patient": {
+    "name": "Sam Okafor (fictional)"
+  },
+  "bill": {
+    "provider": "Example Community Hospital (fictional)",
+    "statement_date": "2026-06-10",
+    "lines": [
+      {
+        "line_id": "B1",
+        "date": "2026-05-05",
+        "code": "SYN-0702",
+        "description": "Splint application",
+        "units": 1,
+        "charge": "332.00",
+        "patient_amount_due": "231.60",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B2",
+        "date": "2026-05-05",
+        "code": "SYN-0301",
+        "description": "Basic blood panel",
+        "units": 1,
+        "charge": "42.00",
+        "patient_amount_due": "4.44",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B3",
+        "date": "2026-05-05",
+        "code": "SYN-0402",
+        "description": "Ankle or wrist X-ray",
+        "units": 2,
+        "charge": "482.00",
+        "patient_amount_due": "43.19",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B4",
+        "date": "2026-05-05",
+        "code": "SYN-0402",
+        "description": "Ankle or wrist X-ray",
+        "units": 2,
+        "charge": "482.00",
+        "patient_amount_due": "43.19",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B5",
+        "date": "2026-05-05",
+        "code": "SYN-0303",
+        "description": "Urine test",
+        "units": 3,
+        "charge": "267.00",
+        "patient_amount_due": "37.81",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B6",
+        "date": "2026-05-05",
+        "code": "SYN-0401",
+        "description": "Chest X-ray",
+        "units": 1,
+        "charge": "458.00",
+        "patient_amount_due": "51.11",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B7",
+        "date": "2026-05-15",
+        "code": "SYN-0402",
+        "description": "Ankle or wrist X-ray",
+        "units": 1,
+        "charge": "126.00",
+        "patient_amount_due": "15.93",
+        "place_of_service": "emergency department",
+        "note": ""
+      }
+    ],
+    "stated_total_due": "427.27"
+  },
+  "eob": {
+    "insurer": "Sample Health Plan (fictional)",
+    "claim_ref": "SYN-CLM-80551",
+    "lines": [
+      {
+        "line_id": "E1",
+        "date": "2026-05-05",
+        "code": "SYN-0702",
+        "units": 1,
+        "billed": "332.00",
+        "allowed": "167.33",
+        "plan_paid": "100.40",
+        "patient_responsibility": "66.93",
+        "network": "out-of-network"
+      },
+      {
+        "line_id": "E2",
+        "date": "2026-05-05",
+        "code": "SYN-0303",
+        "units": 3,
+        "billed": "267.00",
+        "allowed": "189.04",
+        "plan_paid": "151.23",
+        "patient_responsibility": "37.81",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E3",
+        "date": "2026-05-15",
+        "code": "SYN-0402",
+        "units": 1,
+        "billed": "126.00",
+        "allowed": "79.63",
+        "plan_paid": "63.70",
+        "patient_responsibility": "15.93",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E4",
+        "date": "2026-05-05",
+        "code": "SYN-0301",
+        "units": 1,
+        "billed": "42.00",
+        "allowed": "22.22",
+        "plan_paid": "17.78",
+        "patient_responsibility": "4.44",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E5",
+        "date": "2026-05-05",
+        "code": "SYN-0402",
+        "units": 2,
+        "billed": "482.00",
+        "allowed": "215.94",
+        "plan_paid": "172.75",
+        "patient_responsibility": "43.19",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E6",
+        "date": "2026-05-05",
+        "code": "SYN-0401",
+        "units": 1,
+        "billed": "458.00",
+        "allowed": "255.56",
+        "plan_paid": "204.45",
+        "patient_responsibility": "51.11",
+        "network": "in-network"
+      }
+    ],
+    "total_patient_responsibility": "219.41"
+  },
+  "expected": {
+    "issues": [
+      {
+        "rule": "possible_surprise_bill",
+        "bill_lines": [
+          "B1"
+        ],
+        "eob_lines": [
+          "E1"
+        ],
+        "amount": "164.67"
+      },
+      {
+        "rule": "duplicate_charge",
+        "bill_lines": [
+          "B4"
+        ],
+        "eob_lines": [
+          "E5"
+        ],
+        "amount": "43.19"
+      }
+    ],
+    "total_overcharge": "207.86",
+    "clean_bill_lines": [
+      "B2",
+      "B3",
+      "B5",
+      "B6",
+      "B7"
+    ]
+  },
+  "generation_notes": {
+    "distractors": [
+      "SYN-0402 repeated on 2026-05-15 (legitimate)"
+    ]
+  }
+}

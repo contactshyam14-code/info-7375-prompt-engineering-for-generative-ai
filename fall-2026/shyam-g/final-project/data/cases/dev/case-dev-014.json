@@ -1,0 +1,158 @@
+{
+  "synthetic": true,
+  "case_id": "case-dev-014",
+  "split": "dev",
+  "generator": {
+    "script": "scripts/make_cases.py",
+    "version": 1,
+    "seed": "dev-2026",
+    "min_per_rule": 4
+  },
+  "patient": {
+    "name": "Riley Brooks (fictional)"
+  },
+  "bill": {
+    "provider": "Example Imaging & Lab Center (fictional)",
+    "statement_date": "2026-05-04",
+    "lines": [
+      {
+        "line_id": "B1",
+        "date": "2026-04-11",
+        "code": "SYN-0304",
+        "description": "Strep or flu rapid test",
+        "units": 2,
+        "charge": "200.00",
+        "patient_amount_due": "28.60",
+        "place_of_service": "outpatient",
+        "note": ""
+      },
+      {
+        "line_id": "B2",
+        "date": "2026-04-11",
+        "code": "SYN-0301",
+        "description": "Basic blood panel",
+        "units": 1,
+        "charge": "119.00",
+        "patient_amount_due": "12.73",
+        "place_of_service": "outpatient",
+        "note": ""
+      },
+      {
+        "line_id": "B3",
+        "date": "2026-04-11",
+        "code": "SYN-0702",
+        "description": "Splint application",
+        "units": 1,
+        "charge": "274.00",
+        "patient_amount_due": "34.25",
+        "place_of_service": "outpatient",
+        "note": ""
+      },
+      {
+        "line_id": "B4",
+        "date": "2026-04-11",
+        "code": "SYN-0602",
+        "description": "Injection of medication",
+        "units": 1,
+        "charge": "102.00",
+        "patient_amount_due": "69.52",
+        "place_of_service": "outpatient",
+        "note": ""
+      },
+      {
+        "line_id": "B5",
+        "date": "2026-04-11",
+        "code": "SYN-0302",
+        "description": "Comprehensive blood panel",
+        "units": 1,
+        "charge": "231.00",
+        "patient_amount_due": "231.00",
+        "place_of_service": "outpatient",
+        "note": ""
+      }
+    ],
+    "stated_total_due": "376.10"
+  },
+  "eob": {
+    "insurer": "Sample Health Plan (fictional)",
+    "claim_ref": "SYN-CLM-78507",
+    "lines": [
+      {
+        "line_id": "E1",
+        "date": "2026-04-11",
+        "code": "SYN-0702",
+        "units": 1,
+        "billed": "274.00",
+        "allowed": "171.25",
+        "plan_paid": "137.00",
+        "patient_responsibility": "34.25",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E2",
+        "date": "2026-04-11",
+        "code": "SYN-0304",
+        "units": 2,
+        "billed": "200.00",
+        "allowed": "143.00",
+        "plan_paid": "114.40",
+        "patient_responsibility": "28.60",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E3",
+        "date": "2026-04-11",
+        "code": "SYN-0301",
+        "units": 1,
+        "billed": "119.00",
+        "allowed": "63.67",
+        "plan_paid": "50.94",
+        "patient_responsibility": "12.73",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E4",
+        "date": "2026-04-11",
+        "code": "SYN-0602",
+        "units": 1,
+        "billed": "102.00",
+        "allowed": "40.60",
+        "plan_paid": "32.48",
+        "patient_responsibility": "8.12",
+        "network": "in-network"
+      }
+    ],
+    "total_patient_responsibility": "83.70"
+  },
+  "expected": {
+    "issues": [
+      {
+        "rule": "balance_billing",
+        "bill_lines": [
+          "B4"
+        ],
+        "eob_lines": [
+          "E4"
+        ],
+        "amount": "61.40"
+      },
+      {
+        "rule": "not_on_eob",
+        "bill_lines": [
+          "B5"
+        ],
+        "eob_lines": [],
+        "amount": "231.00"
+      }
+    ],
+    "total_overcharge": "292.40",
+    "clean_bill_lines": [
+      "B1",
+      "B2",
+      "B3"
+    ]
+  },
+  "generation_notes": {
+    "distractors": []
+  }
+}

@@ -1,0 +1,384 @@
+{
+  "split": "heldout",
+  "decider": "local-qwen2.5_7b",
+  "cases": 10,
+  "run_at": "2026-12-16T20:43:58+00:00",
+  "mode": "live+record",
+  "model": "qwen2.5:7b",
+  "seal": "seal verified",
+  "recall": {
+    "found": 2,
+    "planted": 12,
+    "rate": 0.16666666666666666,
+    "wilson_95": [
+      0.047,
+      0.448
+    ]
+  },
+  "false_flags": {
+    "lines": 0,
+    "lines_checked": 76,
+    "per_case": 0.0,
+    "rate_per_line": 0.0,
+    "wilson_95": [
+      0.0,
+      0.0481
+    ]
+  },
+  "complete": {
+    "cases": 0,
+    "of": 10,
+    "wilson_95": [
+      0.0,
+      0.2775
+    ]
+  },
+  "exits": {
+    "reconciliation_mismatch": 10
+  },
+  "per_rule": {
+    "balance_billing": {
+      "found": 1,
+      "planted": 2
+    },
+    "duplicate_charge": {
+      "found": 0,
+      "planted": 2
+    },
+    "not_on_eob": {
+      "found": 0,
+      "planted": 2
+    },
+    "possible_surprise_bill": {
+      "found": 1,
+      "planted": 2
+    },
+    "total_mismatch": {
+      "found": 0,
+      "planted": 2
+    },
+    "units_mismatch": {
+      "found": 0,
+      "planted": 2
+    }
+  },
+  "claims_refused_by_arithmetic": {
+    "cases": 10,
+    "kinds": {
+      "flagged a line the arithmetic finds clean": 9,
+      "right line, wrong rule": 1
+    }
+  },
+  "disagreements": 0,
+  "tokens": 69986,
+  "seconds_per_case": {
+    "mean": 20.4,
+    "median": 22.2,
+    "max": 42.3
+  },
+  "targets": {
+    "recall_min": 0.8,
+    "false_flags_per_case_max": 1.0
+  },
+  "meets_targets": false,
+  "rows": [
+    {
+      "case_id": "case-heldout-001",
+      "exit": "reconciliation_mismatch",
+      "reason": "line B3: arithmetic finds no issue on B3",
+      "steps": 6,
+      "tokens": 9893,
+      "seconds": 42.282,
+      "expected": 0,
+      "found_correct": 0,
+      "missed": [],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 7,
+      "disagreements": [],
+      "run_dir": "20261216T204034Z-case-heldout-001-61f996",
+      "per_rule": []
+    },
+    {
+      "case_id": "case-heldout-002",
+      "exit": "reconciliation_mismatch",
+      "reason": "line B1: arithmetic finds no issue on B1",
+      "steps": 2,
+      "tokens": 3382,
+      "seconds": 9.172,
+      "expected": 2,
+      "found_correct": 0,
+      "missed": [
+        [
+          "duplicate_charge",
+          [
+            "B2"
+          ],
+          "36.00"
+        ],
+        [
+          "not_on_eob",
+          [
+            "B8"
+          ],
+          "65.00"
+        ]
+      ],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 9,
+      "disagreements": [],
+      "run_dir": "20261216T204116Z-case-heldout-002-76a9ec",
+      "per_rule": [
+        [
+          "duplicate_charge",
+          false
+        ],
+        [
+          "not_on_eob",
+          false
+        ]
+      ]
+    },
+    {
+      "case_id": "case-heldout-003",
+      "exit": "reconciliation_mismatch",
+      "reason": "line B3: arithmetic finds no issue on B3",
+      "steps": 6,
+      "tokens": 9771,
+      "seconds": 23.938,
+      "expected": 0,
+      "found_correct": 0,
+      "missed": [],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 5,
+      "disagreements": [],
+      "run_dir": "20261216T204125Z-case-heldout-003-1f4984",
+      "per_rule": []
+    },
+    {
+      "case_id": "case-heldout-004",
+      "exit": "reconciliation_mismatch",
+      "reason": "line B1: arithmetic says units_mismatch, claim says balance_billing",
+      "steps": 2,
+      "tokens": 3343,
+      "seconds": 9.579,
+      "expected": 2,
+      "found_correct": 0,
+      "missed": [
+        [
+          "total_mismatch",
+          [],
+          "80.00"
+        ],
+        [
+          "units_mismatch",
+          [
+            "B1"
+          ],
+          "845.00"
+        ]
+      ],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 7,
+      "disagreements": [],
+      "run_dir": "20261216T204149Z-case-heldout-004-834bcb",
+      "per_rule": [
+        [
+          "total_mismatch",
+          false
+        ],
+        [
+          "units_mismatch",
+          false
+        ]
+      ]
+    },
+    {
+      "case_id": "case-heldout-005",
+      "exit": "reconciliation_mismatch",
+      "reason": "line B1: arithmetic finds no issue on B1",
+      "steps": 2,
+      "tokens": 3348,
+      "seconds": 9.281,
+      "expected": 1,
+      "found_correct": 0,
+      "missed": [
+        [
+          "units_mismatch",
+          [
+            "B7"
+          ],
+          "551.00"
+        ]
+      ],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 8,
+      "disagreements": [],
+      "run_dir": "20261216T204159Z-case-heldout-005-027c10",
+      "per_rule": [
+        [
+          "units_mismatch",
+          false
+        ]
+      ]
+    },
+    {
+      "case_id": "case-heldout-006",
+      "exit": "reconciliation_mismatch",
+      "reason": "line B2: arithmetic finds no issue on B2",
+      "steps": 4,
+      "tokens": 6713,
+      "seconds": 20.484,
+      "expected": 2,
+      "found_correct": 1,
+      "missed": [
+        [
+          "balance_billing",
+          [
+            "B3"
+          ],
+          "141.00"
+        ]
+      ],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 6,
+      "disagreements": [],
+      "run_dir": "20261216T204208Z-case-heldout-006-ffd930",
+      "per_rule": [
+        [
+          "possible_surprise_bill",
+          true
+        ],
+        [
+          "balance_billing",
+          false
+        ]
+      ]
+    },
+    {
+      "case_id": "case-heldout-007",
+      "exit": "reconciliation_mismatch",
+      "reason": "line B3: arithmetic finds no issue on B3",
+      "steps": 6,
+      "tokens": 10143,
+      "seconds": 25.641,
+      "expected": 1,
+      "found_correct": 0,
+      "missed": [
+        [
+          "duplicate_charge",
+          [
+            "B4"
+          ],
+          "2.28"
+        ]
+      ],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 10,
+      "disagreements": [],
+      "run_dir": "20261216T204229Z-case-heldout-007-a17c47",
+      "per_rule": [
+        [
+          "duplicate_charge",
+          false
+        ]
+      ]
+    },
+    {
+      "case_id": "case-heldout-008",
+      "exit": "reconciliation_mismatch",
+      "reason": "line B1: arithmetic finds no issue on B1",
+      "steps": 2,
+      "tokens": 3385,
+      "seconds": 9.453,
+      "expected": 2,
+      "found_correct": 0,
+      "missed": [
+        [
+          "not_on_eob",
+          [
+            "B8"
+          ],
+          "662.00"
+        ],
+        [
+          "total_mismatch",
+          [],
+          "46.00"
+        ]
+      ],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 9,
+      "disagreements": [],
+      "run_dir": "20261216T204254Z-case-heldout-008-0e2dd0",
+      "per_rule": [
+        [
+          "not_on_eob",
+          false
+        ],
+        [
+          "total_mismatch",
+          false
+        ]
+      ]
+    },
+    {
+      "case_id": "case-heldout-009",
+      "exit": "reconciliation_mismatch",
+      "reason": "line B3: arithmetic finds no issue on B3",
+      "steps": 6,
+      "tokens": 10014,
+      "seconds": 28.391,
+      "expected": 2,
+      "found_correct": 1,
+      "missed": [
+        [
+          "possible_surprise_bill",
+          [
+            "B5"
+          ],
+          "117.41"
+        ]
+      ],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 7,
+      "disagreements": [],
+      "run_dir": "20261216T204304Z-case-heldout-009-dc65de",
+      "per_rule": [
+        [
+          "possible_surprise_bill",
+          false
+        ],
+        [
+          "balance_billing",
+          true
+        ]
+      ]
+    },
+    {
+      "case_id": "case-heldout-010",
+      "exit": "reconciliation_mismatch",
+      "reason": "line B3: arithmetic finds no issue on B3",
+      "steps": 6,
+      "tokens": 9994,
+      "seconds": 25.969,
+      "expected": 0,
+      "found_correct": 0,
+      "missed": [],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 8,
+      "disagreements": [],
+      "run_dir": "20261216T204332Z-case-heldout-010-0a55a3",
+      "per_rule": []
+    }
+  ]
+}

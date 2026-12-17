@@ -1,0 +1,200 @@
+{
+  "synthetic": true,
+  "case_id": "F2-repeat-code-other-date",
+  "split": "failures",
+  "generator": {
+    "script": "scripts/make_cases.py",
+    "version": 1,
+    "seed": "failures-2026"
+  },
+  "patient": {
+    "name": "Alex Chen (fictional)"
+  },
+  "bill": {
+    "provider": "Example Imaging & Lab Center (fictional)",
+    "statement_date": "2026-04-05",
+    "lines": [
+      {
+        "line_id": "B1",
+        "date": "2026-03-11",
+        "code": "SYN-0303",
+        "description": "Urine test",
+        "units": 1,
+        "charge": "50.00",
+        "patient_amount_due": "6.96",
+        "place_of_service": "outpatient",
+        "note": ""
+      },
+      {
+        "line_id": "B2",
+        "date": "2026-03-11",
+        "code": "SYN-0501",
+        "description": "Electrocardiogram (heart rhythm test)",
+        "units": 1,
+        "charge": "138.00",
+        "patient_amount_due": "20.01",
+        "place_of_service": "outpatient",
+        "note": ""
+      },
+      {
+        "line_id": "B3",
+        "date": "2026-03-11",
+        "code": "SYN-0402",
+        "description": "Ankle or wrist X-ray",
+        "units": 1,
+        "charge": "114.00",
+        "patient_amount_due": "9.48",
+        "place_of_service": "outpatient",
+        "note": ""
+      },
+      {
+        "line_id": "B4",
+        "date": "2026-03-11",
+        "code": "SYN-0304",
+        "description": "Strep or flu rapid test",
+        "units": 1,
+        "charge": "34.00",
+        "patient_amount_due": "2.40",
+        "place_of_service": "outpatient",
+        "note": ""
+      },
+      {
+        "line_id": "B5",
+        "date": "2026-03-11",
+        "code": "SYN-0302",
+        "description": "Comprehensive blood panel",
+        "units": 3,
+        "charge": "876.00",
+        "patient_amount_due": "101.44",
+        "place_of_service": "outpatient",
+        "note": ""
+      },
+      {
+        "line_id": "B6",
+        "date": "2026-03-11",
+        "code": "SYN-0301",
+        "description": "Basic blood panel",
+        "units": 1,
+        "charge": "154.00",
+        "patient_amount_due": "20.20",
+        "place_of_service": "outpatient",
+        "note": ""
+      },
+      {
+        "line_id": "B7",
+        "date": "2026-03-13",
+        "code": "SYN-0304",
+        "description": "Strep or flu rapid test",
+        "units": 2,
+        "charge": "216.00",
+        "patient_amount_due": "16.68",
+        "place_of_service": "outpatient",
+        "note": ""
+      }
+    ],
+    "stated_total_due": "177.17"
+  },
+  "eob": {
+    "insurer": "Example Mutual Insurance (fictional)",
+    "claim_ref": "SYN-CLM-12005",
+    "lines": [
+      {
+        "line_id": "E1",
+        "date": "2026-03-11",
+        "code": "SYN-0301",
+        "units": 1,
+        "billed": "154.00",
+        "allowed": "101.02",
+        "plan_paid": "80.82",
+        "patient_responsibility": "20.20",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E2",
+        "date": "2026-03-13",
+        "code": "SYN-0304",
+        "units": 2,
+        "billed": "216.00",
+        "allowed": "83.38",
+        "plan_paid": "66.70",
+        "patient_responsibility": "16.68",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E3",
+        "date": "2026-03-11",
+        "code": "SYN-0303",
+        "units": 1,
+        "billed": "50.00",
+        "allowed": "34.80",
+        "plan_paid": "27.84",
+        "patient_responsibility": "6.96",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E4",
+        "date": "2026-03-11",
+        "code": "SYN-0402",
+        "units": 1,
+        "billed": "114.00",
+        "allowed": "47.42",
+        "plan_paid": "37.94",
+        "patient_responsibility": "9.48",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E5",
+        "date": "2026-03-11",
+        "code": "SYN-0304",
+        "units": 1,
+        "billed": "34.00",
+        "allowed": "12.00",
+        "plan_paid": "9.60",
+        "patient_responsibility": "2.40",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E6",
+        "date": "2026-03-11",
+        "code": "SYN-0302",
+        "units": 3,
+        "billed": "876.00",
+        "allowed": "507.20",
+        "plan_paid": "405.76",
+        "patient_responsibility": "101.44",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E7",
+        "date": "2026-03-11",
+        "code": "SYN-0501",
+        "units": 1,
+        "billed": "138.00",
+        "allowed": "100.05",
+        "plan_paid": "80.04",
+        "patient_responsibility": "20.01",
+        "network": "in-network"
+      }
+    ],
+    "total_patient_responsibility": "177.17"
+  },
+  "expected": {
+    "issues": [],
+    "total_overcharge": "0.00",
+    "clean_bill_lines": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5",
+      "B6",
+      "B7"
+    ]
+  },
+  "generation_notes": {
+    "distractors": [
+      "SYN-0304 repeated on 2026-03-13 (legitimate)"
+    ],
+    "failure_case": "F2: a legitimate repeat must not be called a duplicate"
+  }
+}

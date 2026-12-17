@@ -1,0 +1,185 @@
+{
+  "synthetic": true,
+  "case_id": "case-dev-017",
+  "split": "dev",
+  "generator": {
+    "script": "scripts/make_cases.py",
+    "version": 1,
+    "seed": "dev-2026",
+    "min_per_rule": 4
+  },
+  "patient": {
+    "name": "Maya Haddad (fictional)"
+  },
+  "bill": {
+    "provider": "Example Family Clinic (fictional)",
+    "statement_date": "2026-08-03",
+    "lines": [
+      {
+        "line_id": "B1",
+        "date": "2026-06-20",
+        "code": "SYN-0702",
+        "description": "Splint application",
+        "units": 3,
+        "charge": "669.00",
+        "patient_amount_due": "45.02",
+        "place_of_service": "office",
+        "note": ""
+      },
+      {
+        "line_id": "B2",
+        "date": "2026-06-20",
+        "code": "SYN-0402",
+        "description": "Ankle or wrist X-ray",
+        "units": 1,
+        "charge": "146.00",
+        "patient_amount_due": "8.96",
+        "place_of_service": "office",
+        "note": ""
+      },
+      {
+        "line_id": "B3",
+        "date": "2026-06-20",
+        "code": "SYN-0602",
+        "description": "Injection of medication",
+        "units": 1,
+        "charge": "138.00",
+        "patient_amount_due": "5.74",
+        "place_of_service": "office",
+        "note": ""
+      },
+      {
+        "line_id": "B4",
+        "date": "2026-06-20",
+        "code": "SYN-0701",
+        "description": "Stitches - simple wound repair",
+        "units": 1,
+        "charge": "545.00",
+        "patient_amount_due": "370.38",
+        "place_of_service": "office",
+        "note": ""
+      },
+      {
+        "line_id": "B5",
+        "date": "2026-06-20",
+        "code": "SYN-0102",
+        "description": "Office visit - returning patient",
+        "units": 1,
+        "charge": "125.00",
+        "patient_amount_due": "6.39",
+        "place_of_service": "office",
+        "note": ""
+      },
+      {
+        "line_id": "B6",
+        "date": "2026-06-20",
+        "code": "SYN-0101",
+        "description": "Office visit - new patient (plain-language description written for this project)",
+        "units": 1,
+        "charge": "262.00",
+        "patient_amount_due": "19.57",
+        "place_of_service": "office",
+        "note": ""
+      }
+    ],
+    "stated_total_due": "456.06"
+  },
+  "eob": {
+    "insurer": "Sample Health Plan (fictional)",
+    "claim_ref": "SYN-CLM-18496",
+    "lines": [
+      {
+        "line_id": "E1",
+        "date": "2026-06-20",
+        "code": "SYN-0701",
+        "units": 1,
+        "billed": "545.00",
+        "allowed": "194.02",
+        "plan_paid": "174.62",
+        "patient_responsibility": "19.40",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E2",
+        "date": "2026-06-20",
+        "code": "SYN-0101",
+        "units": 1,
+        "billed": "262.00",
+        "allowed": "195.71",
+        "plan_paid": "176.14",
+        "patient_responsibility": "19.57",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E3",
+        "date": "2026-06-20",
+        "code": "SYN-0102",
+        "units": 1,
+        "billed": "125.00",
+        "allowed": "63.88",
+        "plan_paid": "57.49",
+        "patient_responsibility": "6.39",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E4",
+        "date": "2026-06-20",
+        "code": "SYN-0602",
+        "units": 1,
+        "billed": "138.00",
+        "allowed": "57.41",
+        "plan_paid": "51.67",
+        "patient_responsibility": "5.74",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E5",
+        "date": "2026-06-20",
+        "code": "SYN-0402",
+        "units": 1,
+        "billed": "146.00",
+        "allowed": "89.64",
+        "plan_paid": "80.68",
+        "patient_responsibility": "8.96",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E6",
+        "date": "2026-06-20",
+        "code": "SYN-0702",
+        "units": 3,
+        "billed": "669.00",
+        "allowed": "450.24",
+        "plan_paid": "405.22",
+        "patient_responsibility": "45.02",
+        "network": "in-network"
+      }
+    ],
+    "total_patient_responsibility": "105.08"
+  },
+  "expected": {
+    "issues": [
+      {
+        "rule": "balance_billing",
+        "bill_lines": [
+          "B4"
+        ],
+        "eob_lines": [
+          "E1"
+        ],
+        "amount": "350.98"
+      }
+    ],
+    "total_overcharge": "350.98",
+    "clean_bill_lines": [
+      "B1",
+      "B2",
+      "B3",
+      "B5",
+      "B6"
+    ]
+  },
+  "generation_notes": {
+    "distractors": []
+  }
+}

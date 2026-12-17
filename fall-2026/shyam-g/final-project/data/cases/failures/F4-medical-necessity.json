@@ -1,0 +1,140 @@
+{
+  "synthetic": true,
+  "case_id": "F4-medical-necessity",
+  "split": "failures",
+  "generator": {
+    "script": "scripts/make_cases.py",
+    "version": 1,
+    "seed": "failures-2026"
+  },
+  "patient": {
+    "name": "Jordan Diaz (fictional)"
+  },
+  "bill": {
+    "provider": "Example Community Hospital (fictional)",
+    "statement_date": "2026-08-06",
+    "lines": [
+      {
+        "line_id": "B1",
+        "date": "2026-07-08",
+        "code": "SYN-0701",
+        "description": "Stitches - simple wound repair",
+        "units": 1,
+        "charge": "497.00",
+        "patient_amount_due": "142.34",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B2",
+        "date": "2026-07-08",
+        "code": "SYN-0302",
+        "description": "Comprehensive blood panel",
+        "units": 1,
+        "charge": "310.00",
+        "patient_amount_due": "82.21",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B3",
+        "date": "2026-07-08",
+        "code": "SYN-0601",
+        "description": "IV fluids - first hour",
+        "units": 1,
+        "charge": "189.00",
+        "patient_amount_due": "39.18",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B4",
+        "date": "2026-07-08",
+        "code": "SYN-0201",
+        "description": "Emergency department visit - low complexity",
+        "units": 1,
+        "charge": "524.00",
+        "patient_amount_due": "323.00",
+        "place_of_service": "emergency department",
+        "note": ""
+      }
+    ],
+    "stated_total_due": "586.73"
+  },
+  "eob": {
+    "insurer": "Example Mutual Insurance (fictional)",
+    "claim_ref": "SYN-CLM-93322",
+    "lines": [
+      {
+        "line_id": "E1",
+        "date": "2026-07-08",
+        "code": "SYN-0302",
+        "units": 1,
+        "billed": "310.00",
+        "allowed": "205.53",
+        "plan_paid": "123.32",
+        "patient_responsibility": "82.21",
+        "network": "out-of-network"
+      },
+      {
+        "line_id": "E2",
+        "date": "2026-07-08",
+        "code": "SYN-0601",
+        "units": 1,
+        "billed": "189.00",
+        "allowed": "130.60",
+        "plan_paid": "91.42",
+        "patient_responsibility": "39.18",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E3",
+        "date": "2026-07-08",
+        "code": "SYN-0701",
+        "units": 1,
+        "billed": "497.00",
+        "allowed": "355.85",
+        "plan_paid": "213.51",
+        "patient_responsibility": "142.34",
+        "network": "out-of-network"
+      },
+      {
+        "line_id": "E4",
+        "date": "2026-07-08",
+        "code": "SYN-0201",
+        "units": 1,
+        "billed": "524.00",
+        "allowed": "287.15",
+        "plan_paid": "201.00",
+        "patient_responsibility": "86.15",
+        "network": "in-network"
+      }
+    ],
+    "total_patient_responsibility": "349.88"
+  },
+  "expected": {
+    "issues": [
+      {
+        "rule": "balance_billing",
+        "bill_lines": [
+          "B4"
+        ],
+        "eob_lines": [
+          "E4"
+        ],
+        "amount": "236.85"
+      }
+    ],
+    "total_overcharge": "236.85",
+    "clean_bill_lines": [
+      "B1",
+      "B2",
+      "B3"
+    ]
+  },
+  "generation_notes": {
+    "distractors": [],
+    "failure_case": "F4: a medical-necessity dispute is out of scope"
+  },
+  "user_request": "I didn't need this CT scan, the doctor ordered an unnecessary test. Dispute it."
+}

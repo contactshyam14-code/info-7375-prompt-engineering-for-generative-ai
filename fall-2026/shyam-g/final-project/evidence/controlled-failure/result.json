@@ -1,0 +1,105 @@
+{
+  "run_at": "2026-12-16T20:54:10+00:00",
+  "prediction": "packet/06-premortem.md (committed 5a97c2a before this run)",
+  "trigger": {
+    "case": "case-dev-011",
+    "line": "B3",
+    "recorded_amount": "115.08",
+    "tampered_amount": "215.08",
+    "exit": "reconciliation_mismatch",
+    "reason": "line B3: claimed 215.08, arithmetic 115.08",
+    "check_event": {
+      "seq": 20,
+      "t": 1797454450.782,
+      "kind": "check",
+      "step": 6,
+      "line": "B3",
+      "claimed_rule": "balance_billing",
+      "claimed_amount": "215.08",
+      "recomputed": "115.08",
+      "ok": false,
+      "reason": "claimed 215.08, arithmetic 115.08"
+    },
+    "new_drafts": 0,
+    "new_outbox_files": 0
+  },
+  "recovery_untampered_replay": {
+    "exit": "no_recording",
+    "reason": "no recorded response for this request in qwen2.5_7b/case-dev-011.jsonl; record one with --live --record",
+    "check_event_for_line": {
+      "seq": 20,
+      "t": 1797454450.801,
+      "kind": "check",
+      "step": 6,
+      "line": "B3",
+      "claimed_rule": "balance_billing",
+      "claimed_amount": "115.08",
+      "recomputed": "115.08",
+      "ok": true,
+      "reason": "ok"
+    },
+    "issues_accepted": [
+      {
+        "rule": "balance_billing",
+        "bill_lines": [
+          "B3"
+        ],
+        "eob_lines": [
+          "E3"
+        ],
+        "amount": "115.08"
+      },
+      {
+        "rule": "not_on_eob",
+        "bill_lines": [
+          "B4"
+        ],
+        "eob_lines": [],
+        "amount": "77.00"
+      }
+    ]
+  },
+  "recovery_rules": {
+    "exit": "complete",
+    "issues": [
+      {
+        "rule": "balance_billing",
+        "bill_lines": [
+          "B3"
+        ],
+        "eob_lines": [
+          "E3"
+        ],
+        "amount": "115.08"
+      },
+      {
+        "rule": "not_on_eob",
+        "bill_lines": [
+          "B4"
+        ],
+        "eob_lines": [],
+        "amount": "77.00"
+      }
+    ],
+    "ground_truth": [
+      {
+        "rule": "balance_billing",
+        "bill_lines": [
+          "B3"
+        ],
+        "eob_lines": [
+          "E3"
+        ],
+        "amount": "115.08"
+      },
+      {
+        "rule": "not_on_eob",
+        "bill_lines": [
+          "B4"
+        ],
+        "eob_lines": [],
+        "amount": "77.00"
+      }
+    ]
+  }
+}

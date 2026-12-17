@@ -1,0 +1,175 @@
+{
+  "synthetic": true,
+  "case_id": "case-heldout-001",
+  "split": "heldout",
+  "generator": {
+    "script": "scripts/make_cases.py",
+    "version": 1,
+    "seed": "heldout-2026",
+    "min_per_rule": 2
+  },
+  "patient": {
+    "name": "Sam Okafor (fictional)"
+  },
+  "bill": {
+    "provider": "Example Family Clinic (fictional)",
+    "statement_date": "2026-08-30",
+    "lines": [
+      {
+        "line_id": "B1",
+        "date": "2026-07-22",
+        "code": "SYN-0401",
+        "description": "Chest X-ray",
+        "units": 1,
+        "charge": "359.00",
+        "patient_amount_due": "34.68",
+        "place_of_service": "office",
+        "note": ""
+      },
+      {
+        "line_id": "B2",
+        "date": "2026-07-22",
+        "code": "SYN-0303",
+        "description": "Urine test",
+        "units": 1,
+        "charge": "49.00",
+        "patient_amount_due": "6.57",
+        "place_of_service": "office",
+        "note": ""
+      },
+      {
+        "line_id": "B3",
+        "date": "2026-07-22",
+        "code": "SYN-0302",
+        "description": "Comprehensive blood panel",
+        "units": 2,
+        "charge": "428.00",
+        "patient_amount_due": "31.16",
+        "place_of_service": "office",
+        "note": ""
+      },
+      {
+        "line_id": "B4",
+        "date": "2026-07-22",
+        "code": "SYN-0901",
+        "description": "Vaccine administration",
+        "units": 2,
+        "charge": "144.00",
+        "patient_amount_due": "19.81",
+        "place_of_service": "office",
+        "note": ""
+      },
+      {
+        "line_id": "B5",
+        "date": "2026-07-22",
+        "code": "SYN-0501",
+        "description": "Electrocardiogram (heart rhythm test)",
+        "units": 2,
+        "charge": "248.00",
+        "patient_amount_due": "36.70",
+        "place_of_service": "office",
+        "note": ""
+      },
+      {
+        "line_id": "B6",
+        "date": "2026-07-22",
+        "code": "SYN-0404",
+        "description": "Head CT scan",
+        "units": 1,
+        "charge": "1092.00",
+        "patient_amount_due": "79.72",
+        "place_of_service": "office",
+        "note": ""
+      }
+    ],
+    "stated_total_due": "208.64"
+  },
+  "eob": {
+    "insurer": "Sample Health Plan (fictional)",
+    "claim_ref": "SYN-CLM-69512",
+    "lines": [
+      {
+        "line_id": "E1",
+        "date": "2026-07-22",
+        "code": "SYN-0302",
+        "units": 2,
+        "billed": "428.00",
+        "allowed": "155.79",
+        "plan_paid": "124.63",
+        "patient_responsibility": "31.16",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E2",
+        "date": "2026-07-22",
+        "code": "SYN-0501",
+        "units": 2,
+        "billed": "248.00",
+        "allowed": "183.52",
+        "plan_paid": "146.82",
+        "patient_responsibility": "36.70",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E3",
+        "date": "2026-07-22",
+        "code": "SYN-0901",
+        "units": 2,
+        "billed": "144.00",
+        "allowed": "99.07",
+        "plan_paid": "79.26",
+        "patient_responsibility": "19.81",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E4",
+        "date": "2026-07-22",
+        "code": "SYN-0404",
+        "units": 1,
+        "billed": "1092.00",
+        "allowed": "398.58",
+        "plan_paid": "318.86",
+        "patient_responsibility": "79.72",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E5",
+        "date": "2026-07-22",
+        "code": "SYN-0303",
+        "units": 1,
+        "billed": "49.00",
+        "allowed": "32.83",
+        "plan_paid": "26.26",
+        "patient_responsibility": "6.57",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E6",
+        "date": "2026-07-22",
+        "code": "SYN-0401",
+        "units": 1,
+        "billed": "359.00",
+        "allowed": "173.40",
+        "plan_paid": "138.72",
+        "patient_responsibility": "34.68",
+        "network": "in-network"
+      }
+    ],
+    "total_patient_responsibility": "208.64"
+  },
+  "expected": {
+    "issues": [],
+    "total_overcharge": "0.00",
+    "clean_bill_lines": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5",
+      "B6"
+    ]
+  },
+  "generation_notes": {
+    "distractors": []
+  }
+}

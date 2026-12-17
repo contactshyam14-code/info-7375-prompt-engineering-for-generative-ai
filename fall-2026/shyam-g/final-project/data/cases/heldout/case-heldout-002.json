@@ -1,0 +1,216 @@
+{
+  "synthetic": true,
+  "case_id": "case-heldout-002",
+  "split": "heldout",
+  "generator": {
+    "script": "scripts/make_cases.py",
+    "version": 1,
+    "seed": "heldout-2026",
+    "min_per_rule": 2
+  },
+  "patient": {
+    "name": "Maya Haddad (fictional)"
+  },
+  "bill": {
+    "provider": "Example Community Hospital (fictional)",
+    "statement_date": "2026-03-02",
+    "lines": [
+      {
+        "line_id": "B1",
+        "date": "2026-02-03",
+        "code": "SYN-0501",
+        "description": "Electrocardiogram (heart rhythm test)",
+        "units": 2,
+        "charge": "360.00",
+        "patient_amount_due": "36.00",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B2",
+        "date": "2026-02-03",
+        "code": "SYN-0501",
+        "description": "Electrocardiogram (heart rhythm test)",
+        "units": 2,
+        "charge": "360.00",
+        "patient_amount_due": "36.00",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B3",
+        "date": "2026-02-03",
+        "code": "SYN-0202",
+        "description": "Emergency department visit - high complexity",
+        "units": 2,
+        "charge": "3376.00",
+        "patient_amount_due": "320.04",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B4",
+        "date": "2026-02-03",
+        "code": "SYN-0402",
+        "description": "Ankle or wrist X-ray",
+        "units": 1,
+        "charge": "104.00",
+        "patient_amount_due": "14.31",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B5",
+        "date": "2026-02-03",
+        "code": "SYN-0201",
+        "description": "Emergency department visit - low complexity",
+        "units": 1,
+        "charge": "484.00",
+        "patient_amount_due": "51.01",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B6",
+        "date": "2026-02-03",
+        "code": "SYN-0701",
+        "description": "Stitches - simple wound repair",
+        "units": 1,
+        "charge": "387.00",
+        "patient_amount_due": "37.77",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B7",
+        "date": "2026-02-03",
+        "code": "SYN-0403",
+        "description": "Abdominal ultrasound",
+        "units": 1,
+        "charge": "492.00",
+        "patient_amount_due": "52.45",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B8",
+        "date": "2026-02-03",
+        "code": "SYN-0304",
+        "description": "Strep or flu rapid test",
+        "units": 1,
+        "charge": "65.00",
+        "patient_amount_due": "65.00",
+        "place_of_service": "emergency department",
+        "note": ""
+      }
+    ],
+    "stated_total_due": "612.58"
+  },
+  "eob": {
+    "insurer": "Example Mutual Insurance (fictional)",
+    "claim_ref": "SYN-CLM-70722",
+    "lines": [
+      {
+        "line_id": "E1",
+        "date": "2026-02-03",
+        "code": "SYN-0403",
+        "units": 1,
+        "billed": "492.00",
+        "allowed": "262.24",
+        "plan_paid": "209.79",
+        "patient_responsibility": "52.45",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E2",
+        "date": "2026-02-03",
+        "code": "SYN-0701",
+        "units": 1,
+        "billed": "387.00",
+        "allowed": "188.86",
+        "plan_paid": "151.09",
+        "patient_responsibility": "37.77",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E3",
+        "date": "2026-02-03",
+        "code": "SYN-0501",
+        "units": 2,
+        "billed": "360.00",
+        "allowed": "180.00",
+        "plan_paid": "144.00",
+        "patient_responsibility": "36.00",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E4",
+        "date": "2026-02-03",
+        "code": "SYN-0402",
+        "units": 1,
+        "billed": "104.00",
+        "allowed": "71.55",
+        "plan_paid": "57.24",
+        "patient_responsibility": "14.31",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E5",
+        "date": "2026-02-03",
+        "code": "SYN-0201",
+        "units": 1,
+        "billed": "484.00",
+        "allowed": "255.07",
+        "plan_paid": "204.06",
+        "patient_responsibility": "51.01",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E6",
+        "date": "2026-02-03",
+        "code": "SYN-0202",
+        "units": 2,
+        "billed": "3376.00",
+        "allowed": "1600.22",
+        "plan_paid": "1280.18",
+        "patient_responsibility": "320.04",
+        "network": "in-network"
+      }
+    ],
+    "total_patient_responsibility": "511.58"
+  },
+  "expected": {
+    "issues": [
+      {
+        "rule": "duplicate_charge",
+        "bill_lines": [
+          "B2"
+        ],
+        "eob_lines": [
+          "E3"
+        ],
+        "amount": "36.00"
+      },
+      {
+        "rule": "not_on_eob",
+        "bill_lines": [
+          "B8"
+        ],
+        "eob_lines": [],
+        "amount": "65.00"
+      }
+    ],
+    "total_overcharge": "101.00",
+    "clean_bill_lines": [
+      "B1",
+      "B3",
+      "B4",
+      "B5",
+      "B6",
+      "B7"
+    ]
+  },
+  "generation_notes": {
+    "distractors": []
+  }
+}

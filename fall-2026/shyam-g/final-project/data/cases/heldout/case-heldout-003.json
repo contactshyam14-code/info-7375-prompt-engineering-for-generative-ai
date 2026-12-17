@@ -1,0 +1,129 @@
+{
+  "synthetic": true,
+  "case_id": "case-heldout-003",
+  "split": "heldout",
+  "generator": {
+    "script": "scripts/make_cases.py",
+    "version": 1,
+    "seed": "heldout-2026",
+    "min_per_rule": 2
+  },
+  "patient": {
+    "name": "Alex Chen (fictional)"
+  },
+  "bill": {
+    "provider": "Example Imaging & Lab Center (fictional)",
+    "statement_date": "2026-03-31",
+    "lines": [
+      {
+        "line_id": "B1",
+        "date": "2026-03-08",
+        "code": "SYN-0602",
+        "description": "Injection of medication",
+        "units": 1,
+        "charge": "59.00",
+        "patient_amount_due": "6.98",
+        "place_of_service": "outpatient",
+        "note": ""
+      },
+      {
+        "line_id": "B2",
+        "date": "2026-03-08",
+        "code": "SYN-0501",
+        "description": "Electrocardiogram (heart rhythm test)",
+        "units": 3,
+        "charge": "210.00",
+        "patient_amount_due": "30.74",
+        "place_of_service": "outpatient",
+        "note": ""
+      },
+      {
+        "line_id": "B3",
+        "date": "2026-03-08",
+        "code": "SYN-0403",
+        "description": "Abdominal ultrasound",
+        "units": 1,
+        "charge": "1042.00",
+        "patient_amount_due": "226.32",
+        "place_of_service": "outpatient",
+        "note": ""
+      },
+      {
+        "line_id": "B4",
+        "date": "2026-03-08",
+        "code": "SYN-0701",
+        "description": "Stitches - simple wound repair",
+        "units": 1,
+        "charge": "684.00",
+        "patient_amount_due": "134.20",
+        "place_of_service": "outpatient",
+        "note": ""
+      }
+    ],
+    "stated_total_due": "398.24"
+  },
+  "eob": {
+    "insurer": "Example Mutual Insurance (fictional)",
+    "claim_ref": "SYN-CLM-45909",
+    "lines": [
+      {
+        "line_id": "E1",
+        "date": "2026-03-08",
+        "code": "SYN-0403",
+        "units": 1,
+        "billed": "1042.00",
+        "allowed": "754.41",
+        "plan_paid": "528.09",
+        "patient_responsibility": "226.32",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E2",
+        "date": "2026-03-08",
+        "code": "SYN-0701",
+        "units": 1,
+        "billed": "684.00",
+        "allowed": "447.34",
+        "plan_paid": "313.14",
+        "patient_responsibility": "134.20",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E3",
+        "date": "2026-03-08",
+        "code": "SYN-0602",
+        "units": 1,
+        "billed": "59.00",
+        "allowed": "23.25",
+        "plan_paid": "16.27",
+        "patient_responsibility": "6.98",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E4",
+        "date": "2026-03-08",
+        "code": "SYN-0501",
+        "units": 3,
+        "billed": "210.00",
+        "allowed": "102.48",
+        "plan_paid": "71.74",
+        "patient_responsibility": "30.74",
+        "network": "in-network"
+      }
+    ],
+    "total_patient_responsibility": "398.24"
+  },
+  "expected": {
+    "issues": [],
+    "total_overcharge": "0.00",
+    "clean_bill_lines": [
+      "B1",
+      "B2",
+      "B3",
+      "B4"
+    ]
+  },
+  "generation_notes": {
+    "distractors": []
+  }
+}

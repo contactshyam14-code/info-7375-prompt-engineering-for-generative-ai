@@ -1,0 +1,134 @@
+{
+  "synthetic": true,
+  "case_id": "case-dev-006",
+  "split": "dev",
+  "generator": {
+    "script": "scripts/make_cases.py",
+    "version": 1,
+    "seed": "dev-2026",
+    "min_per_rule": 4
+  },
+  "patient": {
+    "name": "Priya Natarajan (fictional)"
+  },
+  "bill": {
+    "provider": "Example Community Hospital (fictional)",
+    "statement_date": "2026-06-15",
+    "lines": [
+      {
+        "line_id": "B1",
+        "date": "2026-05-24",
+        "code": "SYN-0601",
+        "description": "IV fluids - first hour",
+        "units": 1,
+        "charge": "201.00",
+        "patient_amount_due": "11.94",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B2",
+        "date": "2026-05-24",
+        "code": "SYN-0601",
+        "description": "IV fluids - first hour",
+        "units": 1,
+        "charge": "201.00",
+        "patient_amount_due": "11.94",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B3",
+        "date": "2026-05-24",
+        "code": "SYN-0602",
+        "description": "Injection of medication",
+        "units": 1,
+        "charge": "39.00",
+        "patient_amount_due": "7.02",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B4",
+        "date": "2026-05-24",
+        "code": "SYN-0501",
+        "description": "Electrocardiogram (heart rhythm test)",
+        "units": 1,
+        "charge": "188.00",
+        "patient_amount_due": "54.30",
+        "place_of_service": "emergency department",
+        "note": ""
+      }
+    ],
+    "stated_total_due": "193.20"
+  },
+  "eob": {
+    "insurer": "Example Mutual Insurance (fictional)",
+    "claim_ref": "SYN-CLM-79721",
+    "lines": [
+      {
+        "line_id": "E1",
+        "date": "2026-05-24",
+        "code": "SYN-0601",
+        "units": 1,
+        "billed": "201.00",
+        "allowed": "119.39",
+        "plan_paid": "107.45",
+        "patient_responsibility": "11.94",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E2",
+        "date": "2026-05-24",
+        "code": "SYN-0501",
+        "units": 1,
+        "billed": "188.00",
+        "allowed": "135.74",
+        "plan_paid": "81.44",
+        "patient_responsibility": "54.30",
+        "network": "out-of-network"
+      },
+      {
+        "line_id": "E3",
+        "date": "2026-05-24",
+        "code": "SYN-0602",
+        "units": 1,
+        "billed": "39.00",
+        "allowed": "17.55",
+        "plan_paid": "10.53",
+        "patient_responsibility": "7.02",
+        "network": "out-of-network"
+      }
+    ],
+    "total_patient_responsibility": "73.26"
+  },
+  "expected": {
+    "issues": [
+      {
+        "rule": "duplicate_charge",
+        "bill_lines": [
+          "B2"
+        ],
+        "eob_lines": [
+          "E1"
+        ],
+        "amount": "11.94"
+      },
+      {
+        "rule": "total_mismatch",
+        "bill_lines": [],
+        "eob_lines": [],
+        "amount": "108.00"
+      }
+    ],
+    "total_overcharge": "119.94",
+    "clean_bill_lines": [
+      "B1",
+      "B3",
+      "B4"
+    ]
+  },
+  "generation_notes": {
+    "distractors": []
+  }
+}

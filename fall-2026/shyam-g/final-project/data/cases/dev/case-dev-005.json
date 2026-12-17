@@ -1,0 +1,177 @@
+{
+  "synthetic": true,
+  "case_id": "case-dev-005",
+  "split": "dev",
+  "generator": {
+    "script": "scripts/make_cases.py",
+    "version": 1,
+    "seed": "dev-2026",
+    "min_per_rule": 4
+  },
+  "patient": {
+    "name": "Jordan Diaz (fictional)"
+  },
+  "bill": {
+    "provider": "Example Community Hospital (fictional)",
+    "statement_date": "2026-10-15",
+    "lines": [
+      {
+        "line_id": "B1",
+        "date": "2026-09-14",
+        "code": "SYN-0701",
+        "description": "Stitches - simple wound repair",
+        "units": 1,
+        "charge": "483.00",
+        "patient_amount_due": "22.17",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B2",
+        "date": "2026-09-14",
+        "code": "SYN-0602",
+        "description": "Injection of medication",
+        "units": 3,
+        "charge": "279.00",
+        "patient_amount_due": "69.42",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B3",
+        "date": "2026-09-14",
+        "code": "SYN-0402",
+        "description": "Ankle or wrist X-ray",
+        "units": 1,
+        "charge": "124.00",
+        "patient_amount_due": "19.94",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B4",
+        "date": "2026-09-14",
+        "code": "SYN-0302",
+        "description": "Comprehensive blood panel",
+        "units": 1,
+        "charge": "88.00",
+        "patient_amount_due": "5.47",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B5",
+        "date": "2026-09-14",
+        "code": "SYN-0404",
+        "description": "Head CT scan",
+        "units": 2,
+        "charge": "3920.00",
+        "patient_amount_due": "1146.21",
+        "place_of_service": "emergency department",
+        "note": ""
+      },
+      {
+        "line_id": "B6",
+        "date": "2026-09-15",
+        "code": "SYN-0404",
+        "description": "Head CT scan",
+        "units": 1,
+        "charge": "2674.00",
+        "patient_amount_due": "644.97",
+        "place_of_service": "emergency department",
+        "note": ""
+      }
+    ],
+    "stated_total_due": "1908.18"
+  },
+  "eob": {
+    "insurer": "Example Mutual Insurance (fictional)",
+    "claim_ref": "SYN-CLM-43400",
+    "lines": [
+      {
+        "line_id": "E1",
+        "date": "2026-09-14",
+        "code": "SYN-0302",
+        "units": 1,
+        "billed": "88.00",
+        "allowed": "54.74",
+        "plan_paid": "49.27",
+        "patient_responsibility": "5.47",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E2",
+        "date": "2026-09-14",
+        "code": "SYN-0404",
+        "units": 2,
+        "billed": "3920.00",
+        "allowed": "2865.52",
+        "plan_paid": "1719.31",
+        "patient_responsibility": "1146.21",
+        "network": "out-of-network"
+      },
+      {
+        "line_id": "E3",
+        "date": "2026-09-15",
+        "code": "SYN-0404",
+        "units": 1,
+        "billed": "2674.00",
+        "allowed": "1612.42",
+        "plan_paid": "967.45",
+        "patient_responsibility": "644.97",
+        "network": "out-of-network"
+      },
+      {
+        "line_id": "E4",
+        "date": "2026-09-14",
+        "code": "SYN-0402",
+        "units": 1,
+        "billed": "124.00",
+        "allowed": "49.85",
+        "plan_paid": "29.91",
+        "patient_responsibility": "19.94",
+        "network": "out-of-network"
+      },
+      {
+        "line_id": "E5",
+        "date": "2026-09-14",
+        "code": "SYN-0602",
+        "units": 3,
+        "billed": "279.00",
+        "allowed": "173.54",
+        "plan_paid": "104.12",
+        "patient_responsibility": "69.42",
+        "network": "out-of-network"
+      },
+      {
+        "line_id": "E6",
+        "date": "2026-09-14",
+        "code": "SYN-0701",
+        "units": 1,
+        "billed": "483.00",
+        "allowed": "221.70",
+        "plan_paid": "199.53",
+        "patient_responsibility": "22.17",
+        "network": "in-network"
+      }
+    ],
+    "total_patient_responsibility": "1908.18"
+  },
+  "expected": {
+    "issues": [],
+    "total_overcharge": "0.00",
+    "clean_bill_lines": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5",
+      "B6"
+    ]
+  },
+  "generation_notes": {
+    "distractors": [
+      "SYN-0404 repeated on 2026-09-15 (legitimate)"
+    ]
+  }
+}

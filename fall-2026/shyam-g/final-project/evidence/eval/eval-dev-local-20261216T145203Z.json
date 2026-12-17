@@ -1,0 +1,634 @@
+{
+  "split": "dev",
+  "decider": "local",
+  "cases": 20,
+  "run_at": "2026-12-16T14:52:03+00:00",
+  "mode": "replay",
+  "model": "qwen2.5:7b",
+  "seal": "not required (dev split)",
+  "recall": {
+    "found": 7,
+    "planted": 24,
+    "rate": 0.2916666666666667,
+    "wilson_95": [
+      0.1491,
+      0.4917
+    ]
+  },
+  "false_flags": {
+    "lines": 0,
+    "lines_checked": 138,
+    "per_case": 0.0,
+    "rate_per_line": 0.0,
+    "wilson_95": [
+      0.0,
+      0.0271
+    ]
+  },
+  "complete": {
+    "cases": 1,
+    "of": 20,
+    "wilson_95": [
+      0.0089,
+      0.2361
+    ]
+  },
+  "exits": {
+    "reconciliation_mismatch": 18,
+    "complete": 1,
+    "no_recording": 1
+  },
+  "per_rule": {
+    "balance_billing": {
+      "found": 2,
+      "planted": 4
+    },
+    "duplicate_charge": {
+      "found": 1,
+      "planted": 4
+    },
+    "not_on_eob": {
+      "found": 1,
+      "planted": 4
+    },
+    "possible_surprise_bill": {
+      "found": 1,
+      "planted": 4
+    },
+    "total_mismatch": {
+      "found": 0,
+      "planted": 4
+    },
+    "units_mismatch": {
+      "found": 2,
+      "planted": 4
+    }
+  },
+  "claims_refused_by_arithmetic": {
+    "cases": 18,
+    "kinds": {
+      "flagged a line the arithmetic finds clean": 17,
+      "right line, wrong rule": 1
+    }
+  },
+  "disagreements": 0,
+  "tokens": 166983,
+  "targets": {
+    "recall_min": 0.8,
+    "false_flags_per_case_max": 1.0
+  },
+  "meets_targets": false,
+  "rows": [
+    {
+      "case_id": "case-dev-001",
+      "exit": "reconciliation_mismatch",
+      "reason": "line B1: arithmetic finds no issue on B1",
+      "steps": 2,
+      "tokens": 3374,
+      "expected": 2,
+      "found_correct": 0,
+      "missed": [
+        [
+          "duplicate_charge",
+          [
+            "B3"
+          ],
+          "61.28"
+        ],
+        [
+          "possible_surprise_bill",
+          [
+            "B7"
+          ],
+          "92.20"
+        ]
+      ],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 9,
+      "disagreements": [],
+      "run_dir": "20261216T145203Z-case-dev-001-2a81e7",
+      "per_rule": [
+        [
+          "possible_surprise_bill",
+          false
+        ],
+        [
+          "duplicate_charge",
+          false
+        ]
+      ]
+    },
+    {
+      "case_id": "case-dev-002",
+      "exit": "complete",
+      "reason": "every bill line and the total are resolved",
+      "steps": 12,
+      "tokens": 19079,
+      "expected": 0,
+      "found_correct": 0,
+      "missed": [],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 6,
+      "disagreements": [],
+      "run_dir": "20261216T145203Z-case-dev-002-632b12",
+      "per_rule": []
+    },
+    {
+      "case_id": "case-dev-003",
+      "exit": "reconciliation_mismatch",
+      "reason": "line B1: arithmetic finds no issue on B1",
+      "steps": 2,
+      "tokens": 3385,
+      "expected": 1,
+      "found_correct": 0,
+      "missed": [
+        [
+          "possible_surprise_bill",
+          [
+            "B2"
+          ],
+          "26.50"
+        ]
+      ],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 8,
+      "disagreements": [],
+      "run_dir": "20261216T145203Z-case-dev-003-6ad663",
+      "per_rule": [
+        [
+          "possible_surprise_bill",
+          false
+        ]
+      ]
+    },
+    {
+      "case_id": "case-dev-004",
+      "exit": "reconciliation_mismatch",
+      "reason": "line B3: arithmetic finds no issue on B3",
+      "steps": 6,
+      "tokens": 9845,
+      "expected": 0,
+      "found_correct": 0,
+      "missed": [],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 6,
+      "disagreements": [],
+      "run_dir": "20261216T145203Z-case-dev-004-a38f56",
+      "per_rule": []
+    },
+    {
+      "case_id": "case-dev-005",
+      "exit": "reconciliation_mismatch",
+      "reason": "line B2: arithmetic finds no issue on B2",
+      "steps": 4,
+      "tokens": 6644,
+      "expected": 0,
+      "found_correct": 0,
+      "missed": [],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 7,
+      "disagreements": [],
+      "run_dir": "20261216T145203Z-case-dev-005-677f20",
+      "per_rule": []
+    },
+    {
+      "case_id": "case-dev-006",
+      "exit": "reconciliation_mismatch",
+      "reason": "line B2: arithmetic says duplicate_charge, claim says possible_surprise_bill",
+      "steps": 4,
+      "tokens": 6382,
+      "expected": 2,
+      "found_correct": 0,
+      "missed": [
+        [
+          "duplicate_charge",
+          [
+            "B2"
+          ],
+          "11.94"
+        ],
+        [
+          "total_mismatch",
+          [],
+          "108.00"
+        ]
+      ],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 5,
+      "disagreements": [],
+      "run_dir": "20261216T145203Z-case-dev-006-35e6b1",
+      "per_rule": [
+        [
+          "duplicate_charge",
+          false
+        ],
+        [
+          "total_mismatch",
+          false
+        ]
+      ]
+    },
+    {
+      "case_id": "case-dev-007",
+      "exit": "reconciliation_mismatch",
+      "reason": "line B3: arithmetic finds no issue on B3",
+      "steps": 6,
+      "tokens": 10067,
+      "expected": 1,
+      "found_correct": 1,
+      "missed": [],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 8,
+      "disagreements": [],
+      "run_dir": "20261216T145203Z-case-dev-007-2ab0c8",
+      "per_rule": [
+        [
+          "units_mismatch",
+          true
+        ]
+      ]
+    },
+    {
+      "case_id": "case-dev-008",
+      "exit": "reconciliation_mismatch",
+      "reason": "line B3: arithmetic finds no issue on B3",
+      "steps": 6,
+      "tokens": 9648,
+      "expected": 1,
+      "found_correct": 1,
+      "missed": [],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 5,
+      "disagreements": [],
+      "run_dir": "20261216T145203Z-case-dev-008-a235b4",
+      "per_rule": [
+        [
+          "duplicate_charge",
+          true
+        ]
+      ]
+    },
+    {
+      "case_id": "case-dev-009",
+      "exit": "reconciliation_mismatch",
+      "reason": "line B1: arithmetic finds no issue on B1",
+      "steps": 2,
+      "tokens": 3305,
+      "expected": 2,
+      "found_correct": 0,
+      "missed": [
+        [
+          "possible_surprise_bill",
+          [
+            "B2"
+          ],
+          "172.59"
+        ],
+        [
+          "total_mismatch",
+          [],
+          "27.00"
+        ]
+      ],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 6,
+      "disagreements": [],
+      "run_dir": "20261216T145203Z-case-dev-009-dee344",
+      "per_rule": [
+        [
+          "possible_surprise_bill",
+          false
+        ],
+        [
+          "total_mismatch",
+          false
+        ]
+      ]
+    },
+    {
+      "case_id": "case-dev-010",
+      "exit": "reconciliation_mismatch",
+      "reason": "line B2: arithmetic finds no issue on B2",
+      "steps": 4,
+      "tokens": 6762,
+      "expected": 2,
+      "found_correct": 1,
+      "missed": [
+        [
+          "duplicate_charge",
+          [
+            "B4"
+          ],
+          "43.19"
+        ]
+      ],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 8,
+      "disagreements": [],
+      "run_dir": "20261216T145203Z-case-dev-010-6fe40d",
+      "per_rule": [
+        [
+          "duplicate_charge",
+          false
+        ],
+        [
+          "possible_surprise_bill",
+          true
+        ]
+      ]
+    },
+    {
+      "case_id": "case-dev-011",
+      "exit": "no_recording",
+      "reason": "no recorded response for this request in local/case-dev-011.jsonl; record one with --live --record",
+      "steps": 10,
+      "tokens": 15655,
+      "expected": 2,
+      "found_correct": 2,
+      "missed": [],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 5,
+      "disagreements": [],
+      "run_dir": "20261216T145203Z-case-dev-011-d6e705",
+      "per_rule": [
+        [
+          "balance_billing",
+          true
+        ],
+        [
+          "not_on_eob",
+          true
+        ]
+      ]
+    },
+    {
+      "case_id": "case-dev-012",
+      "exit": "reconciliation_mismatch",
+      "reason": "line B1: arithmetic finds no issue on B1",
+      "steps": 2,
+      "tokens": 3361,
+      "expected": 2,
+      "found_correct": 0,
+      "missed": [
+        [
+          "balance_billing",
+          [
+            "B7"
+          ],
+          "65.09"
+        ],
+        [
+          "total_mismatch",
+          [],
+          "47.00"
+        ]
+      ],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 8,
+      "disagreements": [],
+      "run_dir": "20261216T145203Z-case-dev-012-be277a",
+      "per_rule": [
+        [
+          "total_mismatch",
+          false
+        ],
+        [
+          "balance_billing",
+          false
+        ]
+      ]
+    },
+    {
+      "case_id": "case-dev-013",
+      "exit": "reconciliation_mismatch",
+      "reason": "line B1: arithmetic finds no issue on B1",
+      "steps": 2,
+      "tokens": 3322,
+      "expected": 2,
+      "found_correct": 0,
+      "missed": [
+        [
+          "not_on_eob",
+          [
+            "B6"
+          ],
+          "432.00"
+        ],
+        [
+          "units_mismatch",
+          [
+            "B4"
+          ],
+          "52.00"
+        ]
+      ],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 7,
+      "disagreements": [],
+      "run_dir": "20261216T145203Z-case-dev-013-c99594",
+      "per_rule": [
+        [
+          "units_mismatch",
+          false
+        ],
+        [
+          "not_on_eob",
+          false
+        ]
+      ]
+    },
+    {
+      "case_id": "case-dev-014",
+      "exit": "reconciliation_mismatch",
+      "reason": "line B3: arithmetic finds no issue on B3",
+      "steps": 6,
+      "tokens": 9834,
+      "expected": 2,
+      "found_correct": 0,
+      "missed": [
+        [
+          "balance_billing",
+          [
+            "B4"
+          ],
+          "61.40"
+        ],
+        [
+          "not_on_eob",
+          [
+            "B5"
+          ],
+          "231.00"
+        ]
+      ],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 6,
+      "disagreements": [],
+      "run_dir": "20261216T145203Z-case-dev-014-4b35a4",
+      "per_rule": [
+        [
+          "balance_billing",
+          false
+        ],
+        [
+          "not_on_eob",
+          false
+        ]
+      ]
+    },
+    {
+      "case_id": "case-dev-015",
+      "exit": "reconciliation_mismatch",
+      "reason": "line B3: arithmetic finds no issue on B3",
+      "steps": 6,
+      "tokens": 10070,
+      "expected": 2,
+      "found_correct": 1,
+      "missed": [
+        [
+          "not_on_eob",
+          [
+            "B7"
+          ],
+          "1743.00"
+        ]
+      ],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 8,
+      "disagreements": [],
+      "run_dir": "20261216T145203Z-case-dev-015-e6677c",
+      "per_rule": [
+        [
+          "units_mismatch",
+          true
+        ],
+        [
+          "not_on_eob",
+          false
+        ]
+      ]
+    },
+    {
+      "case_id": "case-dev-016",
+      "exit": "reconciliation_mismatch",
+      "reason": "line B2: arithmetic finds no issue on B2",
+      "steps": 4,
+      "tokens": 6675,
+      "expected": 0,
+      "found_correct": 0,
+      "missed": [],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 8,
+      "disagreements": [],
+      "run_dir": "20261216T145203Z-case-dev-016-874799",
+      "per_rule": []
+    },
+    {
+      "case_id": "case-dev-017",
+      "exit": "reconciliation_mismatch",
+      "reason": "line B6: arithmetic finds no issue on B6",
+      "steps": 12,
+      "tokens": 19792,
+      "expected": 1,
+      "found_correct": 1,
+      "missed": [],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 7,
+      "disagreements": [],
+      "run_dir": "20261216T145203Z-case-dev-017-745953",
+      "per_rule": [
+        [
+          "balance_billing",
+          true
+        ]
+      ]
+    },
+    {
+      "case_id": "case-dev-018",
+      "exit": "reconciliation_mismatch",
+      "reason": "line B2: arithmetic finds no issue on B2",
+      "steps": 4,
+      "tokens": 6697,
+      "expected": 0,
+      "found_correct": 0,
+      "missed": [],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 8,
+      "disagreements": [],
+      "run_dir": "20261216T145203Z-case-dev-018-5b35b5",
+      "per_rule": []
+    },
+    {
+      "case_id": "case-dev-019",
+      "exit": "reconciliation_mismatch",
+      "reason": "line B1: arithmetic finds no issue on B1",
+      "steps": 2,
+      "tokens": 3410,
+      "expected": 2,
+      "found_correct": 0,
+      "missed": [
+        [
+          "total_mismatch",
+          [],
+          "221.00"
+        ],
+        [
+          "units_mismatch",
+          [
+            "B6"
+          ],
+          "2762.00"
+        ]
+      ],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 9,
+      "disagreements": [],
+      "run_dir": "20261216T145203Z-case-dev-019-d18520",
+      "per_rule": [
+        [
+          "units_mismatch",
+          false
+        ],
+        [
+          "total_mismatch",
+          false
+        ]
+      ]
+    },
+    {
+      "case_id": "case-dev-020",
+      "exit": "reconciliation_mismatch",
+      "reason": "line B3: arithmetic finds no issue on B3",
+      "steps": 6,
+      "tokens": 9676,
+      "expected": 0,
+      "found_correct": 0,
+      "missed": [],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 4,
+      "disagreements": [],
+      "run_dir": "20261216T145203Z-case-dev-020-9e3f4b",
+      "per_rule": []
+    }
+  ]
+}

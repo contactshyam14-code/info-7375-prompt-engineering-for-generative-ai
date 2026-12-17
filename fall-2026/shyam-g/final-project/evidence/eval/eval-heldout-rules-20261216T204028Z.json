@@ -1,0 +1,308 @@
+{
+  "split": "heldout",
+  "decider": "rules",
+  "cases": 10,
+  "run_at": "2026-12-16T20:40:28+00:00",
+  "mode": "rules (no model)",
+  "model": null,
+  "seal": "seal verified",
+  "recall": {
+    "found": 12,
+    "planted": 12,
+    "rate": 1.0,
+    "wilson_95": [
+      0.7575,
+      1.0
+    ]
+  },
+  "false_flags": {
+    "lines": 0,
+    "lines_checked": 76,
+    "per_case": 0.0,
+    "rate_per_line": 0.0,
+    "wilson_95": [
+      0.0,
+      0.0481
+    ]
+  },
+  "complete": {
+    "cases": 10,
+    "of": 10,
+    "wilson_95": [
+      0.7225,
+      1.0
+    ]
+  },
+  "exits": {
+    "complete": 10
+  },
+  "per_rule": {
+    "balance_billing": {
+      "found": 2,
+      "planted": 2
+    },
+    "duplicate_charge": {
+      "found": 2,
+      "planted": 2
+    },
+    "not_on_eob": {
+      "found": 2,
+      "planted": 2
+    },
+    "possible_surprise_bill": {
+      "found": 2,
+      "planted": 2
+    },
+    "total_mismatch": {
+      "found": 2,
+      "planted": 2
+    },
+    "units_mismatch": {
+      "found": 2,
+      "planted": 2
+    }
+  },
+  "claims_refused_by_arithmetic": {
+    "cases": 0,
+    "kinds": {}
+  },
+  "disagreements": 0,
+  "tokens": 0,
+  "seconds_per_case": {
+    "mean": 0.0,
+    "median": 0.0,
+    "max": 0.0
+  },
+  "targets": {
+    "recall_min": 0.8,
+    "false_flags_per_case_max": 1.0
+  },
+  "meets_targets": true,
+  "rows": [
+    {
+      "case_id": "case-heldout-001",
+      "exit": "complete",
+      "reason": "every bill line and the total are resolved",
+      "steps": 14,
+      "tokens": 0,
+      "seconds": 0.016,
+      "expected": 0,
+      "found_correct": 0,
+      "missed": [],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 7,
+      "disagreements": [],
+      "run_dir": "20261216T204028Z-case-heldout-001-bfc536",
+      "per_rule": []
+    },
+    {
+      "case_id": "case-heldout-002",
+      "exit": "complete",
+      "reason": "every bill line and the total are resolved",
+      "steps": 18,
+      "tokens": 0,
+      "seconds": 0.016,
+      "expected": 2,
+      "found_correct": 2,
+      "missed": [],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 9,
+      "disagreements": [],
+      "run_dir": "20261216T204028Z-case-heldout-002-7de5bb",
+      "per_rule": [
+        [
+          "not_on_eob",
+          true
+        ],
+        [
+          "duplicate_charge",
+          true
+        ]
+      ]
+    },
+    {
+      "case_id": "case-heldout-003",
+      "exit": "complete",
+      "reason": "every bill line and the total are resolved",
+      "steps": 10,
+      "tokens": 0,
+      "seconds": 0.0,
+      "expected": 0,
+      "found_correct": 0,
+      "missed": [],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 5,
+      "disagreements": [],
+      "run_dir": "20261216T204028Z-case-heldout-003-08fad3",
+      "per_rule": []
+    },
+    {
+      "case_id": "case-heldout-004",
+      "exit": "complete",
+      "reason": "every bill line and the total are resolved",
+      "steps": 14,
+      "tokens": 0,
+      "seconds": 0.015,
+      "expected": 2,
+      "found_correct": 2,
+      "missed": [],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 7,
+      "disagreements": [],
+      "run_dir": "20261216T204028Z-case-heldout-004-e69a7d",
+      "per_rule": [
+        [
+          "total_mismatch",
+          true
+        ],
+        [
+          "units_mismatch",
+          true
+        ]
+      ]
+    },
+    {
+      "case_id": "case-heldout-005",
+      "exit": "complete",
+      "reason": "every bill line and the total are resolved",
+      "steps": 16,
+      "tokens": 0,
+      "seconds": 0.016,
+      "expected": 1,
+      "found_correct": 1,
+      "missed": [],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 8,
+      "disagreements": [],
+      "run_dir": "20261216T204028Z-case-heldout-005-3ea03d",
+      "per_rule": [
+        [
+          "units_mismatch",
+          true
+        ]
+      ]
+    },
+    {
+      "case_id": "case-heldout-006",
+      "exit": "complete",
+      "reason": "every bill line and the total are resolved",
+      "steps": 12,
+      "tokens": 0,
+      "seconds": 0.016,
+      "expected": 2,
+      "found_correct": 2,
+      "missed": [],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 6,
+      "disagreements": [],
+      "run_dir": "20261216T204028Z-case-heldout-006-23b481",
+      "per_rule": [
+        [
+          "balance_billing",
+          true
+        ],
+        [
+          "possible_surprise_bill",
+          true
+        ]
+      ]
+    },
+    {
+      "case_id": "case-heldout-007",
+      "exit": "complete",
+      "reason": "every bill line and the total are resolved",
+      "steps": 20,
+      "tokens": 0,
+      "seconds": 0.015,
+      "expected": 1,
+      "found_correct": 1,
+      "missed": [],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 10,
+      "disagreements": [],
+      "run_dir": "20261216T204028Z-case-heldout-007-9de7ea",
+      "per_rule": [
+        [
+          "duplicate_charge",
+          true
+        ]
+      ]
+    },
+    {
+      "case_id": "case-heldout-008",
+      "exit": "complete",
+      "reason": "every bill line and the total are resolved",
+      "steps": 18,
+      "tokens": 0,
+      "seconds": 0.016,
+      "expected": 2,
+      "found_correct": 2,
+      "missed": [],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 9,
+      "disagreements": [],
+      "run_dir": "20261216T204028Z-case-heldout-008-9cd91f",
+      "per_rule": [
+        [
+          "total_mismatch",
+          true
+        ],
+        [
+          "not_on_eob",
+          true
+        ]
+      ]
+    },
+    {
+      "case_id": "case-heldout-009",
+      "exit": "complete",
+      "reason": "every bill line and the total are resolved",
+      "steps": 14,
+      "tokens": 0,
+      "seconds": 0.015,
+      "expected": 2,
+      "found_correct": 2,
+      "missed": [],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 7,
+      "disagreements": [],
+      "run_dir": "20261216T204028Z-case-heldout-009-b234fb",
+      "per_rule": [
+        [
+          "balance_billing",
+          true
+        ],
+        [
+          "possible_surprise_bill",
+          true
+        ]
+      ]
+    },
+    {
+      "case_id": "case-heldout-010",
+      "exit": "complete",
+      "reason": "every bill line and the total are resolved",
+      "steps": 16,
+      "tokens": 0,
+      "seconds": 0.0,
+      "expected": 0,
+      "found_correct": 0,
+      "missed": [],
+      "extra": [],
+      "false_flag_lines": [],
+      "lines_checked": 8,
+      "disagreements": [],
+      "run_dir": "20261216T204028Z-case-heldout-010-cdd652",
+      "per_rule": []
+    }
+  ]
+}

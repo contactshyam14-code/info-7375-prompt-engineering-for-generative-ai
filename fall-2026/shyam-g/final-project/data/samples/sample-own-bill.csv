@@ -1,0 +1,18 @@
+# SYNTHETIC
+source,line_ref,date,code,description,units,amount_charged,allowed,plan_paid,you_owe,network,place_of_service,note
+bill,B1,2026-03-19,SYN-0301,Basic blood panel,1,60.00,,,15.46,,emergency department,
+bill,B2,2026-03-19,SYN-0601,IV fluids - first hour,2,706.00,,,61.28,,emergency department,
+bill,B3,2026-03-19,SYN-0601,IV fluids - first hour,2,706.00,,,61.28,,emergency department,
+bill,B4,2026-03-19,SYN-0304,Strep or flu rapid test,1,42.00,,,3.30,,emergency department,
+bill,B5,2026-03-19,SYN-0303,Urine test,1,79.00,,,9.07,,emergency department,
+bill,B6,2026-03-19,SYN-0403,Abdominal ultrasound,1,478.00,,,66.92,,emergency department,
+bill,B7,2026-03-19,SYN-0402,Ankle or wrist X-ray,1,234.00,,,148.92,,emergency department,
+bill,B8,2026-03-19,SYN-0302,Comprehensive blood panel,2,334.00,,,48.56,,emergency department,
+bill_total,,,,,,,,,414.79,,,
+eob,E1,2026-03-19,SYN-0601,IV fluids - first hour,2,706.00,306.40,245.12,61.28,in-network,,
+eob,E2,2026-03-19,SYN-0303,Urine test,1,79.00,45.35,36.28,9.07,in-network,,
+eob,E3,2026-03-19,SYN-0304,Strep or flu rapid test,1,42.00,16.51,13.21,3.30,in-network,,
+eob,E4,2026-03-19,SYN-0402,Ankle or wrist X-ray,1,234.00,141.80,85.08,56.72,out-of-network,,
+eob,E5,2026-03-19,SYN-0301,Basic blood panel,1,60.00,38.64,23.18,15.46,out-of-network,,
+eob,E6,2026-03-19,SYN-0302,Comprehensive blood panel,2,334.00,242.82,194.26,48.56,in-network,,
+eob,E7,2026-03-19,SYN-0403,Abdominal ultrasound,1,478.00,334.60,267.68,66.92,in-network,,

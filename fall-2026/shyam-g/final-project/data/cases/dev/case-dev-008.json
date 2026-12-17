@@ -1,0 +1,128 @@
+{
+  "synthetic": true,
+  "case_id": "case-dev-008",
+  "split": "dev",
+  "generator": {
+    "script": "scripts/make_cases.py",
+    "version": 1,
+    "seed": "dev-2026",
+    "min_per_rule": 4
+  },
+  "patient": {
+    "name": "Maya Haddad (fictional)"
+  },
+  "bill": {
+    "provider": "Example Imaging & Lab Center (fictional)",
+    "statement_date": "2026-06-18",
+    "lines": [
+      {
+        "line_id": "B1",
+        "date": "2026-05-26",
+        "code": "SYN-0602",
+        "description": "Injection of medication",
+        "units": 1,
+        "charge": "67.00",
+        "patient_amount_due": "8.66",
+        "place_of_service": "outpatient",
+        "note": ""
+      },
+      {
+        "line_id": "B2",
+        "date": "2026-05-26",
+        "code": "SYN-0602",
+        "description": "Injection of medication",
+        "units": 1,
+        "charge": "67.00",
+        "patient_amount_due": "8.66",
+        "place_of_service": "outpatient",
+        "note": ""
+      },
+      {
+        "line_id": "B3",
+        "date": "2026-05-26",
+        "code": "SYN-0303",
+        "description": "Urine test",
+        "units": 1,
+        "charge": "80.00",
+        "patient_amount_due": "16.58",
+        "place_of_service": "outpatient",
+        "note": ""
+      },
+      {
+        "line_id": "B4",
+        "date": "2026-05-26",
+        "code": "SYN-0401",
+        "description": "Chest X-ray",
+        "units": 1,
+        "charge": "254.00",
+        "patient_amount_due": "31.17",
+        "place_of_service": "outpatient",
+        "note": ""
+      }
+    ],
+    "stated_total_due": "65.07"
+  },
+  "eob": {
+    "insurer": "Sample Health Plan (fictional)",
+    "claim_ref": "SYN-CLM-68547",
+    "lines": [
+      {
+        "line_id": "E1",
+        "date": "2026-05-26",
+        "code": "SYN-0401",
+        "units": 1,
+        "billed": "254.00",
+        "allowed": "103.89",
+        "plan_paid": "72.72",
+        "patient_responsibility": "31.17",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E2",
+        "date": "2026-05-26",
+        "code": "SYN-0602",
+        "units": 1,
+        "billed": "67.00",
+        "allowed": "28.88",
+        "plan_paid": "20.22",
+        "patient_responsibility": "8.66",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E3",
+        "date": "2026-05-26",
+        "code": "SYN-0303",
+        "units": 1,
+        "billed": "80.00",
+        "allowed": "55.28",
+        "plan_paid": "38.70",
+        "patient_responsibility": "16.58",
+        "network": "in-network"
+      }
+    ],
+    "total_patient_responsibility": "56.41"
+  },
+  "expected": {
+    "issues": [
+      {
+        "rule": "duplicate_charge",
+        "bill_lines": [
+          "B2"
+        ],
+        "eob_lines": [
+          "E2"
+        ],
+        "amount": "8.66"
+      }
+    ],
+    "total_overcharge": "8.66",
+    "clean_bill_lines": [
+      "B1",
+      "B3",
+      "B4"
+    ]
+  },
+  "generation_notes": {
+    "distractors": []
+  }
+}

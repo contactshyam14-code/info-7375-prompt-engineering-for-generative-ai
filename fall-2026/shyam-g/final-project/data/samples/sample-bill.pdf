@@ -1,0 +1,53 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1411 >>
+stream
+BT
+/F1 10 Tf
+13 TL
+50 790 Td
+(SYNTHETIC SAMPLE - NOT A REAL BILL) Tj T*
+() Tj T*
+(Example Community Hospital \(fictional\)) Tj T*
+(ITEMIZED STATEMENT) Tj T*
+(Patient: Priya Natarajan \(fictional\)    Statement date: 2026-04-21) Tj T*
+() Tj T*
+(Line  Date        Code      Description                         Units   Charge     You owe) Tj T*
+(B1    2026-03-19  SYN-0301  Basic blood panel                       1  $    60.00  $   15.46   \(emergency department\)) Tj T*
+(B2    2026-03-19  SYN-0601  IV fluids - first hour                  2  $   706.00  $   61.28   \(emergency department\)) Tj T*
+(B3    2026-03-19  SYN-0601  IV fluids - first hour                  2  $   706.00  $   61.28   \(emergency department\)) Tj T*
+(B4    2026-03-19  SYN-0304  Strep or flu rapid test                 1  $    42.00  $    3.30   \(emergency department\)) Tj T*
+(B5    2026-03-19  SYN-0303  Urine test                              1  $    79.00  $    9.07   \(emergency department\)) Tj T*
+(B6    2026-03-19  SYN-0403  Abdominal ultrasound                    1  $   478.00  $   66.92   \(emergency department\)) Tj T*
+(B7    2026-03-19  SYN-0402  Ankle or wrist X-ray                    1  $   234.00  $  148.92   \(emergency department\)) Tj T*
+(B8    2026-03-19  SYN-0302  Comprehensive blood panel               2  $   334.00  $   48.56   \(emergency department\)) Tj T*
+() Tj T*
+(TOTAL AMOUNT DUE: $414.79) Tj T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001704 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1774
+%%EOF

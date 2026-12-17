@@ -1,0 +1,135 @@
+{
+  "synthetic": true,
+  "case_id": "case-dev-011",
+  "split": "dev",
+  "generator": {
+    "script": "scripts/make_cases.py",
+    "version": 1,
+    "seed": "dev-2026",
+    "min_per_rule": 4
+  },
+  "patient": {
+    "name": "Jordan Diaz (fictional)"
+  },
+  "bill": {
+    "provider": "Example Family Clinic (fictional)",
+    "statement_date": "2026-09-21",
+    "lines": [
+      {
+        "line_id": "B1",
+        "date": "2026-08-14",
+        "code": "SYN-0102",
+        "description": "Office visit - returning patient",
+        "units": 1,
+        "charge": "165.00",
+        "patient_amount_due": "28.02",
+        "place_of_service": "office",
+        "note": ""
+      },
+      {
+        "line_id": "B2",
+        "date": "2026-08-14",
+        "code": "SYN-0301",
+        "description": "Basic blood panel",
+        "units": 1,
+        "charge": "50.00",
+        "patient_amount_due": "9.27",
+        "place_of_service": "office",
+        "note": ""
+      },
+      {
+        "line_id": "B3",
+        "date": "2026-08-14",
+        "code": "SYN-0602",
+        "description": "Injection of medication",
+        "units": 2,
+        "charge": "210.00",
+        "patient_amount_due": "143.56",
+        "place_of_service": "office",
+        "note": ""
+      },
+      {
+        "line_id": "B4",
+        "date": "2026-08-14",
+        "code": "SYN-0103",
+        "description": "Telehealth visit",
+        "units": 1,
+        "charge": "77.00",
+        "patient_amount_due": "77.00",
+        "place_of_service": "office",
+        "note": ""
+      }
+    ],
+    "stated_total_due": "257.85"
+  },
+  "eob": {
+    "insurer": "Sample Health Plan (fictional)",
+    "claim_ref": "SYN-CLM-19961",
+    "lines": [
+      {
+        "line_id": "E1",
+        "date": "2026-08-14",
+        "code": "SYN-0102",
+        "units": 1,
+        "billed": "165.00",
+        "allowed": "93.39",
+        "plan_paid": "65.37",
+        "patient_responsibility": "28.02",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E2",
+        "date": "2026-08-14",
+        "code": "SYN-0301",
+        "units": 1,
+        "billed": "50.00",
+        "allowed": "30.90",
+        "plan_paid": "21.63",
+        "patient_responsibility": "9.27",
+        "network": "in-network"
+      },
+      {
+        "line_id": "E3",
+        "date": "2026-08-14",
+        "code": "SYN-0602",
+        "units": 2,
+        "billed": "210.00",
+        "allowed": "94.92",
+        "plan_paid": "66.44",
+        "patient_responsibility": "28.48",
+        "network": "in-network"
+      }
+    ],
+    "total_patient_responsibility": "65.77"
+  },
+  "expected": {
+    "issues": [
+      {
+        "rule": "balance_billing",
+        "bill_lines": [
+          "B3"
+        ],
+        "eob_lines": [
+          "E3"
+        ],
+        "amount": "115.08"
+      },
+      {
+        "rule": "not_on_eob",
+        "bill_lines": [
+          "B4"
+        ],
+        "eob_lines": [],
+        "amount": "77.00"
+      }
+    ],
+    "total_overcharge": "192.08",
+    "clean_bill_lines": [
+      "B1",
+      "B2"
+    ]
+  },
+  "generation_notes": {
+    "distractors": []
+  }
+}
